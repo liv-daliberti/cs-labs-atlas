@@ -123,7 +123,7 @@
        "pattern": "^(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)$"
       },
       "years": {
-       "description": "Reviewed episode years. An unknown-time nonstudent association may use [] only for researched visitor membership, or a generic member whose student period is explicitly unproven; never an undated degree/advising claim.",
+       "description": "Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim.",
        "type": "array",
        "items": {
         "type": "integer"
@@ -186,6 +186,10 @@
        "type": "boolean",
        "const": true,
        "description": "Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim."
+      },
+      "historical_graduate_episode": {
+       "type": "boolean",
+       "description": "Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes."
       }
      },
      "allOf": [
@@ -250,6 +254,35 @@
            "const": true
           }
          }
+        },
+        {
+         "required": [
+          "type",
+          "historical_graduate_episode",
+          "role",
+          "qualification"
+         ],
+         "properties": {
+          "type": {
+           "const": "researched_membership"
+          },
+          "historical_graduate_episode": {
+           "const": true
+          },
+          "role": {
+           "enum": [
+            "phd_alumnus",
+            "masters_alumnus"
+           ]
+          },
+          "qualification": {
+           "type": "string",
+           "pattern": "\\S"
+          },
+          "student_period_unproven": {
+           "const": false
+          }
+         }
         }
        ]
       },
@@ -285,6 +318,42 @@
           },
           "student_period_unproven": {
            "const": true
+          }
+         }
+        }
+       ]
+      },
+      {
+       "anyOf": [
+        {
+         "properties": {
+          "historical_graduate_episode": {
+           "const": false
+          }
+         }
+        },
+        {
+         "required": [
+          "historical_graduate_episode",
+          "role",
+          "qualification"
+         ],
+         "properties": {
+          "historical_graduate_episode": {
+           "const": true
+          },
+          "role": {
+           "enum": [
+            "phd_alumnus",
+            "masters_alumnus"
+           ]
+          },
+          "qualification": {
+           "type": "string",
+           "pattern": "\\S"
+          },
+          "student_period_unproven": {
+           "const": false
           }
          }
         }

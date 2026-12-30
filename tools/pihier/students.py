@@ -12,6 +12,7 @@ import student_decisions as SD  # reviewed per-person decisions (R-STU-17 `visit
 
 from .common import TODAY, WINDOW_START, accepted_additions, as_years, best_sources, read, source_year
 from .names import CJK, Name, _fold, clean_person_name, dedupe_tokens, full_pair, names_full_form, nick_ok, initials_optional, same_student, surname_typo, toks
+from .role_cues import reviewed_historical_graduate
 
 # Researched student evidence files, hierarchy/<school>/<file>, each a list of {pi, students: [{name, quote, sha256, url,
 # ...}]}. EXTENSION POINT for a new reviewed student source. The lab-page additions (labpage-additions.json `students`)
@@ -795,6 +796,15 @@ def corrections(ctx, stu):
                                   and relation.get('type') == 'researched_membership'
                                   and (relation.get('role') == 'visitor'
                                        or relation.get('role') == 'member' and relation.get('student_period_unproven') is True))
+            historical = isinstance(relation, dict) and reviewed_historical_graduate(relation)
+            if (isinstance(relation, dict) and 'historical_graduate_episode' in relation
+                    and (type(relation['historical_graduate_episode']) is not bool
+                         or relation['historical_graduate_episode'] and
+                         (not historical or not isinstance(relation.get('qualification'), str)
+                          or not relation['qualification'].strip()
+                          or relation.get('student_period_unproven') is True))):
+                raise ValueError('student correction needs an explicit qualified historical graduate episode')
+            undated_historical = historical and relation.get('type') == 'researched_membership'
             if (isinstance(relation, dict) and 'student_period_unproven' in relation
                     and (type(relation['student_period_unproven']) is not bool
                          or relation['student_period_unproven'] and relation.get('role') != 'member')):
@@ -804,7 +814,8 @@ def corrections(ctx, stu):
                 raise ValueError('student correction needs an explicit undated nonaffirmative legacy context')
             if (not isinstance(relation, dict) or not isinstance(relation.get('type'), str)
                     or not re.fullmatch(r'(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)', relation['type'])
-                    or not isinstance(relation.get('years'), list) or not relation['years'] and not undated_nonstudent
+                    or not isinstance(relation.get('years'), list)
+                    or not relation['years'] and not (undated_nonstudent or undated_historical)
                     or any(type(year) is not int for year in relation['years'])
                     or not isinstance(relation.get('sources'), list) or not relation['sources']):
                 raise ValueError('student correction replace_relations needs dated, sourced relations')

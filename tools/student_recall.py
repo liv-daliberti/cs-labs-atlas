@@ -51,7 +51,7 @@ from urllib.parse import urlsplit
 
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
-from pihier.role_cues import is_student_alumnus_umbrella
+from pihier.role_cues import is_student_alumnus_umbrella, reviewed_historical_graduate
 
 # ---- THE THRESHOLDS: every number the gate uses lives here, and nowhere else (owner adjusts them) --------------------------------------------
 # The U / R2 bars RATCHET (owner 2026-11-11 'do it'): the owner raises RATCHET_LEVEL by changing that ONE constant. Every level must satisfy
@@ -201,7 +201,25 @@ def rebind(key):
 # ---- classification ---------------------------------------------------------------------------------------------------------------------------
 def role_class(row):
     """alumni | postdoc | phd | masters | undergrad | visiting | student_unspecified | member_other, from the row's roles and relation roles."""
+    separate = separate_graduate_episodes(row)
+    if separate:
+        # A reviewed old master's episode does not end a separately sourced PhD.
+        return _role_class([rel.get('role') or '' for rel in separate])
     roles = list(row.get('roles') or []) + [str(rel.get('role') or '') for rel in row.get('relations') or []]
+    return _role_class(roles)
+
+
+def separate_graduate_episodes(row):
+    """Independent graduate episodes alongside an explicitly reviewed old one."""
+    relations = row.get('relations') or []
+    if not any(reviewed_historical_graduate(rel) for rel in relations):
+        return []
+    return [rel for rel in relations if not reviewed_historical_graduate(rel)
+            and not rel.get('student_period_unproven')
+            and _role_class([rel.get('role') or '']) in {'phd', 'masters', 'student_unspecified'}]
+
+
+def _role_class(roles):
     x = ' '.join(role for role in roles if not is_student_alumnus_umbrella(role)).lower()
     if 'alumn' in x:
         return 'alumni'
@@ -243,7 +261,8 @@ def source_class(row):
 
 
 def max_year(row):
-    ys = [y for rel in row.get('relations') or [] if not is_student_alumnus_umbrella(rel.get('role'))
+    relations = separate_graduate_episodes(row) or row.get('relations') or []
+    ys = [y for rel in relations if not is_student_alumnus_umbrella(rel.get('role'))
           for y in rel.get('years') or [] if isinstance(y, int)]
     return max(ys) if ys else None
 

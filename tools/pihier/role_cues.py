@@ -21,6 +21,14 @@ def is_student_alumnus_umbrella(role):
     return bool(re.fullmatch(r'student\s*/\s*alumnus', str(role or '').strip(), re.I))
 
 
+def reviewed_historical_graduate(relation):
+    """An explicitly reviewed ended graduate episode, without an inferred date."""
+    return (relation.get('historical_graduate_episode') is True
+            and relation.get('role') in {'phd_alumnus', 'masters_alumnus'}
+            and isinstance(relation.get('qualification'), str)
+            and bool(relation['qualification'].strip()))
+
+
 def local_cue(text, name):
     """The role the entry states within 40 characters after `name` ('phd', 'masters', 'undergraduate', 'other'), or None."""
     j = text.rfind(name)
