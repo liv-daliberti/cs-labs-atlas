@@ -25,6 +25,7 @@ def local(tmp_path, monkeypatch):
     monkeypatch.delenv('SLURM_JOB_ID', raising=False)
     monkeypatch.delenv('ATLAS_CLOSEOUT_LOCAL_ATTEMPT', raising=False)
     monkeypatch.setenv('CS_ATLAS_SNAPSHOT', str(snapshot))
+    monkeypatch.setenv('PYTHONPATH', str(Path(C.__file__).parent))
     seal = dict(school='u', code_commit='a' * 40, data_root=str(data), hierarchy=str(data / 'hierarchy'),
                 charter=None, through=6, inputs={str(evidence): dict(content=True, fingerprint=C.fingerprint(evidence))})
     C.write(out / 'inputs.json', seal)
@@ -34,9 +35,11 @@ def local(tmp_path, monkeypatch):
     script = snapshot / 'tools/school_closeout.py'
     script.write_text(f'''
 import sys
+import importlib.util
 from pathlib import Path
-sys.path.insert(0, {str(Path(C.__file__).parent)!r})
-import school_closeout as C
+spec = importlib.util.spec_from_file_location('closeout_under_test', {str(Path(C.__file__))!r})
+C = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(C)
 import stage_gate
 C.CODE = Path({str(snapshot)!r})
 C.P.CODE = Path({str(data)!r})
