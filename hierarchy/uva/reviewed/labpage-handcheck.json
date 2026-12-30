@@ -29,6 +29,56 @@
    "role_year_errors": 0,
    "paper_score": 0.0,
    "result": "pass"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-30",
+   "label": "papers round after the 12-30 recover (94 proposed): fresh random 20 (seed 1566632315), independent reviewer claude-s3-all-1219-lppapers-uva; drawer claude-s3-all-1219",
+   "additions_generated_at": "2026-12-30T03:32:00+00:00",
+   "students": null,
+   "papers": {
+    "sampled": 20,
+    "seed": 1566632315,
+    "errors": 3,
+    "doubtful_count": 0
+   },
+   "items": {
+    "papers": [
+     "[19] Tom Hartvigsen, SAINT: byline glued onto the title ('... Multi-Action Policies Matthew Landers, Taylor W'), split at the initial's period",
+     "[12] Yue Cheng, SHADE: venue field is the PI's name ('Yue Cheng'); page line says USENIX FAST'23",
+     "[17] Yue Cheng, ALPS: venue field is the PI's name; page line says USENIX ATC'24"
+    ],
+    "papers_doubtful": []
+   },
+   "membership_score": null,
+   "role_year_errors": null,
+   "paper_score": 3.0,
+   "result": "fail",
+   "note": "Fail: metadata faults from the lab-page parse (venue = PI name on the page1_open proceedings path, 3 of 94 rows all Yue Cheng; title split at an initial's period). Rule fix, re-run and a NEW seed follow. Verdicts: scratch/s3-all-1219/s6/uva/lppapers-r2/verdicts-papers.json"
+  },
+  {
+   "round": 3,
+   "date": "2026-12-30",
+   "label": "papers round after round 2 failed on metadata: recover rerun with the metadata cleaner (94 proposed), fresh random 20 (seed 785793619), independent reviewer claude-s3-all-1219-lppapers-uva-r3; drawer claude-s3-all-1219",
+   "additions_generated_at": "2026-12-30T07:15:23+00:00",
+   "students": null,
+   "papers": {
+    "sampled": 20,
+    "seed": 785793619,
+    "errors": 1,
+    "doubtful_count": 0
+   },
+   "items": {
+    "papers": [
+     "[4] Chirag Agarwal, SynopticBench (10.1017/eds.2026.10050): title carries split small-caps letters ('S ynoptic B ench: ...'); year, DOI, venue and UVA authorship correct"
+    ],
+    "papers_doubtful": []
+   },
+   "membership_score": null,
+   "role_year_errors": null,
+   "paper_score": 1.0,
+   "result": "pass",
+   "note": "Reviewer notes (not scored): #19 ZipLLM row is the arXiv version while the page lists NSDI 2026; #7 Rank-GRPO pairs a 2025 arXiv DOI with year 2026 / ICLR as the page states; #6 #8 #20 checked to the DOI redirect plus the stored OpenAlex record. Coordinator: one more unsampled row has the same split small-caps defect (DiscoFI); cleaner follow-up queued. Verdicts: scratch/s3-all-1219/s6/uva/lppapers-r3/verdicts-papers.json"
   }
  ]
 }

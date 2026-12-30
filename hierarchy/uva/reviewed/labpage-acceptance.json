@@ -1,9 +1,9 @@
 {
  "school": "uva",
- "decided_at": "2026-12-28",
+ "decided_at": "2026-12-30",
  "bar": "docs/LAB-PAGES.md, acceptance bar",
  "additions_file": "hierarchy/uva/reviewed/labpage-additions.json",
- "additions_sha256": "1081114bfdac0fb2042b3f91f7c4b6544f53b3243ca6bee51d5868226daa8da1",
+ "additions_sha256": "f16b2179092e9d97c363661c62a0d80896269cb843a194266d4e79bb8dc7baf6",
  "students": {
   "accepted": true,
   "round": 1,
@@ -15,17 +15,27 @@
   "counts": {
    "proposed": 7
   },
-  "note": "all 7 rows checked against stored pages: membership, role and years match"
+  "note": "all 7 rows checked against stored pages: membership, role and years match",
+  "restamped_from": {
+   "sha256": "ee5d32a18f8907e85934fc12bb6a5ef78748466b32ea8b2c1058a74d09ded614",
+   "generated_at": "2026-12-30T03:32:00+00:00",
+   "removed": 0,
+   "reason": "rows removed by existing rules on regeneration (appointment periods R-PAP-01/03, strict current rule); no row added or changed"
+  }
  },
  "papers": {
   "accepted": true,
-  "round": 1,
-  "sampled": 0,
-  "errors": 0,
+  "round": 3,
+  "sampled": 20,
+  "seed": 785793619,
+  "errors": 1,
+  "doubtful_count": 0,
+  "score": 1.0,
   "counts": {
-   "proposed": 0
+   "proposed": 94
   },
-  "reviewer": "claude-s3-all-1219-reviewer-uva",
-  "note": "no lab-page paper additions: the papers section of labpage-additions.json is empty, so nothing is wired and there is nothing to sample"
- }
+  "reviewer": "claude-s3-all-1219-lppapers-uva-r3",
+  "note": "fresh 20 of 94 proposed papers after the 12-30 rerun with the metadata cleaner: 19 ok, 1 error (split small-caps letters in a title), score 1.0 <= 1"
+ },
+ "additions_generated_at": "2026-12-30T07:15:23+00:00"
 }
