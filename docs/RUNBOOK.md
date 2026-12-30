@@ -346,7 +346,12 @@ closeout retains its onboarding restriction.
 ```sh
 bin/atlas closeout preflight SCHOOL --through 6 --tests
 bin/atlas closeout seal SCHOOL --through 6 --run-dir RUN --repairs BOARD
-bin/atlas closeout submit SCHOOL --run-dir RUN
+# CPU work runs locally under nice; source paths.sh and job_code_snapshot.sh first.
+export SNAPSHOT_REPO="$PWD" CS_ATLAS_SNAPSHOT_COMMIT="$(git rev-parse HEAD)"
+. "$SNAPSHOT_REPO/paths.sh"
+. "$SNAPSHOT_REPO/tools/job_code_snapshot.sh"
+"$CS_ATLAS_PY" "$CS_ATLAS_TOOLS/school_closeout.py" local SCHOOL --run-dir RUN
+# Keep this shell/snapshot for status, certify, draw and finish.
 bin/atlas closeout status SCHOOL --run-dir RUN
 bin/atlas closeout certify SCHOOL --run-dir RUN
 # First-ten schools without a nonempty LP additions pool also need the separate
@@ -358,6 +363,18 @@ bin/atlas closeout draw SCHOOL --run-dir RUN
 # Complete independent precision50 and recall30 judgments before finishing.
 bin/atlas closeout finish SCHOOL --run-dir RUN
 ```
+
+The local supervisor holds the run lock and waits for the worker started under
+`nice`. Each attempt retains its actual command, host, parent and worker PIDs,
+start/completion times, exit status, sealed-input fingerprint and terminal state
+in `RUN/local-attempts/`; phase logs remain in `RUN`. Certification checks that
+proof and the unchanged native artifacts before allowing a draw. A failed phase
+with a completed failure receipt can resume through `local` without rebuilding
+completed phases. A live or incomplete attempt cannot be launched again or
+certified. Preserve incomplete attempts for diagnosis; never invent a scheduler
+ID or completion receipt. Existing Slurm certificates remain readable for old
+runs, while new CPU submissions are refused.
+
 
 JSON-sourced final `audit-students.json`, the recall worksheet and the native
 membership acceptance ledger are post-native audit outputs. They do not change

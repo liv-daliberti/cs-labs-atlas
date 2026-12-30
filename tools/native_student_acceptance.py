@@ -79,6 +79,25 @@ def population(school):
     return binds, rows
 
 
+def execution_certificate(directory, state):
+    """Preserve actual local completion proof or the historical exact Slurm result."""
+    import school_closeout as C
+    if state.get('producer', {}).get('kind') == 'local':
+        completion = C.local_terminal(directory, state, lifecycle=True)
+        attempt = Path(state['local_attempt'])
+        receipts = {name: C.fingerprint(attempt / name) for name in
+                    ('started.json', 'terminal-state.json', 'completed.json')}
+        if (completion['returncode'] != 0 or not state.get('ready_for_reviews')
+                or state.get('status') not in ('review_ready', 'review_failed', 'ready_for_promotion')
+                or state.get('local_completion') != receipts):
+            raise ValueError('Native acceptance requires the exact successful certified local worker')
+        return dict(local=dict(producer=state['producer'], completion=receipts))
+    job = str(state.get('job') or '')
+    if not job.isdigit() or state.get('slurm') != [job, 'COMPLETED', '0:0']:
+        raise ValueError('Native acceptance requires the exact successful certified Slurm job')
+    return dict(job=job, slurm=state['slurm'])
+
+
 def certified(school, run_dir, binds):
     """Only a normal completed, certified private maintenance producer may draw."""
     import school_closeout as C
@@ -87,9 +106,7 @@ def certified(school, run_dir, binds):
     if seal.get('through') != 6 or state.get('status') != 'review_ready' or not state.get('ready_for_reviews'):
         raise ValueError('Certify a stages0-6 native producer before acceptance')
     source_prerequisites(state)
-    job = str(state.get('job') or '')
-    if not job.isdigit() or state.get('slurm') != [job, 'COMPLETED', '0:0']:
-        raise ValueError('Native acceptance requires the exact successful certified Slurm job')
+    execution = execution_certificate(run_dir, state)
     if C.resume_index(state) != len(state.get('phase_names', C.OUTPUTS)):
         raise ValueError('Certified native outputs changed or are incomplete')
     for name, sha in binds.items():
@@ -97,7 +114,7 @@ def certified(school, run_dir, binds):
         if artifact.get('sha256') != sha or Path(artifact.get('path', '')).resolve() != Path(P.data(name, school)).resolve():
             raise ValueError('Native acceptance does not bind the certified native products')
     return dict(run_dir=str(Path(run_dir).resolve()), inputs_sha256=file_hash(Path(run_dir) / 'inputs.json'),
-                code_commit=seal['code_commit'], job=job, slurm=state['slurm'], native=binds)
+                code_commit=seal['code_commit'], native=binds, **execution)
 
 
 def source_prerequisites(state):
@@ -115,10 +132,11 @@ def verify_certificate(school, certificate, binds):
     if not seal or not state or file_hash(directory / 'inputs.json') != certificate['inputs_sha256']:
         raise ValueError('Preserved native certificate is missing or changed')
     source_prerequisites(state)
-    job = str(state.get('job') or '')
+    execution = execution_certificate(directory, state)
     if (seal.get('school') != school or seal.get('through') != 6 or seal.get('code_commit') != certificate['code_commit']
-            or not job.isdigit() or certificate.get('job') != job or state.get('slurm') != [job, 'COMPLETED', '0:0']
-            or certificate.get('slurm') != state['slurm'] or certificate.get('native') != binds):
+            or any(certificate.get(key) != value for key, value in execution.items())
+            or set(certificate) & {'local', 'job', 'slurm'} != set(execution)
+            or certificate.get('native') != binds):
         raise ValueError('Native certificate school, job, code or population differs')
     if any((state.get('artifacts', {}).get(name) or {}).get('sha256') != sha for name, sha in binds.items()):
         raise ValueError('Certified native output hashes differ')

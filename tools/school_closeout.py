@@ -7,7 +7,7 @@ atlas closeout research SCHOOL [--previous FILE] [--out FILE] [--json]
 atlas closeout research SCHOOL --previous FILE --reviews FILE --out FILE
 atlas closeout research-batch SCHOOL [--previous FILE] [--batch-size 20] [--out FILE]
 atlas closeout seal SCHOOL [--through 6] --run-dir DIR --repairs FILE
-atlas closeout submit SCHOOL --run-dir DIR
+atlas closeout local SCHOOL --run-dir DIR
 atlas closeout status|certify|draw|finish SCHOOL --run-dir DIR
 
 Uses the existing builder, audits, gates and recall rules. Never accepts a
@@ -24,6 +24,8 @@ import os
 from pathlib import Path
 import shutil
 import sqlite3
+import socket
+import uuid
 import subprocess
 import sys
 
@@ -395,6 +397,12 @@ def validate_seal(school, directory):
     if changed:
         raise ValueError('Inputs changed; finish one new repair batch, then seal a new run: ' + ', '.join(changed))
     state = read(Path(directory) / 'state.json')
+    if state.get('producer', {}).get('kind') == 'local' and state.get('ready_for_reviews'):
+        attempt = Path(state['local_attempt'])
+        receipts = {name: fingerprint(attempt / name) for name in
+                    ('started.json', 'terminal-state.json', 'completed.json')}
+        if receipts != state.get('local_completion'):
+            raise ValueError('Certified local completion receipt changed')
     if state.get('status') == 'ready_for_promotion':
         for name, item in state.get('audit_artifacts', {}).items():
             if fingerprint(item['path']) != item['fingerprint']:
@@ -470,14 +478,25 @@ def fork_audits(school, parent, directory, run=subprocess.run):
         current_control = run(['git', '-C', str(CODE), 'show', current + ':tools/school_closeout.py'], capture_output=True, text=True, check=True)
         if audit_control_tree(original_control.stdout) != audit_control_tree(current_control.stdout):
             raise ValueError('Native producer/orchestration controls changed; finish a new native build')
-        job = str(state.get('job', ''))
-        if not job.isdigit():
-            raise ValueError('Parent exact producer job is absent')
-        result = run(['sacct', '-n', '-P', '-j', job, '--format=JobIDRaw,State,ExitCode'], capture_output=True, text=True, check=True)
-        exact = [r for line in result.stdout.splitlines() if len(r := line.split('|')) >= 3 and r[0] == job]
-        expected = ['COMPLETED', '0:0'] if state['status'] == 'awaiting_completion' else ['FAILED', '1:0']
-        if len(exact) != 1 or exact[0][1:3] != expected:
-            raise ValueError('Parent exact job has not reached its expected terminal state')
+        if state.get('producer', {}).get('kind') == 'local':
+            completion = local_terminal(parent, state)
+            expected_exit = 0 if state['status'] == 'awaiting_completion' else 1
+            if completion['returncode'] != expected_exit:
+                raise ValueError('Parent local producer has not reached its expected terminal state')
+            terminal = dict(kind='local', worker_pid=completion['worker_pid'],
+                            returncode=completion['returncode'])
+            execution = dict(native_local=state['producer'])
+        else:
+            job = str(state.get('job', ''))
+            if not job.isdigit():
+                raise ValueError('Parent exact producer job is absent')
+            result = run(['sacct', '-n', '-P', '-j', job, '--format=JobIDRaw,State,ExitCode'], capture_output=True, text=True, check=True)
+            exact = [r for line in result.stdout.splitlines() if len(r := line.split('|')) >= 3 and r[0] == job]
+            expected = ['COMPLETED', '0:0'] if state['status'] == 'awaiting_completion' else ['FAILED', '1:0']
+            if len(exact) != 1 or exact[0][1:3] != expected:
+                raise ValueError('Parent exact job has not reached its expected terminal state')
+            terminal = exact[0][:3]
+            execution = dict(native_job=job)
         preserved = ['build'] if stage06 else list(OUTPUTS)[:3]
         names = {name for phase in preserved for name in OUTPUTS[phase]}
         artifacts = {name: state['artifacts'][name] for name in names}
@@ -485,10 +504,15 @@ def fork_audits(school, parent, directory, run=subprocess.run):
             parent=str(parent), parent_seal=fingerprint(parent / 'inputs.json'),
             parent_state=fingerprint(parent / 'state.json'), native_code_commit=native_commit,
             audit_code_commit=current, changed_code_paths=sorted(paths), retained_phases=preserved,
-            native_job=(seal.get('audit_refresh') or {}).get('native_job', job),
-            native_terminal=(seal.get('audit_refresh') or {}).get('native_terminal', exact[0][:3]),
-            native_phase_complete=True, parent_terminal=exact[0][:3],
+            native_terminal=(seal.get('audit_refresh') or {}).get('native_terminal', terminal),
+            native_phase_complete=True, parent_terminal=terminal,
             qualification='Inputs and native producer code unchanged; retain native provenance, rerun audits/gates, carry no review.'))
+        prior_execution = seal.get('audit_refresh') or {}
+        for key in ('native_job', 'native_local'):
+            if key in prior_execution:
+                execution = {key: prior_execution[key]}
+                break
+        refreshed['audit_refresh'].update(execution)
         directory.mkdir(parents=True)
         write(directory / 'inputs.json', refreshed)
         refreshed_state = dict(status='sealed', phases=preserved, artifacts=artifacts, submissions=[],
@@ -523,12 +547,115 @@ def resume_index(state):
     return min(start, len(names))
 
 
+def local_command(school, directory):
+    return ['nice', '-n', '10', sys.executable, str(CODE / 'tools/school_closeout.py'),
+            'worker', school, '--run-dir', str(Path(directory).resolve())]
+
+
+def local_producer(school, directory):
+    """A child may use its parent's run lock only inside the official local runner."""
+    attempt = Path(os.environ['ATLAS_CLOSEOUT_LOCAL_ATTEMPT']).resolve()
+    directory = Path(directory).resolve()
+    started = read(attempt / 'started.json')
+    seal = read(directory / 'inputs.json')
+    if (attempt.parent != directory / 'local-attempts' or os.environ.get('SLURM_JOB_ID')
+            or started['launcher_pid'] != os.getppid() or started['host'] != socket.gethostname()
+            or started['command'] != local_command(school, directory)
+            or started['school'] != school or started['code_commit'] != code_commit()
+            or started['seal'] != fingerprint(directory / 'inputs.json')
+            or seal['code_commit'] != started['code_commit']
+            or read(directory / 'state.json').get('local_attempt') != str(attempt)):
+        raise ValueError('Local worker is not bound to its live launcher and sealed run')
+    return dict(kind='local', attempt=str(attempt), started=fingerprint(attempt / 'started.json'),
+                launcher_pid=os.getppid(), worker_pid=os.getpid(), host=socket.gethostname())
+
+
+def local_terminal(directory, state, lifecycle=False):
+    """Validate the supervisor's actual wait result against its exact worker state."""
+    directory = Path(directory).resolve()
+    attempt = Path(state['local_attempt']).resolve()
+    if attempt.parent != directory / 'local-attempts':
+        raise ValueError('Local attempt is outside its sealed run')
+    started = read(attempt / 'started.json')
+    completed = read(attempt / 'completed.json')
+    terminal = read(attempt / 'terminal-state.json')
+    producer = terminal.get('producer', {})
+    seal = read(directory / 'inputs.json')
+    command = started.get('command', [])
+    current = dict(state)
+    if lifecycle:
+        current = {key: state.get(key) for key in terminal}
+        for key in ('status', 'ready_for_reviews', 'metrics'):
+            if key in terminal:
+                current[key] = terminal[key]
+    current.pop('local_completion', None)
+    if current.get('status') == 'review_ready':
+        current.update(status='awaiting_completion', ready_for_reviews=False)
+    if (started['school'] != seal['school'] or started['code_commit'] != seal['code_commit']
+            or started['seal'] != fingerprint(directory / 'inputs.json')
+            or len(command) != 9 or command[:3] != ['nice', '-n', '10']
+            or command[-4:] != ['worker', seal['school'], '--run-dir', str(directory)]
+            or completed['started'] != fingerprint(attempt / 'started.json')
+            or completed['terminal_state'] != fingerprint(attempt / 'terminal-state.json')
+            or producer.get('kind') != 'local' or producer.get('attempt') != str(attempt)
+            or producer.get('started') != completed['started']
+            or producer.get('worker_pid') != completed.get('worker_pid')
+            or not isinstance(completed.get('worker_pid'), int) or completed['worker_pid'] <= 0
+            or producer.get('launcher_pid') != started['launcher_pid']
+            or producer.get('host') != started['host']
+            or datetime.datetime.fromisoformat(completed['finished']) < datetime.datetime.fromisoformat(started['started'])
+            or current != terminal):
+        raise ValueError('Local completion receipt does not match the sealed producer and terminal state')
+    return completed
+
+
+def run_local(school, directory, popen=subprocess.Popen):
+    """Hold the run lock, wait for the pinned worker, and retain every attempt/result."""
+    directory = Path(directory).resolve()
+    if os.environ.get('SLURM_JOB_ID'):
+        raise ValueError('CPU closeout runs locally, never in a Slurm allocation')
+    if Path(os.environ.get('CS_ATLAS_SNAPSHOT', '/nonexistent')).resolve() != CODE.resolve():
+        raise ValueError('Local closeout requires the immutable job_code_snapshot.sh checkout')
+    with locked(directory):
+        seal = validate_seal(school, directory)
+        state = read(directory / 'state.json')
+        submission_available(state)
+        attempt = directory / 'local-attempts' / uuid.uuid4().hex
+        attempt.mkdir(parents=True)
+        command = local_command(school, directory)
+        started = dict(schema=1, school=school, code_commit=seal['code_commit'],
+                       seal=fingerprint(directory / 'inputs.json'), command=command,
+                       launcher_pid=os.getpid(), host=socket.gethostname(), started=now())
+        write(attempt / 'started.json', started)
+        state.update(local_attempt=str(attempt), ready_for_reviews=False)
+        state.pop('local_completion', None)
+        write(directory / 'state.json', state)
+        environment = dict(os.environ, ATLAS_CLOSEOUT_LOCAL_ATTEMPT=str(attempt))
+        # The supervisor retains .lock; the authenticated child uses that lock.
+        with (attempt / 'worker.log').open('x') as log:
+            process = popen(command, cwd=str(P.CODE), env=environment, stdout=log, stderr=subprocess.STDOUT)
+            returncode = process.wait()
+        terminal = read(directory / 'state.json')
+        write(attempt / 'terminal-state.json', terminal)
+        write(attempt / 'completed.json', dict(schema=1, started=fingerprint(attempt / 'started.json'),
+              worker_pid=process.pid, returncode=returncode, finished=now(),
+              terminal_state=fingerprint(attempt / 'terminal-state.json')))
+        if returncode:
+            raise ValueError(f'Local worker exited {returncode}; retained attempt: {attempt}')
+        local_terminal(directory, terminal)
+        return terminal
+
+
 def worker(school, directory, run=subprocess.run, evaluate=None):
     import stage_gate
     evaluate = evaluate or stage_gate.evaluate
     directory = Path(directory)
     seal = validate_seal(school, directory)
     state = read(directory / 'state.json')
+    if os.environ.get('ATLAS_CLOSEOUT_LOCAL_ATTEMPT'):
+        state['producer'] = local_producer(school, directory)
+    else:
+        state.pop('producer', None)
     stage06 = seal.get('through') == 6
     if stage06:
         private_stage06_outputs(school)
@@ -612,6 +739,15 @@ def certify(school, directory, run=subprocess.run):
     state = read(directory / 'state.json')
     if state['status'] not in ('awaiting_completion', 'review_ready') or resume_index(state) != len(state.get('phase_names', OUTPUTS)):
         raise ValueError('Native outputs/gates are incomplete or changed; inspect state.json')
+    if state.get('producer', {}).get('kind') == 'local':
+        completed = local_terminal(directory, state)
+        if completed['returncode'] != 0:
+            raise ValueError('Local producer has not completed successfully; no review draw permitted')
+        state.update(status='review_ready', ready_for_reviews=True,
+                     local_completion={name: fingerprint(Path(state['local_attempt']) / name)
+                                       for name in ('started.json', 'terminal-state.json', 'completed.json')})
+        write(directory / 'state.json', state)
+        return state
     job = state.get('job')
     if not job or not str(job).isdigit():
         raise ValueError('No exact producer Slurm job recorded')
@@ -629,6 +765,10 @@ def submission_available(state, run=subprocess.run):
     """One scheduler lookup prevents duplicate jobs and permits timeout recovery."""
     if state['status'] in ('awaiting_completion', 'review_ready', 'gate_failed', 'preflight_failed'):
         raise ValueError('Native run is complete; certify it or finish a new repair batch')
+    if state.get('local_attempt'):
+        completed = read(Path(state['local_attempt']) / 'completed.json')
+        if completed.get('returncode') == 0:
+            raise ValueError('Prior local worker succeeded; no duplicate execution')
     if state.get('submissions'):
         job = str(next(iter(state['submissions'][-1].values())))
         result = run(['sacct', '-n', '-P', '-j', job, '--format=JobIDRaw,State,ExitCode'],
@@ -749,7 +889,7 @@ def finish_stage06(school, directory, evaluate=None, precision_audit=None, home_
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['stages', 'plan', 'preflight', 'research', 'research-batch', 'seal', 'submit', 'worker', 'status', 'certify', 'draw', 'finish', 'fork-audits'])
+    parser.add_argument('command', choices=['stages', 'plan', 'preflight', 'research', 'research-batch', 'seal', 'local', 'submit', 'worker', 'status', 'certify', 'draw', 'finish', 'fork-audits'])
     parser.add_argument('school')
     parser.add_argument('--run-dir', type=Path)
     parser.add_argument('--repairs', type=Path)
@@ -806,6 +946,11 @@ def main(argv=None):
             if not args.from_run:
                 parser.error('fork-audits requires --from-run')
             result = fork_audits(args.school, args.from_run, args.run_dir)
+        elif args.command == 'local':
+            result = run_local(args.school, args.run_dir)
+        elif args.command == 'worker' and os.environ.get('ATLAS_CLOSEOUT_LOCAL_ATTEMPT'):
+            local_producer(args.school, args.run_dir)
+            result = worker(args.school, args.run_dir)
         else:
             with locked(args.run_dir):
                 if args.command == 'status':
@@ -813,21 +958,9 @@ def main(argv=None):
                     state = read(args.run_dir / 'state.json')
                     result = dict(state, changed_inputs=changed_inputs(seal), metrics=outcome_metrics(seal, state))
                 elif args.command == 'submit':
-                    import atlas_pipeline as AP
-                    seal = validate_seal(args.school, args.run_dir)
-                    state = read(args.run_dir / 'state.json')
-                    submission_available(state)
-                    stages = [('closeout', 'once', 'PY $TOOLS/school_closeout.py worker {school} --run-dir "$ATLAS_CLOSEOUT_RUN"', 'project', 4, '24G', '00:59:00')]
-                    jobs = AP.submit('school-closeout', [args.school], stages=stages, commit=seal['code_commit'],
-                                     repo=CODE, guard_preempt=True, overrides={'ATLAS_CLOSEOUT_RUN': str(args.run_dir.resolve())})
-                    state['submissions'].append(jobs)
-                    state['status'] = 'submitted'
-                    write(args.run_dir / 'state.json', state)
-                    result = jobs
+                    raise ValueError('CPU closeout runs locally: use closeout local from a code snapshot')
                 elif args.command == 'worker':
-                    if not os.environ.get('SLURM_JOB_ID'):
-                        raise ValueError('Worker must run in the submitted Slurm job')
-                    result = worker(args.school, args.run_dir)
+                    raise ValueError('CPU worker must run inside closeout local from a code snapshot')
                 elif args.command == 'certify':
                     result = certify(args.school, args.run_dir)
                 elif args.command == 'finish':
