@@ -2977,7 +2977,7 @@ The file is an array of items.
 | `[].relations` | array of object | no | replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote. | at least 1 item(s) |  |
 | `[].relations[]` | object | — |  |  |  |
 | `[].relations[].type` | string | yes | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |
-| `[].relations[].years` | array of integer | yes | Reviewed episode years. An unknown-time nonstudent association may use [] only for researched visitor membership, or a generic member whose student period is explicitly unproven; never an undated degree/advising claim. |  |  |
+| `[].relations[].years` | array of integer | yes | Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim. |  |  |
 | `[].relations[].role` | string \| null | no | replace_sources: the role. |  |  |
 | `[].relations[].sources` | array of any | yes |  | at least 1 item(s) |  |
 | `[].relations[].student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
@@ -2986,6 +2986,7 @@ The file is an array of items.
 | `[].relations[].formal_source_scope_limits` | array of object | no | Preserved source-specific author and adviser binding limits; not affirmative membership proof. |  |  |
 | `[].relations[].reviewed_verification_disposition` | string | no | The independently reviewed qualification of retained source context. |  |  |
 | `[].relations[].unverified_legacy_context` | boolean | no | Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim. | always `true` |  |
+| `[].relations[].historical_graduate_episode` | boolean | no | Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes. |  |  |
 | `[].roles` | array of string | no | Optional complete displayed role replacement, permitted only with a guarded evidence replacement. | at least 1 item(s); items: pattern `\S` |  |
 
 ### student-corrections: shape `evidence`
