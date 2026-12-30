@@ -35,8 +35,10 @@ import sys
 from urllib.parse import urljoin
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
 import lpcap  # noqa: E402
 import lpev  # noqa: E402
+from labpage_meta import clean_title_byline  # noqa: E402
 
 ROOT = lpcap.ROOT
 YEAR_RX = re.compile(r"(?<![0-9])((?:19[89]|20[0-2])[0-9])(?![0-9])")
@@ -191,7 +193,7 @@ def auto_title(item):
     segs = [s.strip() for s in re.split(r"(?<=[.?!])\s+(?=[A-Z0-9“\"])", t) if s.strip()]
     for s in segs:
         if len(s.split()) >= 3 and not _is_authorish(s) and not VENUE_HINT.search(s[:40]) and not re.match(r"^In\b", s):
-            return s.rstrip(".")
+            return clean_title_byline(s.rstrip("."), (), t)  # the split may fall inside an author's initial
     return None
 
 

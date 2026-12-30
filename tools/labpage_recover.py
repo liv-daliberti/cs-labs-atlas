@@ -49,6 +49,7 @@ import mpcap  # noqa: E402  (tools/mpcap.py; was hierarchy/missing-pi-tools/, do
 import atlas_paths as P  # noqa: E402  (every path in one place)
 from pihier.common import school_scope_work  # noqa: E402
 from pihier.papers import _authorship_school_via  # noqa: E402
+from labpage_meta import clean_title_byline, clean_venue  # noqa: E402
 
 
 def D(name, school=None, write=False):
@@ -539,6 +540,19 @@ def snapshot_title_works(wanted, dbs=None):
     return out
 
 
+def accepted_metadata(x, cw, pi_names):
+    """(title, venue) of an accepted row: text read off the lab page loses a glued byline and names read as a venue
+    (tools/labpage_meta.py); an index's own title and venue stay as they are."""
+    names = list(pi_names) + [a['raw'] for a in cw.get('authorships') or []]
+    title = cw.get('title') or x['title']
+    if title == x['title']:
+        title = clean_title_byline(title, names, x['row'].get('quote'))
+    venue = cw.get('venue')
+    if not venue or venue == x['row'].get('venue'):
+        venue = clean_venue(x['row'].get('venue'), names)
+    return title, venue
+
+
 def run(school, workers=6, title_credits=600, floor=4000, dry=False):
     t0 = time.time()
     c = db(school); lock = threading.RLock()  # re-entrant: a revocation records a try while the main loop holds the lock (2026-10-31 deadlock)
@@ -849,8 +863,9 @@ def run(school, workers=6, title_credits=600, floor=4000, dry=False):
                 step, cw, ev = got
                 ev = dict(ev, labpage=dict(url=x['row'].get('url'), capture_url=x['row'].get('capture_url'), sha256=x['row'].get('sha256'),
                                            quote=x['row'].get('quote'), listed_title=x['row'].get('title'), listed_year=x['year']))
-                out = dict(pi=x['pi'], key=x['key'], title=cw.get('title') or x['title'], year=cw.get('year') or x['year'], doi=cw.get('doi'),
-                           venue=cw.get('venue') or x['row'].get('venue'), byline=[a['raw'] for a in cw.get('authorships') or []],
+                title, venue = accepted_metadata(x, cw, P[x['pi']]['names'])
+                out = dict(pi=x['pi'], key=x['key'], title=title, year=cw.get('year') or x['year'], doi=cw.get('doi'),
+                           venue=venue, byline=[a['raw'] for a in cw.get('authorships') or []],
                            arxiv=cw.get('arxiv'), evidence=ev)
                 with lock:
                     c.execute('insert or replace into accepted values (?,?,?,?)', (x['pi'], x['key'], json.dumps(out, ensure_ascii=False), now())); c.commit()

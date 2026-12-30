@@ -54,6 +54,7 @@ from urllib.parse import parse_qs, urljoin, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import atlas_paths as P  # noqa: E402
 import census_overrides as CO  # noqa: E402
+from labpage_meta import clean_title_byline  # noqa: E402
 import robots_d0106 as ROBOTS_D0106  # noqa: E402  (owner decision D-0106, opt-in: ATLAS_ROBOTS_D0106=1)
 import student_decisions as SD  # noqa: E402
 from pihier.common import AFF  # noqa: E402
@@ -5003,7 +5004,9 @@ def fix_titles_from_arxiv(adds, school=None, pages=None):
         evidence = a.get('evidence') or {}
         text = pages.get(evidence.get('pdf_sha256'), '')
         head = re.split(r'\babstract\b', text[:5000], maxsplit=1, flags=re.I)[0]
-        candidates = [a.get('title'), a.get('listed_title'), (evidence.get('labpage') or {}).get('listed_title')]
+        listing = evidence.get('labpage') or {}
+        candidates = [clean_title_byline(t, a.get('byline') or (), listing.get('quote'))  # a glued byline also 'verifies' on page 1
+                      for t in (a.get('title'), a.get('listed_title'), listing.get('listed_title'))]
         verified = max((t for t in candidates if t and len(norm_title(t)) >= 20 and norm_title(t) in norm_title(head)),
                        key=lambda t: len(norm_title(t)), default=None)
         indexed = got.get(a['arxiv'])
