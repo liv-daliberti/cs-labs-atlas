@@ -37,6 +37,7 @@ from pathlib import Path
 import atlas_paths as P  # noqa: E402
 import census_overrides as CO  # noqa: E402
 import student_recall as R  # noqa: E402  (read-only helpers: role/source classes, researched_reason)
+from pihier.students import reviewed_graduate_level_unproven
 
 SCHOOLS = ('mit', 'tsinghua', 'stanford', 'berkeley', 'sjtu', 'hkust', 'princeton', 'cmu', 'zju', 'ntu')
 
@@ -175,12 +176,34 @@ def website_class(w):
     return 'no_website'
 
 
+def graduate_coverage_episode_view(row):
+    """Keep known students and dates intact while withholding an unproved level.
+
+    Only explicitly qualified episodes are omitted from this coverage-only
+    view. An independent unqualified graduate episode keeps its normal credit;
+    an uncertain student's date cannot make an older degree current.
+    """
+    relations = row.get('relations') or []
+    if not any(reviewed_graduate_level_unproven(rel) for rel in relations):
+        return row
+    remaining = [rel for rel in relations if not reviewed_graduate_level_unproven(rel)]
+    roles = [rel.get('role') or '' for rel in remaining]
+    if not any(R.role_class({'roles': [role]}) in GRAD_ROLES for role in roles):
+        return None
+    return dict(row, relations=remaining, roles=roles)
+
+
 def student_facts(rows):
     cls = collections.Counter()
     qual = cur = alum = phd = cur_phd = dated = thesis_profile_undated = withheld = 0
     for r in rows:
         rc = R.role_class(r)
         cls[rc] += 1
+        coverage = graduate_coverage_episode_view(r)
+        if coverage is None:
+            continue
+        r = coverage
+        rc = R.role_class(r)
         if rc not in GRAD_ROLES:
             continue
         y = R.max_year(r)

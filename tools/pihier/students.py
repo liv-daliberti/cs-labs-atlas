@@ -20,6 +20,38 @@ from .role_cues import reviewed_historical_graduate
 RESEARCHED_FILES = ['few-students-evidence.json', 'undated-capture-evidence.json', 'surname-adviser-evidence.json', 'thesis-evidence.json', 'labpage-evidence.json', 'thesis-held-years-evidence.json', 'roster-evidence.json', 'defense-adviser-evidence.json', 'thesis-committee-chair-evidence.json', 'department-directory-evidence.json', 'group-source-evidence.json']
 
 
+def reviewed_graduate_level_unproven(relation):
+    """A reviewed known student episode whose undergraduate/graduate level is unresolved.
+
+    This withholds degree-level coverage only. It does not withhold the actual
+    student relationship, its dates, or its eligibility for student-paper links.
+    """
+    if (not isinstance(relation, dict) or relation.get('graduate_level_unproven') is not True
+            or relation.get('role') != 'student'
+            or relation.get('type') not in {'researched_advising', 'researched_membership', 'direct_lab_membership'}
+            or not isinstance(relation.get('qualification'), str) or not relation['qualification'].strip()
+            or any(key in relation and (type(relation[key]) is not bool or relation[key])
+                   for key in ('student_period_unproven', 'historical_graduate_episode'))
+            or 'unverified_legacy_context' in relation
+            or not isinstance(relation.get('years'), list)
+            or any(type(year) is not int for year in relation['years'])
+            or not relation['years'] and relation['type'] == 'researched_advising'
+            or not isinstance(relation.get('sources'), list) or not relation['sources']):
+        return False
+    for source in relation['sources']:
+        if not isinstance(source, dict):
+            return False
+        try:
+            parsed = urlsplit(source.get('url')) if isinstance(source.get('url'), str) else None
+        except ValueError:
+            return False
+        if (not parsed or parsed.scheme not in {'http', 'https'} or not parsed.hostname
+                or not isinstance(source.get('sha256'), str) or not re.fullmatch('[0-9a-f]{64}', source['sha256'])
+                or not isinstance(source.get('quote'), str) or not source['quote'].strip()):
+            return False
+    return True
+
+
 def researched_sources(row):
     """Keep the separate, reviewed source fragments supporting one relationship."""
     url = row.get('capture_url') or row['url']
@@ -783,10 +815,45 @@ def corrections(ctx, stu):
     # record keyed to the wrong person (the old name stays an alias), or replace a relation's mis-cut evidence
     corr_f = P.data('student-corrections.json', root=HERE)
     corr = read(corr_f) if corr_f.exists() else []
+    # Sparse corrections are transactional: a later guard failure must leave
+    # every member, foreign-school context and counter exactly as it was.
+    # Keep the existing full-replacement-only execution contract unchanged.
+    sparse = any(x.get('school') == school and x.get('action') == 'replace_relations'
+                 and 'relation_updates' in x for x in corr)
+    original_stu, original_n = stu, n
+    if sparse:
+        stu = {pi: {key: copy.deepcopy(member) for key, member in group.items()}
+               for pi, group in stu.items()}
+        n = copy.deepcopy(n)
+
+    def digest(value):
+        return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
+                                         separators=(',', ':')).encode()).hexdigest()
+
     def check_relations(decision):
+        if 'relation_updates' in decision and decision.get('action') != 'replace_relations':
+            raise ValueError('student correction relation_updates require replace_relations')
         if decision.get('action') != 'replace_relations':
             return
-        relations = decision.get('relations')
+        if ('relations' in decision) == ('relation_updates' in decision):
+            raise ValueError('student correction replace_relations needs exactly one of relations or relation_updates')
+        if 'relation_updates' in decision:
+            updates = decision['relation_updates']
+            if not isinstance(updates, list) or not updates:
+                raise ValueError('student correction relation_updates must be a nonempty list')
+            indices = set()
+            for update in updates:
+                if (not isinstance(update, dict) or set(update) != {'index', 'expected_relation_sha256', 'relation'}
+                        or type(update.get('index')) is not int or update['index'] < 0
+                        or not isinstance(update.get('expected_relation_sha256'), str)
+                        or not re.fullmatch('[0-9a-f]{64}', update['expected_relation_sha256'])):
+                    raise ValueError('student correction relation_updates need an integer index and exact relation hash')
+                if update['index'] in indices:
+                    raise ValueError('student correction relation_updates indices must be unique')
+                indices.add(update['index'])
+            relations = [update['relation'] for update in updates]
+        else:
+            relations = decision.get('relations')
         if 'expected_member_sha256' not in decision or not isinstance(relations, list) or not relations:
             raise ValueError('student correction replace_relations requires a guard and nonempty relations')
         for relation in relations:
@@ -797,6 +864,11 @@ def corrections(ctx, stu):
                                   and (relation.get('role') == 'visitor'
                                        or relation.get('role') == 'member' and relation.get('student_period_unproven') is True))
             historical = isinstance(relation, dict) and reviewed_historical_graduate(relation)
+            level_unproven = reviewed_graduate_level_unproven(relation)
+            if (isinstance(relation, dict) and 'graduate_level_unproven' in relation
+                    and (type(relation['graduate_level_unproven']) is not bool
+                         or relation['graduate_level_unproven'] and not level_unproven)):
+                raise ValueError('student correction needs an explicit qualified student with unproven graduate level')
             if (isinstance(relation, dict) and 'historical_graduate_episode' in relation
                     and (type(relation['historical_graduate_episode']) is not bool
                          or relation['historical_graduate_episode'] and
@@ -805,6 +877,7 @@ def corrections(ctx, stu):
                           or relation.get('student_period_unproven') is True))):
                 raise ValueError('student correction needs an explicit qualified historical graduate episode')
             undated_historical = historical and relation.get('type') in {'researched_membership', 'direct_lab_membership'}
+            undated_level_unproven = level_unproven and relation.get('type') in {'researched_membership', 'direct_lab_membership'}
             if (isinstance(relation, dict) and 'student_period_unproven' in relation
                     and (type(relation['student_period_unproven']) is not bool
                          or relation['student_period_unproven'] and relation.get('role') != 'member')):
@@ -815,7 +888,7 @@ def corrections(ctx, stu):
             if (not isinstance(relation, dict) or not isinstance(relation.get('type'), str)
                     or not re.fullmatch(r'(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)', relation['type'])
                     or not isinstance(relation.get('years'), list)
-                    or not relation['years'] and not (undated_nonstudent or undated_historical)
+                    or not relation['years'] and not (undated_nonstudent or undated_historical or undated_level_unproven)
                     or any(type(year) is not int for year in relation['years'])
                     or not isinstance(relation.get('sources'), list) or not relation['sources']):
                 raise ValueError('student correction replace_relations needs dated, sourced relations')
@@ -836,11 +909,22 @@ def corrections(ctx, stu):
         if not isinstance(expected, str) or not re.fullmatch(r'[0-9a-f]{64}', expected):
             raise ValueError('student correction needs a valid expected_member_sha256')
         if member is not None:
-            actual = hashlib.sha256(json.dumps(member, ensure_ascii=False, sort_keys=True,
-                                               separators=(',', ':')).encode()).hexdigest()
+            actual = digest(member)
             if actual != expected:
                 raise ValueError('student correction source preimage changed; review required: '
                                  + str((school, decision.get('pi'), decision['student'])))
+
+    def check_update_preimages(decision, member):
+        if 'relation_updates' not in decision:
+            return
+        if member is None or not isinstance(member.get('relations'), list):
+            raise ValueError('student correction relation_updates target preimage is missing')
+        for update in decision['relation_updates']:
+            index = update['index']
+            if index >= len(member['relations']):
+                raise ValueError('student correction relation_updates index is out of bounds')
+            if digest(member['relations'][index]) != update['expected_relation_sha256']:
+                raise ValueError('student correction relation preimage changed; review required')
 
     # Validate all applicable guards before any correction, and recheck immediately before use.
     for decision in corr:
@@ -858,13 +942,17 @@ def corrections(ctx, stu):
         member = next((r for key, r in group.items()
                        if key == decision['student'] or decision['student'] in (r.get('merged') or [])), None)
         check_preimage(decision, member)
+        check_update_preimages(decision, member)
     for x in corr:
         S = stu.get(x.get('pi')) if x.get('school') == school else None
         k = next((k for k, r in (S or {}).items() if k == x['student'] or x['student'] in (r.get('merged') or [])), None)
         if not k:
+            if x.get('school') == school and 'relation_updates' in x:
+                raise ValueError('student correction relation_updates target preimage is missing')
             continue
         r = S[k]
         check_preimage(x, r)
+        check_update_preimages(x, r)
         if x['action'] == 'drop':
             S.pop(k)
         elif x['action'] == 'rename':
@@ -873,8 +961,12 @@ def corrections(ctx, stu):
             if x.get('person'):
                 r.setdefault('merged', []).append(k); r['person'] = x['person']; S[x['person']] = S.pop(k)
         elif x['action'] in {'replace_sources', 'replace_relations'}:
-            r['relations'] = (copy.deepcopy(x['relations']) if x['action'] == 'replace_relations'
-                              else [dict(type=x.get('type', 'researched_advising'), years=x['years'], role=x.get('role'), sources=x['sources'])])
+            if x['action'] == 'replace_relations' and 'relation_updates' in x:
+                for update in x['relation_updates']:
+                    r['relations'][update['index']] = copy.deepcopy(update['relation'])
+            else:
+                r['relations'] = (copy.deepcopy(x['relations']) if x['action'] == 'replace_relations'
+                                  else [dict(type=x.get('type', 'researched_advising'), years=x['years'], role=x.get('role'), sources=x['sources'])])
             # Correct an unsupported displayed degree as well as its evidence. The original
             # accepted source remains immutable; an exact preimage guard demands renewed
             # review if another genuine role or source is added to this member.
@@ -882,6 +974,11 @@ def corrections(ctx, stu):
                 r['roles'] = list(dict.fromkeys(x['roles']))
         r.setdefault('corrections', []).append(dict(action=x['action'], reason=x['reason'], evidence=x.get('evidence')))
         n['student_corrections_' + x['action']] += 1
+    if sparse:
+        original_stu.clear()
+        original_stu.update(stu)
+        original_n.clear()
+        original_n.update(n)
 
 
 def gather(ctx):

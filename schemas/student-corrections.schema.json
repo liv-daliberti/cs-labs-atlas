@@ -110,259 +110,7 @@
     "type": "array",
     "minItems": 1,
     "items": {
-     "type": "object",
-     "required": [
-      "type",
-      "years",
-      "sources"
-     ],
-     "properties": {
-      "type": {
-       "description": "replace_sources: the relation type (default researched_advising).",
-       "type": "string",
-       "pattern": "^(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)$"
-      },
-      "years": {
-       "description": "Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim.",
-       "type": "array",
-       "items": {
-        "type": "integer"
-       },
-       "minItems": 0
-      },
-      "role": {
-       "description": "replace_sources: the role.",
-       "type": [
-        "string",
-        "null"
-       ]
-      },
-      "sources": {
-       "type": "array",
-       "minItems": 1,
-       "items": {
-        "allOf": [
-         {
-          "$ref": "#/$defs/evidence"
-         },
-         {
-          "required": [
-           "quote"
-          ],
-          "properties": {
-           "quote": {
-            "type": "string",
-            "pattern": "\\S"
-           }
-          }
-         }
-        ]
-       }
-      },
-      "student_period_unproven": {
-       "description": "A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing.",
-       "type": "boolean"
-      },
-      "qualification": {
-       "type": "string",
-       "description": "Source-local limits on the asserted role, relationship or period."
-      },
-      "years_basis": {
-       "type": "string",
-       "description": "The reviewed source-local basis for the listed years; a point does not imply an interval."
-      },
-      "formal_source_scope_limits": {
-       "type": "array",
-       "items": {
-        "type": "object"
-       },
-       "description": "Preserved source-specific author and adviser binding limits; not affirmative membership proof."
-      },
-      "reviewed_verification_disposition": {
-       "type": "string",
-       "description": "The independently reviewed qualification of retained source context."
-      },
-      "unverified_legacy_context": {
-       "type": "boolean",
-       "const": true,
-       "description": "Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim."
-      },
-      "historical_graduate_episode": {
-       "type": "boolean",
-       "description": "Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes."
-      }
-     },
-     "allOf": [
-      {
-       "anyOf": [
-        {
-         "properties": {
-          "student_period_unproven": {
-           "const": false
-          }
-         }
-        },
-        {
-         "required": [
-          "role"
-         ],
-         "properties": {
-          "role": {
-           "const": "member"
-          }
-         }
-        }
-       ]
-      },
-      {
-       "anyOf": [
-        {
-         "properties": {
-          "years": {
-           "minItems": 1
-          }
-         }
-        },
-        {
-         "required": [
-          "type",
-          "role"
-         ],
-         "properties": {
-          "type": {
-           "const": "researched_membership"
-          },
-          "role": {
-           "const": "visitor"
-          }
-         }
-        },
-        {
-         "required": [
-          "type",
-          "role",
-          "student_period_unproven"
-         ],
-         "properties": {
-          "type": {
-           "const": "researched_membership"
-          },
-          "role": {
-           "const": "member"
-          },
-          "student_period_unproven": {
-           "const": true
-          }
-         }
-        },
-        {
-         "required": [
-          "type",
-          "historical_graduate_episode",
-          "role",
-          "qualification"
-         ],
-         "properties": {
-          "type": {
-           "enum": [
-            "researched_membership",
-            "direct_lab_membership"
-           ]
-          },
-          "historical_graduate_episode": {
-           "const": true
-          },
-          "role": {
-           "enum": [
-            "phd_alumnus",
-            "masters_alumnus"
-           ]
-          },
-          "qualification": {
-           "type": "string",
-           "pattern": "\\S"
-          },
-          "student_period_unproven": {
-           "const": false
-          }
-         }
-        }
-       ]
-      },
-      {
-       "anyOf": [
-        {
-         "properties": {
-          "unverified_legacy_context": {
-           "const": false
-          }
-         }
-        },
-        {
-         "required": [
-          "unverified_legacy_context",
-          "type",
-          "role",
-          "years",
-          "student_period_unproven"
-         ],
-         "properties": {
-          "unverified_legacy_context": {
-           "const": true
-          },
-          "type": {
-           "const": "researched_membership"
-          },
-          "role": {
-           "const": "member"
-          },
-          "years": {
-           "const": []
-          },
-          "student_period_unproven": {
-           "const": true
-          }
-         }
-        }
-       ]
-      },
-      {
-       "anyOf": [
-        {
-         "properties": {
-          "historical_graduate_episode": {
-           "const": false
-          }
-         }
-        },
-        {
-         "required": [
-          "historical_graduate_episode",
-          "role",
-          "qualification"
-         ],
-         "properties": {
-          "historical_graduate_episode": {
-           "const": true
-          },
-          "role": {
-           "enum": [
-            "phd_alumnus",
-            "masters_alumnus"
-           ]
-          },
-          "qualification": {
-           "type": "string",
-           "pattern": "\\S"
-          },
-          "student_period_unproven": {
-           "const": false
-          }
-         }
-        }
-       ]
-      }
-     ]
+     "$ref": "#/$defs/relation"
     }
    },
    "roles": {
@@ -373,9 +121,38 @@
      "type": "string",
      "pattern": "\\S"
     }
+   },
+   "relation_updates": {
+    "description": "Guarded sparse replacement of existing relation indices, mutually exclusive with full relations. Require the exact whole-member preimage and each exact relation preimage; indices are unique integers within the existing list. Every revised relation is strictly validated. Unchanged legacy relations retain all fields and order. The runtime applies the correction batch atomically when sparse updates are present.",
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "index",
+      "expected_relation_sha256",
+      "relation"
+     ],
+     "properties": {
+      "index": {
+       "type": "integer",
+       "minimum": 0,
+       "description": "Exact existing zero-based relation index; duplicates and out-of-bounds indices fail closed."
+      },
+      "expected_relation_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$",
+       "description": "SHA256 of the complete existing relation, using the same canonical UTF-8 JSON encoding as the member preimage."
+      },
+      "relation": {
+       "$ref": "#/$defs/relation"
+      }
+     }
+    }
    }
   },
-  "$comment": "rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and sourced relation episodes.",
+  "$comment": "rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and exactly one of complete reviewed relations or strict sparse relation_updates. Sparse indices and relation hashes are checked against the actual unchanged member before any batch mutation.",
   "allOf": [
    {
     "anyOf": [
@@ -414,9 +191,42 @@
        }
       },
       "required": [
-       "relations",
        "expected_member_sha256"
+      ],
+      "oneOf": [
+       {
+        "required": [
+         "relations"
+        ]
+       },
+       {
+        "required": [
+         "relation_updates"
+        ]
+       }
       ]
+     }
+    ]
+   },
+   {
+    "oneOf": [
+     {
+      "properties": {
+       "relation_updates": {
+        "type": "null"
+       }
+      }
+     },
+     {
+      "required": [
+       "relation_updates",
+       "expected_member_sha256"
+      ],
+      "properties": {
+       "action": {
+        "const": "replace_relations"
+       }
+      }
      }
     ]
    }
@@ -462,6 +272,344 @@
    "required": [
     "url",
     "sha256"
+   ]
+  },
+  "relation": {
+   "type": "object",
+   "required": [
+    "type",
+    "years",
+    "sources"
+   ],
+   "properties": {
+    "type": {
+     "description": "replace_sources: the relation type (default researched_advising).",
+     "type": "string",
+     "pattern": "^(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)$"
+    },
+    "years": {
+     "description": "Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim.",
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 0
+    },
+    "role": {
+     "description": "replace_sources: the role.",
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "sources": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "allOf": [
+       {
+        "$ref": "#/$defs/evidence"
+       },
+       {
+        "required": [
+         "quote"
+        ],
+        "properties": {
+         "quote": {
+          "type": "string",
+          "pattern": "\\S"
+         }
+        }
+       }
+      ]
+     }
+    },
+    "student_period_unproven": {
+     "description": "A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing.",
+     "type": "boolean"
+    },
+    "qualification": {
+     "type": "string",
+     "description": "Source-local limits on the asserted role, relationship or period."
+    },
+    "years_basis": {
+     "type": "string",
+     "description": "The reviewed source-local basis for the listed years; a point does not imply an interval."
+    },
+    "formal_source_scope_limits": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     },
+     "description": "Preserved source-specific author and adviser binding limits; not affirmative membership proof."
+    },
+    "reviewed_verification_disposition": {
+     "type": "string",
+     "description": "The independently reviewed qualification of retained source context."
+    },
+    "unverified_legacy_context": {
+     "type": "boolean",
+     "const": true,
+     "description": "Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim."
+    },
+    "historical_graduate_episode": {
+     "type": "boolean",
+     "description": "Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes."
+    },
+    "graduate_level_unproven": {
+     "type": "boolean",
+     "description": "Explicit reviewed known student episode whose undergraduate versus graduate level is unresolved. Preserve genuine membership, source dates and student-paper eligibility; withhold unsupported graduate coverage only. Requires role student, a nonempty source qualification and valid sources. It cannot assert a known PhD/Masters or an unproven student period on the same episode."
+    }
+   },
+   "allOf": [
+    {
+     "anyOf": [
+      {
+       "properties": {
+        "student_period_unproven": {
+         "const": false
+        }
+       }
+      },
+      {
+       "required": [
+        "role"
+       ],
+       "properties": {
+        "role": {
+         "const": "member"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "properties": {
+        "years": {
+         "minItems": 1
+        }
+       }
+      },
+      {
+       "required": [
+        "type",
+        "role"
+       ],
+       "properties": {
+        "type": {
+         "const": "researched_membership"
+        },
+        "role": {
+         "const": "visitor"
+        }
+       }
+      },
+      {
+       "required": [
+        "type",
+        "role",
+        "student_period_unproven"
+       ],
+       "properties": {
+        "type": {
+         "const": "researched_membership"
+        },
+        "role": {
+         "const": "member"
+        },
+        "student_period_unproven": {
+         "const": true
+        }
+       }
+      },
+      {
+       "required": [
+        "type",
+        "historical_graduate_episode",
+        "role",
+        "qualification"
+       ],
+       "properties": {
+        "type": {
+         "enum": [
+          "researched_membership",
+          "direct_lab_membership"
+         ]
+        },
+        "historical_graduate_episode": {
+         "const": true
+        },
+        "role": {
+         "enum": [
+          "phd_alumnus",
+          "masters_alumnus"
+         ]
+        },
+        "qualification": {
+         "type": "string",
+         "pattern": "\\S"
+        },
+        "student_period_unproven": {
+         "const": false
+        }
+       }
+      },
+      {
+       "required": [
+        "type",
+        "graduate_level_unproven",
+        "role",
+        "qualification"
+       ],
+       "properties": {
+        "type": {
+         "enum": [
+          "researched_membership",
+          "direct_lab_membership"
+         ]
+        },
+        "role": {
+         "const": "student"
+        },
+        "qualification": {
+         "type": "string",
+         "pattern": "\\S"
+        },
+        "student_period_unproven": {
+         "const": false
+        },
+        "graduate_level_unproven": {
+         "const": true
+        },
+        "historical_graduate_episode": {
+         "const": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "properties": {
+        "unverified_legacy_context": {
+         "const": false
+        }
+       }
+      },
+      {
+       "required": [
+        "unverified_legacy_context",
+        "type",
+        "role",
+        "years",
+        "student_period_unproven"
+       ],
+       "properties": {
+        "unverified_legacy_context": {
+         "const": true
+        },
+        "type": {
+         "const": "researched_membership"
+        },
+        "role": {
+         "const": "member"
+        },
+        "years": {
+         "const": []
+        },
+        "student_period_unproven": {
+         "const": true
+        }
+       }
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "properties": {
+        "historical_graduate_episode": {
+         "const": false
+        }
+       }
+      },
+      {
+       "required": [
+        "historical_graduate_episode",
+        "role",
+        "qualification"
+       ],
+       "properties": {
+        "historical_graduate_episode": {
+         "const": true
+        },
+        "role": {
+         "enum": [
+          "phd_alumnus",
+          "masters_alumnus"
+         ]
+        },
+        "qualification": {
+         "type": "string",
+         "pattern": "\\S"
+        },
+        "student_period_unproven": {
+         "const": false
+        }
+       }
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "properties": {
+        "graduate_level_unproven": {
+         "const": false
+        }
+       }
+      },
+      {
+       "required": [
+        "graduate_level_unproven",
+        "role",
+        "qualification",
+        "type"
+       ],
+       "properties": {
+        "graduate_level_unproven": {
+         "const": true
+        },
+        "role": {
+         "const": "student"
+        },
+        "type": {
+         "enum": [
+          "researched_advising",
+          "researched_membership",
+          "direct_lab_membership"
+         ]
+        },
+        "qualification": {
+         "type": "string",
+         "pattern": "\\S"
+        },
+        "student_period_unproven": {
+         "const": false
+        },
+        "historical_graduate_episode": {
+         "const": false
+        },
+        "unverified_legacy_context": {
+         "const": false
+        }
+       }
+      }
+     ]
+    }
    ]
   }
  }

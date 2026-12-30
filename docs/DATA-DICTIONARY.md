@@ -2974,20 +2974,13 @@ The file is an array of items.
 | `[].role` | string \| null | no | replace_sources: the role. |  |  |
 | `[].sources` | array of `evidence` | no | replace_sources: the new sources. |  |  |
 | `[].expected_member_sha256` | string | no | Optional exact whole-member preimage guard: SHA256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True and compact comma/colon separators, omitting no fields. All applicable guards are checked before any correction; changed roles, years, aliases, sources or independent relations require review. | pattern `^[0-9a-f]{64}$` |  |
-| `[].relations` | array of object | no | replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote. | at least 1 item(s) |  |
-| `[].relations[]` | object | — |  |  |  |
-| `[].relations[].type` | string | yes | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |
-| `[].relations[].years` | array of integer | yes | Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim. |  |  |
-| `[].relations[].role` | string \| null | no | replace_sources: the role. |  |  |
-| `[].relations[].sources` | array of any | yes |  | at least 1 item(s) |  |
-| `[].relations[].student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
-| `[].relations[].qualification` | string | no | Source-local limits on the asserted role, relationship or period. |  |  |
-| `[].relations[].years_basis` | string | no | The reviewed source-local basis for the listed years; a point does not imply an interval. |  |  |
-| `[].relations[].formal_source_scope_limits` | array of object | no | Preserved source-specific author and adviser binding limits; not affirmative membership proof. |  |  |
-| `[].relations[].reviewed_verification_disposition` | string | no | The independently reviewed qualification of retained source context. |  |  |
-| `[].relations[].unverified_legacy_context` | boolean | no | Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim. | always `true` |  |
-| `[].relations[].historical_graduate_episode` | boolean | no | Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes. |  |  |
+| `[].relations` | array of `relation` | no | replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote. | at least 1 item(s) |  |
 | `[].roles` | array of string | no | Optional complete displayed role replacement, permitted only with a guarded evidence replacement. | at least 1 item(s); items: pattern `\S` |  |
+| `[].relation_updates` | array of object | no | Guarded sparse replacement of existing relation indices, mutually exclusive with full relations. Require the exact whole-member preimage and each exact relation preimage; indices are unique integers within the existing list. Every revised relation is strictly validated. Unchanged legacy relations retain all fields and order. The runtime applies the correction batch atomically when sparse updates are present. | at least 1 item(s) |  |
+| `[].relation_updates[]` | object | — |  | no other keys |  |
+| `[].relation_updates[].index` | integer | yes | Exact existing zero-based relation index; duplicates and out-of-bounds indices fail closed. | at least 0 |  |
+| `[].relation_updates[].expected_relation_sha256` | string | yes | SHA256 of the complete existing relation, using the same canonical UTF-8 JSON encoding as the member preimage. | pattern `^[0-9a-f]{64}$` |  |
+| `[].relation_updates[].relation` | `relation` (shape below) | yes |  |  |  |
 
 ### student-corrections: shape `evidence`
 
@@ -3001,9 +2994,26 @@ An evidence item (url, sha256, verbatim quote; free-form extras).
 | `capture_url` | string \| null | no | The capture. |  |  |
 | `observed` | string \| null | no | When seen. |  |  |
 
+### student-corrections: shape `relation`
+
+| Field | Type | Required | Meaning | Allowed values | Rules |
+|---|---|---|---|---|---|
+| `type` | string | yes | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |
+| `years` | array of integer | yes | Reviewed episode years. Unknown-time researched visitor/member context or an explicitly reviewed historical graduate membership may retain []. No inferred date or undated advising claim. |  |  |
+| `role` | string \| null | no | replace_sources: the role. |  |  |
+| `sources` | array of any | yes |  | at least 1 item(s) |  |
+| `student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |
+| `qualification` | string | no | Source-local limits on the asserted role, relationship or period. |  |  |
+| `years_basis` | string | no | The reviewed source-local basis for the listed years; a point does not imply an interval. |  |  |
+| `formal_source_scope_limits` | array of object | no | Preserved source-specific author and adviser binding limits; not affirmative membership proof. |  |  |
+| `reviewed_verification_disposition` | string | no | The independently reviewed qualification of retained source context. |  |  |
+| `unverified_legacy_context` | boolean | no | Explicitly nonaffirmative retained provenance only: no verified PI membership, student role, year or absence is asserted. Requires generic researched membership, empty years and an unproven student period. Preserving an entirely contextual record creates no student link and exempts no affirmative programme claim. | always `true` |  |
+| `historical_graduate_episode` | boolean | no | Explicit reviewed historical PhD or Masters episode, supported by actual former/alumni/ended-phase source context and a qualification. Retain unknown dates and genuine separate current graduate episodes. |  |  |
+| `graduate_level_unproven` | boolean | no | Explicit reviewed known student episode whose undergraduate versus graduate level is unresolved. Preserve genuine membership, source dates and student-paper eligibility; withhold unsupported graduate coverage only. Requires role student, a nonempty source qualification and valid sources. It cannot assert a known PhD/Masters or an unproven student period on the same episode. |  |  |
+
 Constraints:
 
-- `[]`: rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and sourced relation episodes.
+- `[]`: rename needs name; replace_sources needs years and sources; replace_relations needs a whole-member guard and exactly one of complete reviewed relations or strict sparse relation_updates. Sparse indices and relation hashes are checked against the actual unchanged member before any batch mutation.
 
 ## `hierarchy/student-identity-review.json`
 
