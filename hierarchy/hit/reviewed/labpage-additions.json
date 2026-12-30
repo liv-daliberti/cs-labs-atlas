@@ -1,6 +1,6 @@
 {
  "school": "hit",
- "generated_at": "2026-11-18T03:00:56+00:00",
+ "generated_at": "2026-12-30T02:46:22+00:00",
  "tool": "tools/labpage_audit.py",
  "standard": "docs/LAB-PAGES.md",
  "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
@@ -9,5 +9,661 @@
   "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
  },
  "students": [],
- "papers": []
+ "papers": [
+  {
+   "pi": "李文瑞",
+   "key": "labpage:a7da335cb0e73ae991bff93d1d92ea66dffc8183",
+   "title": "Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding",
+   "year": 2026,
+   "doi": "10.1145/3767308.3836160",
+   "venue": "ACM International Conference on Multimedia (ACM MM)",
+   "byline": [
+    "Yeyu Chai",
+    "Wei Han",
+    "Haoyu Zhuang",
+    "Rui Zhao",
+    "Wenrui Li",
+    "Xiaopeng Fan"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7225886520",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Harbin Institute of Technology",
+     "text: Harbin Institute of Technology, Harbin, China"
+    ],
+    "institutions": [
+     "Harbin Institute of Technology"
+    ],
+    "raw_affiliations": [
+     "Harbin Institute of Technology, Harbin, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225886520",
+     "authorships": [
+      {
+       "raw_author_name": "Yeyu Chai",
+       "author": {
+        "id": "https://openalex.org/A5040958141"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wei Han",
+       "author": {
+        "id": "https://openalex.org/A5101675585"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      {
+       "raw_author_name": "Haoyu Zhuang",
+       "author": {
+        "id": "https://openalex.org/A5161579910"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      {
+       "raw_author_name": "Rui Zhao",
+       "author": {
+        "id": "https://openalex.org/A5009765429"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Wenrui Li",
+       "author": {
+        "id": "https://openalex.org/A5100371213"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      {
+       "raw_author_name": "Xiaopeng Fan",
+       "author": {
+        "id": "https://openalex.org/A5079412089"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Harbin, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://liwrui.github.io/#-publications",
+     "capture_url": null,
+     "sha256": "5454e528f041e1872fb28f27d341c312c740cc8c184e98bd83d36222712755fb",
+     "quote": "Yeyu Chai, Wei Han, Haoyu Zhuang, Rui Zhao, Wenrui Li # , Xiaopeng Fan , “Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding”, in ACM International Conference on Multimedia (ACM MM), 2026.",
+     "listed_title": "Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ccf96e5194ee2fde"
+  },
+  {
+   "pi": "李文瑞",
+   "key": "labpage:794c7bd4e6d71b82133af65bbfebb9e208ee4de3",
+   "title": "ControlScene: Controllable Text‐to‐3D Scene Generation via Structured Layout Priors",
+   "year": 2026,
+   "doi": "10.1049/cit2.70192",
+   "venue": "CAAI Transactions on Intelligence Technology",
+   "byline": [
+    "Ruyi Zhang",
+    "Zhi Zhou",
+    "Wenke Quan",
+    "Wenrui Li",
+    "Wangmeng Zuo",
+    "Xiaopeng Fan"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7225744851",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Harbin Institute of Technology",
+     "text: Faculty of Computing Harbin Institute of Technology  Harbin China"
+    ],
+    "institutions": [
+     "Harbin Institute of Technology"
+    ],
+    "raw_affiliations": [
+     "Faculty of Computing Harbin Institute of Technology  Harbin China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225744851",
+     "authorships": [
+      {
+       "raw_author_name": "Ruyi Zhang",
+       "author": {
+        "id": "https://openalex.org/A5161398791"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhi Zhou",
+       "author": {
+        "id": "https://openalex.org/A5033935199"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenke Quan",
+       "author": {
+        "id": "https://openalex.org/A5161385318"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenrui Li",
+       "author": {
+        "id": "https://openalex.org/A5100371213"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      },
+      {
+       "raw_author_name": "Wangmeng Zuo",
+       "author": {
+        "id": "https://openalex.org/A5100636655"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      },
+      {
+       "raw_author_name": "Xiaopeng Fan",
+       "author": {
+        "id": "https://openalex.org/A5100852882"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Faculty of Computing Harbin Institute of Technology  Harbin China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://liwrui.github.io/#-publications",
+     "capture_url": null,
+     "sha256": "5454e528f041e1872fb28f27d341c312c740cc8c184e98bd83d36222712755fb",
+     "quote": "Ruyi Zhang, Zhi Zhou, Wenke Quan, Wenrui Li , Wangmeng Zuo and Xiaopeng Fan. “ControlScene: Controllable Text-to-3D Scene Generation via Structured Layout Priors,” in CAAI Transactions on Intelligence Technology (CAAI-A), 2026.",
+     "listed_title": "ControlScene: Controllable Text-to-3D Scene Generation via Structured Layout Priors",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "b335021806fcf3fb"
+  },
+  {
+   "pi": "李文瑞",
+   "key": "labpage:055d017b3ce00e7a7d9234a0cef163263290a5a7",
+   "title": "Just Noticeable Difference Modeling for Deep Visual Features",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2601.21933",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Zhao, Rui",
+    "Li, Wenrui",
+    "Zhu, Lin",
+    "Zheng, Yajing",
+    "Lin, Weisi"
+   ],
+   "arxiv": "2601.21933",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7126205856",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Harbin Institute of Technology",
+     "text: Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, China"
+    ],
+    "institutions": [
+     "Harbin Institute of Technology"
+    ],
+    "raw_affiliations": [
+     "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7126205856",
+     "authorships": [
+      {
+       "raw_author_name": "Zhao, Rui",
+       "author": {
+        "id": "https://openalex.org/A5134108332"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Computing and Data Science, Nanyang Technological University, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Li, Wenrui",
+       "author": {
+        "id": "https://openalex.org/A5124311976"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhu, Lin",
+       "author": {
+        "id": "https://openalex.org/A5124448486"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I25254941",
+         "display_name": "Beijing Normal University",
+         "lineage": [
+          "https://openalex.org/I25254941"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Artificial Intelligence, Beijing Normal University, Beijing, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zheng, Yajing",
+       "author": {
+        "id": "https://openalex.org/A5091300776"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I20231570",
+         "display_name": "Peking University",
+         "lineage": [
+          "https://openalex.org/I20231570"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science, Peking University, Beijing, China"
+       ]
+      },
+      {
+       "raw_author_name": "Lin, Weisi",
+       "author": {
+        "id": "https://openalex.org/A5124455472"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Computing and Data Science, Nanyang Technological University, Singapore"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://liwrui.github.io/#-publications",
+     "capture_url": null,
+     "sha256": "5454e528f041e1872fb28f27d341c312c740cc8c184e98bd83d36222712755fb",
+     "quote": "Rui Zhao, Wenrui Li , Lin Zhu, Yajing Zheng, Weisi Lin. “Just Noticeable Difference Modeling for Deep Visual Features”, in ICML, 2026.",
+     "listed_title": "Just Noticeable Difference Modeling for Deep Visual Features",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "fe0b53a7aa99adaa"
+  },
+  {
+   "pi": "李文瑞",
+   "key": "labpage:35f4adc900379674dafff052a41e896d371288b3",
+   "title": "UrbanQGS: Large-scale urban surface reconstruction via analytic curvature consistency in quadratic Gaussian splatting",
+   "year": 2026,
+   "doi": "10.1016/j.isprsjprs.2026.09.044",
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "byline": [
+    "Yuanhang Cheng",
+    "Zhe Yang",
+    "Juan Lei",
+    "Jisheng Chu",
+    "Wenrui Li",
+    "Zheng Xu",
+    "Zhuo Chen",
+    "Gang Chen"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7222056698",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Harbin Institute of Technology",
+     "text: Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, 150001, China"
+    ],
+    "institutions": [
+     "Harbin Institute of Technology"
+    ],
+    "raw_affiliations": [
+     "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, 150001, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7222056698",
+     "authorships": [
+      {
+       "raw_author_name": "Yuanhang Cheng",
+       "author": {
+        "id": "https://openalex.org/A5158774560"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I169689159",
+         "display_name": "PLA Information Engineering University",
+         "lineage": [
+          "https://openalex.org/I169689159"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Geospatial Information, Information Engineering University, Zhengzhou, 450000, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhe Yang",
+       "author": {
+        "id": "https://openalex.org/A5130394369"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, 150001, China"
+       ]
+      },
+      {
+       "raw_author_name": "Juan Lei",
+       "author": {
+        "id": "https://openalex.org/A5054291374"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I169689159",
+         "display_name": "PLA Information Engineering University",
+         "lineage": [
+          "https://openalex.org/I169689159"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Geospatial Information, Information Engineering University, Zhengzhou, 450000, China"
+       ]
+      },
+      {
+       "raw_author_name": "Jisheng Chu",
+       "author": {
+        "id": "https://openalex.org/A5043632677"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, 150001, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenrui Li",
+       "author": {
+        "id": "https://openalex.org/A5100371213"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Technology, Harbin Institute of Technology, Harbin, 150001, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zheng Xu",
+       "author": {
+        "id": "https://openalex.org/A5101283231"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I169689159",
+         "display_name": "PLA Information Engineering University",
+         "lineage": [
+          "https://openalex.org/I169689159"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Geospatial Information, Information Engineering University, Zhengzhou, 450000, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhuo Chen",
+       "author": {
+        "id": "https://openalex.org/A5100345102"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I169689159",
+         "display_name": "PLA Information Engineering University",
+         "lineage": [
+          "https://openalex.org/I169689159"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Geospatial Information, Information Engineering University, Zhengzhou, 450000, China"
+       ]
+      },
+      {
+       "raw_author_name": "Gang Chen",
+       "author": {
+        "id": "https://openalex.org/A5152098805"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I169689159",
+         "display_name": "PLA Information Engineering University",
+         "lineage": [
+          "https://openalex.org/I169689159"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Geospatial Information, Information Engineering University, Zhengzhou, 450000, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://liwrui.github.io/#-publications",
+     "capture_url": null,
+     "sha256": "5454e528f041e1872fb28f27d341c312c740cc8c184e98bd83d36222712755fb",
+     "quote": "Yuanhang Cheng, Zhe Yang, Juan Lei, Jisheng Chu, Wenrui Li, Zheng Xu, Zhuo Chen and Gang Chen*. “UrbanQGS: Large-Scale Urban Surface Reconstruction via Analytic Curvature Consistency in Quadratic Gaussian Splatting”, in ISPRS J. Photogramm. Remote Sens, 2026.",
+     "listed_title": "UrbanQGS: Large-Scale Urban Surface Reconstruction via Analytic Curvature Consistency in Quadratic Gaussian Splatting",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "3f9fb937dac451e7"
+  }
+ ]
 }
