@@ -79,6 +79,24 @@ def _after_last_author(rest):
     return None
 
 
+# link labels a publication list prints after the venue ('... CoNEXT, 2026 Annotated slides Slides (PowerPoint)')
+LINK_LABELS = re.compile(r'(?:\s+(?:annotated slides|slides(?: \((?:powerpoint|pdf)\))?|pdf|code|video|poster|bibtex|project page|github)(?!\w)\.?)+\s*$',
+                         re.I)
+REPOSITORY = re.compile(r'(?i)\brepository\b|\bdspace\b|\beprints?\b|\binstitutional\b|\bscholarship@')
+
+
+def _strip_link_labels(v):
+    if not v:
+        return v
+    out = LINK_LABELS.sub('', v).rstrip(' ,;')
+    return out if out else v
+
+
+def is_repository_venue(v):
+    """An index 'venue' that is only the repository holding a copy (an institutional repository), not where it appeared."""
+    return bool(v and REPOSITORY.search(v))
+
+
 def clean_venue(venue, names=()):
     """The venue without personal names: None when it is only the PI's / byline names or a run of personal names; the
     real venue when one follows a leading byline; else unchanged."""
@@ -103,13 +121,18 @@ def clean_venue(venue, names=()):
                 continue
             break
     if hits:
-        return _after_last_author(v[pos:].strip())
+        return _strip_link_labels(_after_last_author(v[pos:].strip()))
+    # the last author's family name left over in front of the venue: 'A. Gupta Workshop on ...' split after 'A.'
+    fams = {w[-1].lower() for w in (re.split(r'[\s.]+', (n or '').split(',')[0].strip()) for n in names) if w and len(w[-1]) > 1}
+    first, _, rest = v.partition(' ')
+    if first.lower().strip(',') in fams and rest and VENUE_OPENER.match(rest):
+        return _strip_link_labels(rest)
     segs = [s.split() for s in re.split(r'\s*[,;&]\s*|\s+and\s+', v.strip(' .*†')) if s.strip()]
     if len(segs) >= 2 and all(_person(s) for s in segs):
         return None
     if len(segs) == 1 and len(segs[0]) == 3 and _person(segs[0]) and _is_given(segs[0][0]) and re.fullmatch(r'[A-Z]\.', segs[0][1]):
         return None  # 'Ali R. Butt'
-    return venue
+    return _strip_link_labels(venue)
 
 
 def _whole(head):
@@ -145,6 +168,10 @@ def clean_title_byline(title, names=(), quote=None):
     cut = _split_at_initial(title.rstrip(' .'), quote)
     if cut:
         return cut
+    t = title.rstrip(' .')
+    m = re.search(r'\s+by\s+[A-Z]$', t)  # 'Title by X' cut inside 'Title by X. Jin, Y. Park, ...'
+    if m and quote and re.search(re.escape(t) + r"\.\s+[^\W\d_a-z][\w'’-]+\s*[,;]", re.sub(r'\s+', ' ', quote)) and _whole(t[:m.start()]):
+        return t[:m.start()]
     pats, head, hits = _name_patterns(names), title.rstrip(' .,;*†'), 0
     while pats:
         for p in pats:

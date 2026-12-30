@@ -49,7 +49,7 @@ import mpcap  # noqa: E402  (tools/mpcap.py; was hierarchy/missing-pi-tools/, do
 import atlas_paths as P  # noqa: E402  (every path in one place)
 from pihier.common import school_scope_work  # noqa: E402
 from pihier.papers import _authorship_school_via  # noqa: E402
-from labpage_meta import clean_title_byline, clean_venue  # noqa: E402
+from labpage_meta import clean_title_byline, clean_venue, is_repository_venue  # noqa: E402
 
 
 def D(name, school=None, write=False):
@@ -550,6 +550,8 @@ def accepted_metadata(x, cw, pi_names):
     venue = cw.get('venue')
     if not venue or venue == x['row'].get('venue'):
         venue = clean_venue(x['row'].get('venue'), names)
+    elif is_repository_venue(venue):  # the index names only the repository holding a copy: the lab page's venue says where it appeared
+        venue = clean_venue(x['row'].get('venue'), names) or venue
     return title, venue
 
 

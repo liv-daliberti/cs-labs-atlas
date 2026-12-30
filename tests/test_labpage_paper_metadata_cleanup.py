@@ -83,6 +83,31 @@ def test_accepted_row_metadata():
     assert LR.accepted_metadata(x, index, ['Thomas Hartvigsen']) == ('An Indexed Title', None)
 
 
+def test_title_cut_at_by_initial():
+    t = 'Attention-based Domain Adaptation for Time Series Forecasting by X'
+    q = t + '. Jin, Y. Park, D. Maddix, Y. Wang, X. Yan, 2021 [ arxiv ]'
+    assert M.clean_title_byline(t, [], q) == 'Attention-based Domain Adaptation for Time Series Forecasting'
+    assert M.clean_title_byline('Stand by Me', [], 'Stand by Me. ICML 2024') == 'Stand by Me'
+    assert M.clean_title_byline('A Note on Learning by X', [], 'A Note on Learning by X. 2024') == 'A Note on Learning by X'
+
+
+def test_leftover_family_name_and_link_labels_before_and_after_the_venue():
+    byline = ['Jaber Daneshamooz', 'Walter Willinger', 'Arpit Gupta']
+    v = 'Gupta Workshop on Network Traffic Classification — Reloaded (NTC-R), co-located with ACM CoNEXT, 2026 Annotated slides Slides (PowerPoint)'
+    assert M.clean_venue(v, byline) == 'Workshop on Network Traffic Classification — Reloaded (NTC-R), co-located with ACM CoNEXT, 2026'
+    assert M.clean_venue('Gupta Lab Notes', byline) == 'Gupta Lab Notes'
+    assert M.clean_venue('Workshop on Data', []) == 'Workshop on Data'
+    assert M.clean_venue('ICML 2024 PDF Code', []) == 'ICML 2024'
+
+
+def test_repository_venue_yields_to_the_listed_venue():
+    x = dict(title='Sampling Is Not Curiosity', row=dict(quote='', venue='NeurIPS 2026 (Position Paper) Spotlight'))
+    repo = 'King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)'
+    assert LR.accepted_metadata(x, dict(title='Sampling Is Not Curiosity', venue=repo), [])[1] == 'NeurIPS 2026 (Position Paper) Spotlight'
+    x2 = dict(title='T', row=dict(quote='', venue=None))
+    assert LR.accepted_metadata(x2, dict(title='T', venue=repo), [])[1] == repo
+
+
 def test_entry_splitter_does_not_end_the_title_at_an_initial():
     bs4 = pytest.importorskip('bs4')
     sys.path.insert(0, str(Path(__file__).resolve().parents[1].joinpath('hier' + 'archy', 'labpage-tools-princeton-mit')))  # route-ok: tracked toolkit code
