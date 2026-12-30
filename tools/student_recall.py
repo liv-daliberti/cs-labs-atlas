@@ -1015,16 +1015,72 @@ def _pi_literal_name_matches(source_name, sampled_pi):
     return position == len(source)
 
 
-def _faculty_quote_names(name, quote):
-    """A local named faculty title, never a neighboring student's/staff role."""
+def _faculty_section_quote_names(name, quote, raw):
+    """A literal name-only Person card under an actual visible Faculty heading.
+
+    This is only evidence of a shared roster's faculty, never an individual
+    adviser binding. Navigation, hidden markup, publications and subsequent
+    student/visitor sections cannot confer that role.
+    """
+    if not raw or raw.startswith(b'%PDF-') or norm_text(quote) != norm_text(name):
+        return False
+    from bs4 import BeautifulSoup
+
+    source = decode_page(raw)
+    if not re.search(r'(?i)<(?:html|body)\b', source):
+        return False
+    soup = BeautifulSoup(without_hidden_html(source), 'html.parser')
+
+    def visible(node):
+        for parent in (node, *node.parents):
+            if getattr(parent, 'name', None) in ('nav', 'header', 'footer', 'aside', 'template'):
+                return False
+            attrs = getattr(parent, 'attrs', None) or {}
+            if 'hidden' in attrs or str(attrs.get('aria-hidden', '')).casefold() == 'true':
+                return False
+            if re.search(r'(?:display\s*:\s*none|visibility\s*:\s*hidden)', attrs.get('style', ''), re.I):
+                return False
+            label = str(attrs.get('id', '')) + ' ' + ' '.join(attrs.get('class', []))
+            if re.search(r'\b(?:publications?|bibliography|references?|navigation)\b', label, re.I):
+                return False
+        return True
+
+    def visible_text(node):
+        return ' '.join(str(text) for text in node.find_all(string=True) if visible(text))
+
+    headings = {'h1', 'h2', 'h3', 'h4', 'h5', 'h6'}
+    for heading in soup.find_all(headings):
+        if norm_text(visible_text(heading)) not in ('faculty', 'faculty members') or not visible(heading):
+            continue
+        subsection = ''
+        for node in heading.next_elements:
+            if getattr(node, 'name', None) in headings:
+                if int(node.name[1]) <= int(heading.name[1]):
+                    break
+                subsection = norm_text(visible_text(node))
+            attrs = getattr(node, 'attrs', None) or {}
+            if 'itemscope' not in attrs or attrs.get('itemtype') not in (
+                    'http://schema.org/Person', 'https://schema.org/Person'):
+                continue
+            if subsection not in ('', 'faculty', 'faculty members', norm_text(name)):
+                continue
+            if visible(node) and norm_text(visible_text(node)) == norm_text(name):
+                return True
+    return False
+
+
+def _faculty_quote_names(name, quote, raw=None):
+    """A local faculty title or a structurally explicit name-only faculty card."""
     if not isinstance(name, str) or not isinstance(quote, str) or not norm_text(name):
         return False
     n, q = re.escape(norm_text(name)), norm_text(quote)
     # Prefix Professor/Prof is itself a faculty title; Dr alone is not.
     prefix = rf'^(?:professor|prof\.?)\s+{n}(?:\b|$)'
-    title = r'(?:(?:assistant|associate|research|full|university)\s+)*(?:professor|reader|lecturer)\b'
-    suffix = rf'^(?:dr\.?\s+)?{n}\s*[,:(–—-]*\s*{title}'
-    return bool(re.search(prefix, q) or re.search(suffix, q))
+    title = (r'(?:(?:assistant|associate|research|full|university)\s+)*(?:professor|reader|lecturer)\b|'
+             r'(?:group\s+)?co-investigator and (?:associate\s+)?member of faculty\b')
+    suffix = rf'^(?:dr\.?\s+)?{n}\s*[,:(–—-]*\s*(?:ph\.?d\.?\s*[.,:–—-]*\s*)?(?:{title})'
+    return bool(re.search(prefix, q) or re.search(suffix, q) or
+                _faculty_section_quote_names(name, quote, raw))
 
 
 def _pi_identity_key(name):
@@ -1119,14 +1175,17 @@ def pi_attribution_findings(e, h, conn, sampled_pi, pages):
     context_quote = norm_text(context_quote) if isinstance(context_quote, str) else ''
     if not re.search(r'\b(?:people|team|members|faculty|academic staff)\b', context_quote):
         bad.append('scope_hold PI attribution context needs the literal shared-roster heading')
+    role_url = role.get('url')
+    stored = stored_page(conn, role_url) if conn is not None and isinstance(role_url, str) else None
+    raw = stored['raw'] if stored and stored['sha256'] == role.get('sha256') else None
     names, sampled_names = [], []
     for proof in faculty:
         if not isinstance(proof, dict) or set(proof) != {'name', 'quote'}:
             bad.append('scope_hold PI attribution faculty proof needs only a literal name and local faculty quote')
             continue
         name, quote = proof.get('name'), proof.get('quote')
-        if not _faculty_quote_names(name, quote):
-            bad.append('scope_hold PI attribution faculty quote must locally name an actual professor, reader or lecturer')
+        if not _faculty_quote_names(name, quote, raw):
+            bad.append('scope_hold PI attribution faculty proof needs a local faculty title or actual name-only Faculty Person card')
             continue
         if norm_text(quote) not in context_quote:
             bad.append('scope_hold PI attribution faculty quote must occur inside the same shared-roster context')
@@ -1139,8 +1198,6 @@ def pi_attribution_findings(e, h, conn, sampled_pi, pages):
             _pi_identity_key(a) == _pi_identity_key(b)
             for i, a in enumerate(names) for b in names[i + 1:]):
         bad.append('scope_hold PI attribution needs distinct faculty including the actual sampled PI')
-    role_url = role.get('url')
-    stored = stored_page(conn, role_url) if conn is not None and isinstance(role_url, str) else None
     if not stored or stored['sha256'] != role.get('sha256'):
         bad.append('scope_hold PI attribution needs the retained role original')
     else:
