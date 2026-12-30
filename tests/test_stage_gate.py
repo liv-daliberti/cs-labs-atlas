@@ -378,3 +378,34 @@ def test_labpage_discover_step_is_done_only_when_every_pi_has_a_record(tree):
 def test_discovery_marker_needs_a_pis_json(tree):
     import discovery_marker as DM
     assert DM.status('u')['complete'] is False and DM.write_marker('u', 'x') is None
+
+
+def _audit(tree, records, key='u'):
+    import gzip
+    with gzip.open(tree.root / key / 'labpage-audit.jsonl.gz', 'wt') as f:
+        for r in records:
+            f.write(json.dumps(r) + '\n')
+
+
+def test_gate7_fails_while_listed_lab_page_papers_are_not_yet_resolved(tree, monkeypatch):
+    """Owner 2026-12-29: an accepted (even empty) papers round does not pass gate 7 while listed papers await the recovery step;
+    counted per item, so a section whose reason_code says gaps_proposed still counts its unresolved entries."""
+    monkeypatch.setattr(G, 'audit_open', lambda key, checks: ([], {c: True for c in checks}))
+    tree.put('labpage-acceptance.json', {'papers': {'accepted': True, 'counts': {'proposed': 0}}})
+    _audit(tree, [{'pi': 'A', 'papers': {'reason_code': 'gaps_proposed', 'missing': [
+                      {'reason_code': 'not_yet_resolved'}, {'reason_code': 'genuinely_missing'}, {'reason_code': 'not_yet_resolved'}]}},
+                  {'pi': 'B', 'papers': {'reason_code': 'not_yet_resolved', 'missing': [{'reason_code': 'not_yet_resolved'}]}},
+                  {'pi': 'C', 'papers': {'reason_code': 'complete', 'missing': [{'reason_code': 'outside_window'}]}}])
+    r = G.evaluate('u', 7)
+    assert r['gate'] == 'fail' and r['labpage_not_yet_resolved'] == 3
+    assert any('3 listed papers in 2 labs not_yet_resolved' in i for i in r['items'])
+    _audit(tree, [{'pi': 'A', 'papers': {'reason_code': 'all_missing_explained', 'missing': [{'reason_code': 'unresolved_metadata'}]}}, {'pi': 'B'}])
+    r = G.evaluate('u', 7)
+    assert r['gate'] == 'pass' and r['labpage_not_yet_resolved'] == 0
+
+
+def test_gate7_without_an_audit_file_is_not_failed_by_the_unresolved_check(tree, monkeypatch):
+    monkeypatch.setattr(G, 'audit_open', lambda key, checks: ([], {c: True for c in checks}))
+    tree.put('labpage-acceptance.json', {'papers': {'accepted': True}})
+    r = G.evaluate('u', 7)
+    assert r['gate'] == 'pass' and r['labpage_not_yet_resolved'] is None

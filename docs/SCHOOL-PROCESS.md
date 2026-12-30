@@ -765,7 +765,8 @@ OpenAlex co-authorship is never on its own evidence of advising.
   - the evidence check passes;
   - **Lab-page audit (v2.2):** every listed 2016-2026 paper on a lab page is a lab paper or carries a reason code; no paper
     is `not_yet_resolved` (run the `recover` step after the OpenAlex daily reset if the budget ran out; it stops at 6k
-    credits left); `genuinely_missing` papers are in `labpage-additions.json` (rule LP-PAP-01); a fresh random 20 proposed
+    credits left); **the gate checks this per listed item** (owner 2026-12-29, `stage_gate.labpage_unresolved`): an accepted papers round, an
+    empty one included, does not pass gate 7 while any listed paper still awaits the recovery step; `genuinely_missing` papers are in `labpage-additions.json` (rule LP-PAP-01); a fresh random 20 proposed
     papers has at most 1 error (doubtful = half, wrong metadata = an error) before they are wired, under the same rounds rule
     as stage 6.
 - **Stage 7 does not reopen stage 6** (owner 2026-12-25). Gate 6's student recall record and native membership acceptance bind

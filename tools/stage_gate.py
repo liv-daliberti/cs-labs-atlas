@@ -35,6 +35,7 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
   6 also      student recall (tools/student_recall.py; thresholds R1/U/R2/Z in ONE place there): a seeded stratified hand-check record bound to the
               build, strict recall on readable PIs, unverifiable share, PIs without students or a researched reason, estimated whole-school recall
   7 papers    the lab-page papers acceptance is accepted, and the chain audit's papers and links checks are explained
+  7 also      no listed lab-page paper is still not_yet_resolved in labpage-audit.jsonl.gz (owner 2026-12-29; docs/LAB-PAGES.md pass condition 3)
   8 texts     copies are measured (the 85% local share is a target reported as copy_target_met, not a gate), the chain audit's copies check is explained, and the ledger exists
   9 accuracy  accuracy/summary-<key>.json: lab precision >= .95, student-link precision >= .97, lab coverage >= .90, on the current build
  10 release   the charter says released and the newest release counts the school
@@ -830,10 +831,35 @@ def g6(key):
     return bad + b2 + R.gate_items(key) + PC.gate_items(key, 'students') + audit_bad, dict(n, **R.gate_counts(key), **PC.gate_counts(key), **audit_counts)
 
 
+def labpage_unresolved(key):
+    """(listed papers, labs) still `not_yet_resolved` in the lab-page audit: counted per item, since a section's own reason_code says
+    `gaps_proposed` when it also proposes papers. None when the school has no audit file (nothing listed to resolve is measured)."""
+    import gzip
+    f = Path(P.data('labpage-audit.jsonl.gz', key))
+    if not f.is_file():
+        return None
+    n = labs = 0
+    with gzip.open(f, 'rt') as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            sec = json.loads(line).get('papers') or {}
+            c = sum(1 for m in sec.get('missing') or [] if isinstance(m, dict) and m.get('reason_code') == 'not_yet_resolved')
+            n += c
+            labs += bool(c)
+    return n, labs
+
+
 def g7(key):
     bad = acceptance_gate(key, 'papers')
+    # owner 2026-12-29: no listed paper may await the recovery step (docs/LAB-PAGES.md pass condition 3). Before this, an empty
+    # additions file passed the acceptance with 'nothing to sample' while hundreds of listed papers were never resolved (UCSC 590).
+    u = labpage_unresolved(key)
+    if u and u[0]:
+        bad.append(f'lab-page papers: {u[0]} listed papers in {u[1]} labs not_yet_resolved '
+                   f'(labpage_audit.py recover {key} after the OpenAlex reset, then audit and a papers round for new additions)')
     b2, n = audit_open(key, ('papers', 'links'))
-    return bad + b2, n
+    return bad + b2, dict(n, labpage_not_yet_resolved=u[0] if u else None)
 
 
 def g8(key):
