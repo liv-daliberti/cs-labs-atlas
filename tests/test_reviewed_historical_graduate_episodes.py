@@ -107,6 +107,17 @@ def test_later_postdoc_does_not_create_a_second_graduate_episode():
     assert not R.is_current_phd(row)
 
 
+@pytest.mark.parametrize(('phd_years', 'masters_years', 'current_phd'), [
+    ([2019], [2026], 0), ([2026], [2019], 1), ([], [2026], 1),
+])
+def test_later_masters_date_does_not_redate_a_doctoral_episode(phd_years, masters_years, current_phd):
+    row = member(episode('phd', phd_years), episode('masters', masters_years))
+    facts = PC.student_facts([row])
+    assert facts['qualifying'] == facts['current'] == 1
+    assert facts['current_phd'] == current_phd
+    assert int(R.is_current_phd(row) or R.is_current_phd_undated(row)) == current_phd
+
+
 @pytest.mark.parametrize('change', ['plain_degree', 'missing_flag', 'false_flag', 'numeric_flag',
                                     'missing_qualification', 'blank_qualification', 'undated_advising',
                                     'postdoc_alumnus', 'period_unproven', 'unhashed_source'])

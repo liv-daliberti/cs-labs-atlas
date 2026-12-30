@@ -195,7 +195,7 @@ def student_facts(rows):
         is_alum = rc == 'alumni' or (y is not None and y < R.CURRENT_FROM_YEAR)
         alum += is_alum
         cur += not is_alum
-        cur_phd += (not is_alum) and rc == 'phd'
+        cur_phd += (not is_alum) and (R.is_current_phd(r) or R.is_current_phd_undated(r))
         withheld += R.withheld(r)
     return dict(rows=len(rows), qualifying=qual, current=cur, alumni=alum, phd=phd, current_phd=cur_phd, dated=dated,
                 excluded_undated_weak=thesis_profile_undated, role_mix=dict(cls))
