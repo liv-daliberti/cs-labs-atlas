@@ -1,9 +1,9 @@
 {
  "school": "yale",
- "decided_at": "2026-12-28",
+ "decided_at": "2026-12-30",
  "bar": "docs/LAB-PAGES.md, acceptance bar",
  "additions_file": "hierarchy/yale/reviewed/labpage-additions.json",
- "additions_sha256": "f514bddc28edbf9e7c0cf5dbf28da81cfe21ba1ee00355e641c5da2038440335",
+ "additions_sha256": "4037e2af4666ea9ec947279bfe99560130747565eff5465e760897ce942d40d6",
  "students": {
   "accepted": true,
   "round": 1,
@@ -15,17 +15,27 @@
   "counts": {
    "proposed": 2
   },
-  "note": "both rows on the Dollar GRAB lab people page under Alumni; dates as printed; no errors"
+  "note": "both rows on the Dollar GRAB lab people page under Alumni; dates as printed; no errors",
+  "restamped_from": {
+   "sha256": "f514bddc28edbf9e7c0cf5dbf28da81cfe21ba1ee00355e641c5da2038440335",
+   "generated_at": null,
+   "removed": 0,
+   "reason": "rows removed by existing rules on regeneration (appointment periods R-PAP-01/03, strict current rule); no row added or changed"
+  }
  },
  "papers": {
   "accepted": true,
-  "round": 1,
-  "sampled": 0,
+  "round": 2,
+  "sampled": 20,
+  "seed": 1489825704,
   "errors": 0,
+  "doubtful_count": 0,
+  "score": 0.0,
   "counts": {
-   "proposed": 0
+   "proposed": 44
   },
-  "reviewer": "claude-s3-all-1219-reviewer-yale",
-  "note": "no lab-page paper additions: the papers section of labpage-additions.json is empty, so nothing is wired and there is nothing to sample"
- }
+  "reviewer": "claude-s3-all-1219-lppapers-yale",
+  "note": "fresh 20 of 44 proposed papers after the 12-30 recover: 20 ok, score 0.0 <= 1"
+ },
+ "additions_generated_at": "2026-12-30T02:49:49+00:00"
 }
