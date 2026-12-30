@@ -29,6 +29,30 @@
    "role_year_errors": 0,
    "paper_score": 0.0,
    "result": "pass"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-30",
+   "label": "papers round after the 12-30 recover with the metadata cleaner (53 proposed): fresh random 20 (seed 12653487), independent reviewer claude-s3-all-1219-lppapers-ucsb; drawer claude-s3-all-1219",
+   "additions_generated_at": "2026-12-30T06:10:15+00:00",
+   "students": null,
+   "papers": {
+    "sampled": 20,
+    "seed": 12653487,
+    "errors": 0,
+    "doubtful_count": 1
+   },
+   "items": {
+    "papers": [],
+    "papers_doubtful": [
+     "[8] Xifeng Yan, Attention-based Domain Adaptation for Time Series Forecasting (10.48550/arxiv.2102.06828, 2021): the row title is arXiv v2's (Yan on the byline, matches his page); the DOI's current version v9 is retitled and no longer lists Yan"
+    ]
+   },
+   "membership_score": null,
+   "role_year_errors": null,
+   "paper_score": 0.5,
+   "result": "pass",
+   "note": "Reviewer notes (not scored): #5, #8, #19 have an empty byline field (authorship confirmed from arXiv / page-1 evidence); #19 carries the arXiv title and year 2016 while the PI page lists the 2017 journal version with the same arXiv id. Verdicts: scratch/s3-all-1219/s6/ucsb/lppapers-r1/verdicts-papers.json"
   }
  ]
 }
