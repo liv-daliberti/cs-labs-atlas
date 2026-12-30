@@ -28,7 +28,7 @@ def episode(role, years, historical=False):
 
 def member(*relations):
     return dict(person='ext:example:person', name='Example Person', aliases=['E. Person'],
-                roles=list(dict.fromkeys(r['role'] for r in relations)), relations=list(relations))
+                roles=list(dict.fromkeys(r['role'] for r in relations if r['role'])), relations=list(relations))
 
 
 def digest(row):
