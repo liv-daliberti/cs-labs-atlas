@@ -1,0 +1,3672 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "tuwien",
+ "drawn_at": "2026-12-30T02:53:59Z",
+ "drawn_by": "",
+ "seed": 1778661980,
+ "binds": {
+  "students.json": "2eb664ac41f1bbaf4c048725f6bfd0a64df50bd3decdc7856af09ec28872b0ec",
+  "pis.json#stage6": "15da9c40e80972a5d055e128c16a83401a6011906c76ff51244a6487acf15983"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 3,
+  "1-2": 3,
+  "3+": 55
+ },
+ "picked": {
+  "0": 3,
+  "1-2": 3,
+  "3+": 24
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Muhammad Shafique",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://informatics.tuwien.ac.at/people/muhammad-shafique",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/doc/res/people/",
+    "sha256": "643742a6b7230f9e83a9e90f766535de1beb64d8dd3a23679dd9951b7df4dc8c",
+    "quote": "Supervisor: Prof. Muhammad Shafique",
+    "fetched_at": "2026-12-29T17:54:35"
+   },
+   "listed": [
+    {
+     "name": "Mahya Morid Ahmadi",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2018,
+      2020
+     ]
+    },
+    {
+     "name": "Alessio Colucci",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2020,
+      2022
+     ]
+    },
+    {
+     "name": "Alberto Marchisio",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2019,
+      2021
+     ]
+    },
+    {
+     "name": "Mahum Naseer",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2018,
+      2020
+     ]
+    },
+    {
+     "name": "Bharath Srinivas Prabakaran",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2019,
+      2021
+     ]
+    }
+   ],
+   "notes": "Reviewer r3: DC Resilient Embedded Systems team page (shared, prints a Supervisor line per person); only entries naming him, page used alone. Roster is stale (evaluation dates to 2023) but has no alumni section, so kept current. His own group pages on ti.tuwien.ac.at were not requested."
+  },
+  {
+   "pi": "Pavol Cerny",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://informatics.tuwien.ac.at/people/pavol-cerny",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://cernyp.github.io/",
+    "sha256": "85916ad6a5c30b0c91026656652e8f31f97f2f1db72981e61041759c3f506c20",
+    "quote": "Current Students",
+    "fetched_at": "2026-12-13T16:11:36"
+   },
+   "listed": [
+    {
+     "name": "Tianhan Lu",
+     "role": "PhD, co-advised with Evan Chang",
+     "section": "current",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cernyp.github.io/assets/cv.pdf",
+      "sha256": "2c3ca8c01db1234670f4335aed3120e9aa9a6ab424b4d99cfeb17ae3f6ca969b",
+      "quote": "Boulder), Souradeep Dutta (ECEE, CU Boulder), Tianhan Lu (CS, CU Boulder, advisor),",
+      "school": "CU Boulder"
+     }
+    },
+    {
+     "name": "Saeid Tizpaz Niari",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cernyp.github.io/assets/cv.pdf",
+      "sha256": "2c3ca8c01db1234670f4335aed3120e9aa9a6ab424b4d99cfeb17ae3f6ca969b",
+      "quote": "Boulder, advisor), Saeid Tizpaz Niari (ECEE, CU Boulder, advisor), Shawn Meier (CS, CU",
+      "school": "CU Boulder"
+     }
+    },
+    {
+     "name": "Nicholas Lewchenko",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cernyp.github.io/assets/cv.pdf",
+      "sha256": "2c3ca8c01db1234670f4335aed3120e9aa9a6ab424b4d99cfeb17ae3f6ca969b",
+      "quote": "Nicholas Lewchenko (CS, CU Boulder, advisor), Benno Stein (CS, CU Boulder).",
+      "school": "CU Boulder"
+     }
+    },
+    {
+     "name": "Jedidiah McClurg",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nilesh Jagnik",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://cernyp.github.io/assets/cv.pdf",
+      "sha256": "2c3ca8c01db1234670f4335aed3120e9aa9a6ab424b4d99cfeb17ae3f6ca969b",
+      "quote": "Boulder, 2016), Nilesh Jagnik (CS, CU Boulder, 2016, advisor).",
+      "school": "CU Boulder"
+     }
+    },
+    {
+     "name": "Akash Gaonkar",
+     "role": "Undergraduate research",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Parker Evans",
+     "role": "(Undergraduate) Discovery Learning Apprenticeship",
+     "section": "alumni",
+     "years": [
+      2013,
+      2014
+     ]
+    },
+    {
+     "name": "Prabhash Krishnan",
+     "role": "(Graduate) Independent Study",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Aniket Lata",
+     "role": "(Graduate) Independent Study",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Krishna Sripada",
+     "role": "(Graduate) Independent Study",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Vaibhav Singh",
+     "role": "(Graduate) Independent Study",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ]
+    },
+    {
+     "name": "Andrew Dudney",
+     "role": "(Undergraduate) Independent Study",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Arjun Radhakrishna",
+     "role": "Mentored; doctoral student of Thomas Henzinger",
+     "section": "other",
+     "years": [
+      2009,
+      2014
+     ]
+    },
+    {
+     "name": "Thorsten Tarrach",
+     "role": "rotation",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Martin Chmelík",
+     "role": "rotation",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "rotation_or_highschool"
+    },
+    {
+     "name": "Nishant Totla",
+     "role": "internship",
+     "section": "other",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Sivakanth Gopi",
+     "role": "internship",
+     "section": "other",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Rohit Singh",
+     "role": "internship",
+     "section": "other",
+     "years": [
+      2010
+     ]
+    }
+   ],
+   "notes": "Own homepage and CV (Sept 2019, at his move to TU Wien). All students are CU Boulder or IST Austria era. Thesis-committee-only names omitted. McClurg and the independent-study names are excluded without a one-line proof.",
+   "extra_pages": [
+    {
+     "url": "https://cernyp.github.io/assets/cv.pdf",
+     "sha256": "2c3ca8c01db1234670f4335aed3120e9aa9a6ab424b4d99cfeb17ae3f6ca969b"
+    }
+   ]
+  },
+  {
+   "pi": "Tobias Fiebig",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://informatics.tuwien.ac.at/people/tobias-fiebig",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://internet.wien/team/",
+    "sha256": "c4442313902b4a8aa8faa61f6b2d34f0d70710a7522986e2389ebcf808c7b76d",
+    "quote": "Here you can find the people who make it ping.",
+    "fetched_at": "2026-12-29T17:54:28"
+   },
+   "listed": [
+    {
+     "name": "Tobias Fiebig",
+     "role": "Faculty & Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Daniel Wagner",
+     "role": "Faculty & Researchers",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Charmaine Taus",
+     "role": "Administration & Support",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Group page headed by him alone; the PhD Students heading is empty. informatics org page e191-06 prints Wagner as PostDoc Researcher."
+  },
+  {
+   "pi": "Jens Markus MELENK",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.asc.tuwien.ac.at/melenk/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.tuwien.at/en/mg/asc/compmath",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/en/mg/asc/compmath",
+    "sha256": "fb0f618df18cda75beda9514c925f428f5ffc190a8df7167cfec61d34daa1d40",
+    "quote": "Workgroup on Computational Mathematics",
+    "fetched_at": "2026-12-29T06:02:56"
+   },
+   "listed": [
+    {
+     "name": "Jens Markus Melenk",
+     "role": "Professor of Computational Mathematics",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Brigitte Ecker",
+     "role": "Administration office",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Björn Bahr",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yadana Yu Naing",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Melenk's workgroup page (one professor). His asc.tuwien.ac.at/melenk/ redirect was not followed."
+  },
+  {
+   "pi": "Jessica Cauchard",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233869",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/jessica-cauchard",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). One web search found only profile and TISS person pages, no lab member list. Second look: media.tuwien concluded theses is a shared list that names her on no entry."
+  },
+  {
+   "pi": "Paweł W. Woźniak",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "http://pawelwozniak.eu",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://pawelwozniak.eu/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/230213",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/pawel-wozniak",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "pawelwozniak.eu (home, about, teaching) lists no members. hci.tuwien.ac.at/people is a unit page shared with other professors with no adviser per person. informatics profile redirects (refused). Second look: hci.tuwien people page is shared with no adviser per person; pawelwozniak.eu/friends lists no students."
+  },
+  {
+   "pi": "A Min Tjoa",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://tiss.tuwien.ac.at/fpl/project/index.xhtml?id=1682648",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231848",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231856",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/195526",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/20045",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/137097",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/13802",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/13809",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). ifs.tuwien.ac.at/~tjoa/ only says the URL has changed. tiss project page is not a member list."
+  },
+  {
+   "pi": "Alexander Leitsch",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1075",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/7308",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/7382",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/7430",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/3289",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79071",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/alexander-leitsch",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "logic.at/staff/leitsch/ lists no students; the linked CV answers 302 (refused redirect, not followed). informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). Second look: logic.at teaching.pdf names no students. Reviewer r3: class changed from page_unreachable: his logic.at homepage loads and lists no students."
+  },
+  {
+   "pi": "Anton ARNOLD",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.asc.tuwien.ac.at/arnold/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.tuwien.at/mg/asc/arnold/lehre/arbeiten",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.tuwien.at/en/mg/asc/mana",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/mg/asc/arnold/lehre/arbeiten",
+    "sha256": "30a4e3edd46818bf57e1ab63243fe37cbcf470962f1e60f66e37345e31c9ce44",
+    "quote": "Betreute Dissertationen",
+    "fetched_at": "2026-12-29T02:45:55"
+   },
+   "listed": [
+    {
+     "name": "Beatrice Signorello",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Tobias Wöhrer",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2016,
+      2020
+     ]
+    },
+    {
+     "name": "Dominik Stürzer",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2010,
+      2015
+     ]
+    },
+    {
+     "name": "Maja Miletic",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2010,
+      2015
+     ]
+    },
+    {
+     "name": "Jan Erb",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2008,
+      2014
+     ]
+    },
+    {
+     "name": "Jens Geier",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2006,
+      2011
+     ]
+    },
+    {
+     "name": "Maike Schulte",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2003,
+      2007
+     ]
+    },
+    {
+     "name": "Tareq Amro",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2003,
+      2007
+     ]
+    },
+    {
+     "name": "Chiara Manzini",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2002,
+      2005
+     ]
+    },
+    {
+     "name": "Elidon Dhamo",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2002,
+      2006
+     ]
+    },
+    {
+     "name": "Roberta Bosi",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      2002,
+      2006
+     ]
+    },
+    {
+     "name": "Andrea Zisowsky",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      1999,
+      2003
+     ]
+    },
+    {
+     "name": "Matthias Ehrhardt",
+     "role": "Betreute Dissertationen",
+     "section": "alumni",
+     "years": [
+      1995,
+      2001
+     ]
+    },
+    {
+     "name": "Paula Hilbert",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "David Wörgötter",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Bernhard Kepka",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Nacim Seddiki",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Michael Innerberger",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Claudia Winklmayr",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Mohammad Talebi",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Martin Rathmair",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Claire Rippinger",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Andreas Buttinger-Kreuzhuber",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Bernhard Erwin Stiftner",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Georg Retschitzegger",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Markus Faustmann",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2009,
+      2011
+     ]
+    },
+    {
+     "name": "Stefan Riha",
+     "role": "Betreute Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Bernhard Ujvari",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Matthieu Ancellin",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Mirijam Blum",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Bastian Südfeld",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Corinna Klapproth",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Daniel Sonnet",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Helmut Schomburg",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Walter A. Bawa",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      1999
+     ]
+    },
+    {
+     "name": "Janou Hennig",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Stefan Volkwein",
+     "role": "Betreute Diplomarbeiten",
+     "section": "alumni",
+     "years": [
+      1993
+     ]
+    },
+    {
+     "name": "Anton Arnold",
+     "role": "Professor of Mathematical Analysis",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Aleksandra Radanovic",
+     "role": "Administration office",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Artur Stephan",
+     "role": "Postdocs",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Stefan Egger",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Arnold's supervised-theses page plus his workgroup page (one professor), added by reviewer r3: it lists a current PhD student. asc.tuwien.ac.at/arnold redirect not followed. Each name once.",
+   "extra_pages": [
+    {
+     "url": "https://www.tuwien.at/en/mg/asc/mana",
+     "sha256": "5eedce1d9a0fa474cde06218f354d376f64db4375b20154cd0f354d21c2b73bb"
+    }
+   ]
+  },
+  {
+   "pi": "Daniel Müller-Gritschneder",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://openaccess.thecvf.com/content/CVPR2025W/SAIAD/html/Thoma_Uncertainty_Aware_Training_to_Improve_Uncertainty_Active_Learning_for_Semantic_CVPRW_2025_paper.html",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/227994",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/227998",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231865",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231903",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233913",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/234420",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/225172",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "His group page is on ti.tuwien.ac.at, closed to us (no request). informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). One web search found no other member list. Second look: informatics.tuwien.ac.at/orgs/e191-02 is shared (he heads it, a second active professor), no adviser per person. ti.tuwien.ac.at is closed. Reviewer r3: class changed from robots_disallowed: the stored robots record is a TLS certificate failure, not a disallow rule."
+  },
+  {
+   "pi": "Eduard Gröller",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/138953",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231982",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/232123",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/215536",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216548",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/198102",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/201047",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/202164",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.cg.tuwien.ac.at/research/theses/",
+    "sha256": "25cdeabec6451350450ca3950df288df4b6df7d7b6ad54491a7480294b737cf1",
+    "quote": "List of finished and running PhD. Theses.",
+    "fetched_at": "2026-12-29T01:23:32"
+   },
+   "listed": [
+    {
+     "name": "Maria Wimmer",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Matthias Schlachter",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2019,
+      2022
+     ]
+    },
+    {
+     "name": "Aleksandr Amirkhanov",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2014,
+      2021
+     ]
+    },
+    {
+     "name": "Thomas Ortner",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Daniel Cornel",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Johannes Weissenböck",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Florian Ganglberger",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2014,
+      2019
+     ]
+    },
+    {
+     "name": "Thomas Mühlbacher",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2012,
+      2018
+     ]
+    },
+    {
+     "name": "Johanna Schmidt",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2011,
+      2016
+     ]
+    },
+    {
+     "name": "Alexey Karimov",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2012,
+      2016
+     ]
+    },
+    {
+     "name": "Andreas Reh",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Gabriel Mistelbauer",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2010,
+      2013
+     ]
+    },
+    {
+     "name": "Zoltan Konyha",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2006,
+      2013
+     ]
+    },
+    {
+     "name": "Florian Schulze",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Artem Amirkhanov",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Andrej Varchola",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2009,
+      2012
+     ]
+    },
+    {
+     "name": "Philipp Muigg",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2007,
+      2012
+     ]
+    },
+    {
+     "name": "Nicolas Grossmann",
+     "role": "Ongoing PhD-Thesis",
+     "section": "current",
+     "years": [
+      2019
+     ]
+    }
+   ],
+   "notes": "Unit PhD thesis list with a Supervisor line per entry; every entry naming him in results 1-50 of 132 (back to 2011). Later result pages not stored."
+  },
+  {
+   "pi": "Emanuel Sallinger",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://kg.dbai.tuwien.ac.at/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://kg.dbai.tuwien.ac.at/team/index.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79741",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/214156",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79044",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/17187",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/228112",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/229142",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://kg.dbai.tuwien.ac.at/team/index.html",
+    "sha256": "6131d8f2ace9c060d114bc56df58b3032a4edea803b81b4b0f080a9aac794841",
+    "quote": "Head of the Knowledge Graph Lab",
+    "fetched_at": "2026-12-28T23:09:16"
+   },
+   "listed": [
+    {
+     "name": "Emanuel Sallinger",
+     "role": "Head of the Knowledge Graph Lab",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Eleonora Laurenza",
+     "role": "Senior post-doc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alessandro Pesare",
+     "role": "PreDoc Researcher",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Livia Blasi",
+     "role": "Pursuing a PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matteo Brandetti",
+     "role": "Pursuing a PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Teodoro Baldazzi",
+     "role": "Visiting Scientist",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Roxana Dogaru",
+     "role": "Master's student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Max Tiessler",
+     "role": "Master's student",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "KG Lab team page headed by Sallinger. PreDoc Researcher kept eligible (title unclear, no profile linked)."
+  },
+  {
+   "pi": "Gerti Kappel",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.big.tuwien.ac.at",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.big.tuwien.ac.at/people.php",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "http://www.big.tuwien.ac.at/publications.php",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/214324",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/188866",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/81205",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/142104",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/19664",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "big.tuwien.ac.at people page and Kappel's person page show a group shared by Bork, Huemer, Kappel, Proper with no adviser per person. Second look: big.tuwien theses.php names no students; archived BIG PhD theses list (2019) is shared by several professors with no adviser per person."
+  },
+  {
+   "pi": "Hannes Kaufmann",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://cvl.tuwien.ac.at/project/visual-history-of-the-holocaust/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/226956",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/228001",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/229206",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233487",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/208816",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216541",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/218227",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "His group pages are on www.vr / ims.tuwien.ac.at, closed to us (no request). informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). Second look: informatics.tuwien.ac.at/orgs/e193-03 is shared by two active professors with no adviser per person. cg.tuwien.ac.at/research/theses names him on one entry (Iana Podkosova, 2019), another unit list, not taken as his member list. His own group pages are closed. Reviewer r3: class changed from robots_disallowed: the stored robots record is a TLS certificate failure, not a disallow rule."
+  },
+  {
+   "pi": "Hannes Werthner",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://ec.tuwien.ac.at/werthner",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/226433",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1820",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/188332",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/189357",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/19920",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/16612",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/17531",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "ec.tuwien.ac.at/werthner answers 301 (refused redirect, not followed). Second look: werthner/info.htm lists nobody; archived ec.tuwien phd_theses is a unit publication list with no supervisor per entry."
+  },
+  {
+   "pi": "Henderik Proper",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://www.erikproper.eu",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/228888",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231926",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231941",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216544",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220330",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220347",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220349",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "erikproper.eu answers 301 to https (not approved, not followed). BIG team page is shared by several professors with no adviser per person. Second look: big.tuwien theses pages (live and archived 2019) are shared with no adviser per person."
+  },
+  {
+   "pi": "Ivona Brandic",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://hpc.ec.tuwien.ac.at/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://hpc.ec.tuwien.ac.at/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241211154904id_/https://hpc.ec.tuwien.ac.at/team.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20230923065932id_/http://www.ec.tuwien.ac.at/~ivona/group.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/189283",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/188370",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/215392",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://hpc.ec.tuwien.ac.at/team.html",
+    "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+    "quote": "Head of the research unit Computational Sustainability",
+    "fetched_at": "2026-12-29T00:20:27"
+   },
+   "listed": [
+    {
+     "name": "Ivona Brandić",
+     "role": "Head of the research unit Computational Sustainability",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Vincenzo De Maio",
+     "role": "Project assistant; postdoctoral researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zhengyang He",
+     "role": "University assistant; postdoctoral researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Meerzhan Kanatbekova",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sabrina Herbst",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Felix Zilk",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Paul Joe Maliakel",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel May",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Hofstätter",
+     "role": "Research Assistant; M.Sc. student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jakob Fahringer",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ahmed Šabanović",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mario Morales Gonzalez",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthias Gruber",
+     "role": "M.Sc. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Matthias Weiss",
+     "role": "Technician",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Isabella Steinocher",
+     "role": "Office Management",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alessandro Tundo",
+     "role": "Postdoc",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sabtain Ahmad",
+     "role": "PhD Student",
+     "section": "alumni",
+     "years": [
+      2021,
+      2024
+     ]
+    },
+    {
+     "name": "Josip Žilić",
+     "role": "PhD Student",
+     "section": "alumni",
+     "years": [
+      2022,
+      2025
+     ]
+    },
+    {
+     "name": "Shashikant Ilager",
+     "role": "Postdoc",
+     "section": "alumni",
+     "years": [
+      2021,
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Atakan Aral",
+     "role": "Postdoc",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ivan Lujić",
+     "role": "PhD Student",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Alexander Falzberger",
+     "role": "Master Thesis",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ]
+    },
+    {
+     "name": "Samuel Carlos",
+     "role": "Research Assistant (under Research Staff)",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Fani Bašić",
+     "role": "Project Assistant (under Research Staff)",
+     "section": "alumni",
+     "years": [
+      2017,
+      2020
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Gradinariu",
+     "role": "Project Assistant (under Research Staff)",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alessandro Viviani",
+     "role": "M.Sc. student, Visiting Researchers",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Marco Mobilio",
+     "role": "PostDoc Researcher",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alessio Catalfamo",
+     "role": "PhD Student, Visiting Researchers",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Onat Kaya",
+     "role": "B.SC. Student, Visiting Researchers",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Vincenzo Scoca",
+     "role": "PhD Student, Visiting Researchers",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Julia Oberauner",
+     "role": "Master Thesis",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ]
+    },
+    {
+     "name": "Thomas Ziller",
+     "role": "Master Thesis",
+     "section": "alumni",
+     "years": [
+      2024,
+      2025
+     ]
+    }
+   ],
+   "notes": "HPC group team page headed by Brandic alone. Visiting students listed here are kept eligible (R-STU-17). Research Staff entries excluded as staff."
+  },
+  {
+   "pi": "Jesper Larsson Träff",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/189827",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.tuwien.at/inf/par/abschlussarbeiten",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231948",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/221427",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1480",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1948",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/4346",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/3330",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/inf/par/abschlussarbeiten",
+    "sha256": "0a8707b725a9aaa5f8a9315faf8abaf1b5041d2e51ceefedd153802ce3298777",
+    "quote": "Frieder Wolpert-Veit (Betreuung: Jesper Larsson Träff)",
+    "fetched_at": "2026-12-29T00:21:04"
+   },
+   "listed": [
+    {
+     "name": "Frieder Wolpert-Veit",
+     "role": "Masterarbeiten",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Balázs Róna",
+     "role": "Masterarbeiten",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Özlem Ülker",
+     "role": "Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Björn Grill",
+     "role": "Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Goran Pjetlovic",
+     "role": "Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Johannes Held",
+     "role": "Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Felix Schenk",
+     "role": "Bachelorarbeiten",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "PAR group completed-theses page prints the adviser per person; only entries naming Träff are listed (R-STU-33). Students supervised by Hunold omitted."
+  },
+  {
+   "pi": "Katja Hose",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.dbai.tuwien.ac.at/staff/khose/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.dbai.tuwien.ac.at/staff/khose/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://dmki-tuwien.github.io/teaching.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/232126",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/231267",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220444",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216540",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/208798",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://dmki-tuwien.github.io/team.html",
+    "sha256": "0c645410a0a91c70e9108d04764777c5459c1108602429785b0ec6cf7456dd58",
+    "quote": "PhD Students Supervised Remotely (Aalborg University)",
+    "fetched_at": "2026-12-13T16:05:01"
+   },
+   "listed": [
+    {
+     "name": "Katja Hose",
+     "role": "Faculty, Research Lead",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Maxime Jakubowski",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Milos Jovanovik",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Emilia Lenzi",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Davide Mario Longo",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tommaso Dolci",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Koumudi Ganepola",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Johannes Schrott",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nader Sobhi",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gabriele Carrino",
+     "role": "External PhD Student · IBM",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yifei Dong",
+     "role": "External PhD Student · ARC",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Gokul Karthik Kumar",
+     "role": "External PhD Student · IBM",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Katya Mirylenka",
+     "role": "Guests and Associated Researchers: Principle Applied Scientist · Microsoft",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Abiram Mohanaraj",
+     "role": "PhD Student · AAU (supervised remotely)",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Antheas Kapenekakis",
+     "role": "PhD Student · AAU (supervised remotely)",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Thomas Heede",
+     "role": "PhD Student · AAU (supervised remotely)",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ernests Lavrinovics",
+     "role": "PhD Student · AAU (supervised remotely)",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yeasmin Ara Akter",
+     "role": "PhD Student · UPC · AAU (supervised remotely)",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Dominik Tomaszuk",
+     "role": "Postdoctoral Researcher",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Emanuele Cavalleri",
+     "role": "Visiting Researchers: PhD Student · Milan, Italy",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Riccardo Cantini",
+     "role": "Guest Researcher; Assistant Professor at the University of Calabria",
+     "section": "alumni",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jitse de Smet",
+     "role": "Guest Researcher; PhD student at Ghent University",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Theis E. Jendal",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Martin P. Christensen",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ikhtiyor Nematov",
+     "role": "PhD Alumni, ULB · AAU",
+     "section": "alumni",
+     "years": [
+      2026
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kashif Rabbani",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Olivier Pelgrin",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Emil Riis Hansen",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Christian Tovgaard Aebeloe",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Rudra Pratap Deb Nath",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nurefsan Gür",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Dilshod Ibragimov",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Emmanouil Valsomatzis",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jacobo Rouces",
+     "role": "PhD Alumni, Aalborg University (AAU)",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school"
+    }
+   ],
+   "notes": "DMKI lab team page (Hose sole faculty). Aalborg-enrolled students and alumni excluded with the page's own lines. IBM/ARC external PhD students kept eligible (no other university printed). Visiting students kept eligible. No single captured line prints both name and other institution, so no outside_school_evidence."
+  },
+  {
+   "pi": "Martin Nöllenburg",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/29508",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20221103215720id_/https://www.ac.tuwien.ac.at/people/noellenburg/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20241204040456id_/https://www.ac.tuwien.ac.at/people/noellenburg/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/226672",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/19231",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20191120152249id_/https://www.ac.tuwien.ac.at/people/noellenburg/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ac.tuwien.ac.at/updates/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1338",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ac.tuwien.ac.at/team/martin-nollenburg/",
+    "sha256": "543edc622f406b0e66a23356b68c00c5b0a00962546583838ecb335d0bac3967",
+    "quote": "Thomas Depian (PhD Student)",
+    "fetched_at": "2026-12-29T01:07:15"
+   },
+   "listed": [
+    {
+     "name": "Sara Di Bartolomeo",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Manuel Sorge",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Morteza Saghafian",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Thomas Depian",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexander Firbas",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Group Members section of his own AC team page."
+  },
+  {
+   "pi": "Michael FEISCHL",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.asc.tuwien.ac.at/feischl/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20240302141814id_/https://www.asc.tuwien.ac.at/feischl/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20201020091302id_/https://www.asc.tuwien.ac.at/feischl/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221209001116id_/https://www.asc.tuwien.ac.at/feischl/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.tuwien.at/mg/asc/compdes",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.tuwien.at/en/mg/asc/compdes",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/en/mg/asc/compdes",
+    "sha256": "6edd815873e9f147b31a8bd5d7571e515d9e0d7e772334ee5c24867d3b9f02d0",
+    "quote": "Workgroup on Computational PDEs",
+    "fetched_at": "2026-12-29T06:27:44"
+   },
+   "listed": [
+    {
+     "name": "Michael Feischl",
+     "role": "Professor of Computational PDEs",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Brigitte Ecker",
+     "role": "Administration office",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Fernando Jose Henriquez Barraza",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Conor Nelson Osborne",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Panagiotis Paraschis",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Martin Vetter",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Niederkofler",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fabian Kleon Zehetgruber",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Feischl's workgroup page (one professor). His asc.tuwien.ac.at/feischl/ redirect was not followed."
+  },
+  {
+   "pi": "Radu Grosu",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/218024",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/13818",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/190070",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/227058",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233184",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233937",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/215653",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/215660",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/doc/res/people/",
+    "sha256": "643742a6b7230f9e83a9e90f766535de1beb64d8dd3a23679dd9951b7df4dc8c",
+    "quote": "Supervisor: Prof. Radu Grosu",
+    "fetched_at": "2026-12-29T17:54:35"
+   },
+   "listed": [
+    {
+     "name": "Zahra Babaiee",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2019,
+      2021
+     ]
+    },
+    {
+     "name": "Luigi Berducci",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2020,
+      2022
+     ]
+    },
+    {
+     "name": "Julian Lemmel",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2020,
+      2022
+     ]
+    }
+   ],
+   "notes": "Reviewer r3: DC Resilient Embedded Systems team page (shared, prints a Supervisor line per person); only entries naming him, page used alone. Roster is stale (evaluation dates to 2023) but has no alumni section, so kept current. His own group pages on ti.tuwien.ac.at were not requested."
+  },
+  {
+   "pi": "Schahram Dustdar",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://tiss.tuwien.ac.at/fpl/project/index.xhtml?id=9083",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://dsg.tuwien.ac.at/team/snastic/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/2296",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20201001074730id_/https://dsg.tuwien.ac.at/team/sd/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220816011720id_/https://dsg.tuwien.ac.at/team/sd/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240907112944id_/https://dsg.tuwien.ac.at/team/sd/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/218810",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79496",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://dsg.tuwien.ac.at/team/sd/students.html",
+    "sha256": "27079df57ed6d3b240b977c8caa326d3e7b30a45160817956f565332002956ee",
+    "quote": "Current PhD Students (supervisor)",
+    "fetched_at": "2026-12-29T22:00:41"
+   },
+   "listed": [
+    {
+     "name": "Syed Izhan Khilji",
+     "role": "PhD student (Current PhD Students, supervisor)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Daniel Kleebinder",
+     "role": "PhD student (Current PhD Students, supervisor)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Cveta Capova",
+     "role": "PhD student (Current PhD Students, supervisor)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zihang Wang",
+     "role": "PhD student (Current PhD Students, supervisor)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Anna Lackinger",
+     "role": "PhD student (Current PhD Students, supervisor)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alireza Furutanpey",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Philipp Raith",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Werner Pusztai",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Fengyang Guo",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Boris Sedlak",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Clemens Lachner",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ilir Murturi",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Cosmin Avasalcai",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Rausch",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Mirela Riveni",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christoph Hochreiner",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Johannes M. Schleicher",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vitaliy Liptchinsky",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Muhammad Zuhri Catur Candra",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stefan Nastic",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Vögler",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ognjen Scekic",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Georgiana Copil",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Moldovan",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Soheil Qanbari",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Philipp Hönisch",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Rostyslav Zabolotnyi",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christian Inzinger",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Waldemar Hummer",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Florian Skopik",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ivan Breskovic",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christine Mayr",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Oliver Moser",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Roman Khazankin",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Michael Maurer",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Vincent Emeakaroha",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Harald Psaier",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ahmad Kamran Malik",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Philipp Leitner",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Lukasz Juszczyk",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Günther Starnberger",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ernst Oberortner",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ta’id Holmes",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Atif Manzoor",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anton Michlmayr",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Martin Vasko",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Florian Skopik",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Daniel Schall",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Florian Rosenberg",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christoph Dorn",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Huy Tran",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christian Platzer",
+     "role": "PhD student (Finished PhD Students, supervisor)",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Dustdar's own students page (last edited September 30, 2026). The long examiner-only section (students at other universities he examined, not supervised) is not part of his group and is not listed. Finished-list years are only the award years printed on the line."
+  },
+  {
+   "pi": "Stefan Szeider",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.ac.tuwien.ac.at/research/parameterized-compilation/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://ac.tuwien.ac.at/team/stefan-szeider/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/177268",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221128054500id_/https://www.ac.tuwien.ac.at/people/szeider/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/177694",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1748",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/3524",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/7961",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ac.tuwien.ac.at/team/stefan-szeider/",
+    "sha256": "41eb04d7bd4a9e8c19b8effccce4aa5c7dc8de48b1762b6a80d33cd2d89e6259",
+    "quote": "My current students and postdocs are",
+    "fetched_at": "2026-12-13T16:11:51"
+   },
+   "listed": [
+    {
+     "name": "Markus Kirchweger",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tianwei Zhang",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Hai Xia",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexis de Colnet",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Leroy Chew",
+     "role": "postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jan Dreier",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Andre Schidler",
+     "role": "PhD 2023, now Postdoc",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Vaidyanathan P. R.",
+     "role": "PhD 2023, now Postdoc",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Tomas Peitl",
+     "role": "PhD 2019, now Postdoc",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Robert Ganian",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sebastian Ordyniak",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Simone Bova",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ramanujan Sridharan",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Serge Gaspers",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Neeldhara Misra",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Marko Samer",
+     "role": "Former Postdocs",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Neha Lodha",
+     "role": "former graduate student, PhD 2019",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Eduard Eiben",
+     "role": "former graduate student, PhD 2018",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Ronald de Haan",
+     "role": "former graduate student, PhD 2016",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Johannes Fichte",
+     "role": "former graduate student, PhD 2015",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Friedrich Slivovsky",
+     "role": "former graduate student, PhD 2015",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Luke Mathieson",
+     "role": "former graduate student, PhD 2010",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    }
+   ],
+   "notes": "Own profile page on the AC site, Graduate Students and Postdocs paragraph. Former PhD students now postdocs are listed as dated PhD alumni."
+  },
+  {
+   "pi": "Thomas Eiter",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/52987",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://tlyphed.net",
+     "source": "student row source"
+    },
+    {
+     "url": "https://pudumagico.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/233485",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/81229",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216261",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220270",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220293",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "kr.tuwien.ac.at person page answers 301 (refused redirect, not followed). The unit alumni page is shared and names no adviser per person. Second look: informatics.tuwien.ac.at/orgs/e192-03 and kr.tuwien alumni/theses are shared with no adviser per person."
+  },
+  {
+   "pi": "Ulrich Schmid",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/229133",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/19306",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/221435",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/221474",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/221510",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/197413",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/200204",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/216011",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.tuwien.at/doc/res/people/",
+    "sha256": "643742a6b7230f9e83a9e90f766535de1beb64d8dd3a23679dd9951b7df4dc8c",
+    "quote": "Supervisor: Prof. Ulrich Schmid",
+    "fetched_at": "2026-12-29T17:54:35"
+   },
+   "listed": [
+    {
+     "name": "Hugo Rincon Galeana",
+     "role": "DC-RES Collegiate (doctoral college, PhD Projects)",
+     "section": "current",
+     "years": [
+      2019,
+      2021
+     ]
+    }
+   ],
+   "notes": "Reviewer r3: DC Resilient Embedded Systems team page (shared, prints a Supervisor line per person); only entries naming him, page used alone. Roster is stale (evaluation dates to 2023) but has no alumni section, so kept current. His own group pages on ti.tuwien.ac.at were not requested."
+  },
+  {
+   "pi": "Uwe Egly",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/56245",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/177326",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/18228",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/18830",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/13754",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/6019",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/uwe-egly",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "His kr.tuwien.ac.at person page lists no students; the unit alumni page is shared with no adviser per person. informatics.tuwien.ac.at profile answers 301 (refused redirect, not followed). Second look: informatics.tuwien.ac.at/orgs/e192-03 and kr.tuwien alumni/theses are shared with no adviser per person."
+  },
+  {
+   "pi": "Werner Purgathofer",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/189108",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/17016",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/15401",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1473",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/3471",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/10396",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/4740",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/werner-purgathofer",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.cg.tuwien.ac.at/research/theses/",
+    "sha256": "25cdeabec6451350450ca3950df288df4b6df7d7b6ad54491a7480294b737cf1",
+    "quote": "List of finished and running PhD. Theses.",
+    "fetched_at": "2026-12-29T01:23:32"
+   },
+   "listed": [
+    {
+     "name": "Irene Reisner-Kollmann",
+     "role": "PhD-Thesis",
+     "section": "alumni",
+     "years": [
+      2010,
+      2013
+     ]
+    }
+   ],
+   "notes": "Unit PhD thesis list with a Supervisor line per entry; one entry names him in results 1-50 of 132 (back to 2011). Older results not stored."
+  },
+  {
+   "pi": "Wolfgang Hofkirchner",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://hofkirchner.uti.at",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://www.hofkirchner.uti.at/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "http://www.hofkirchner.uti.at/teaching/supervision/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/2891",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/8274",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20210730165906id_/http://www.hofkirchner.uti.at/teaching/supervision/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/220434",
+     "source": "student row source"
+    },
+    {
+     "url": "https://informatics.tuwien.ac.at/people/wolfgang-hofkirchner",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://www.hofkirchner.uti.at/teaching/supervision/",
+    "sha256": "a4e433a7750a47d764f277841f02980d85ce249cde918926815245ecf369d4e3",
+    "quote": "main supervisor, doctoral theses, current",
+    "fetched_at": "2026-12-29T18:01:48"
+   },
+   "listed": [
+    {
+     "name": "Andreas Müller",
+     "role": "main supervisor, doctoral theses, current (TU Wien)",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Mohsen Ekssir",
+     "role": "main supervisor, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christian Fuchs",
+     "role": "main supervisor, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nebojsa Kovacevic",
+     "role": "main supervisor, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ]
+    },
+    {
+     "name": "Martin Schliefnig",
+     "role": "main supervisor, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stefan Strauß",
+     "role": "main supervisor, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": [
+      2015,
+      2017
+     ]
+    },
+    {
+     "name": "Peter Crowley",
+     "role": "main supervisor, doctoral theses, finished (Universität Salzburg (2004-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Veronika Hornung-Prähauser",
+     "role": "main supervisor, doctoral theses, finished (Universität Salzburg (2004-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sophie Huber",
+     "role": "main supervisor, doctoral theses, finished (Universität Salzburg (2004-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marisol Sandoval",
+     "role": "main supervisor, doctoral theses, finished (Universität Salzburg (2004-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Peter Judmaier",
+     "role": "second referee, doctoral theses, finished (TU Wien (2001-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Lankes",
+     "role": "second referee, doctoral theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kris Mihalic",
+     "role": "second referee, doctoral theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christof Obermair",
+     "role": "second referee, doctoral theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marianna Obrist",
+     "role": "second referee, doctoral theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wolfgang Reitberger",
+     "role": "second referee, doctoral theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Asimina Koukou",
+     "role": "second referee, doctoral theses, finished (Universität Wien)",
+     "section": "alumni",
+     "years": [
+      2014,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "David. R. Weinbaum",
+     "role": "external referee, doctoral theses, finished (Vrije Universiteit Brussel)",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Christian Walloth",
+     "role": "external referee, doctoral theses, finished (Universität Duisburg-Essen)",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Roland Gasser",
+     "role": "external referee, doctoral theses, finished (TU Berlin)",
+     "section": "alumni",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Carel W. T. Joubert",
+     "role": "external referee, doctoral theses, finished (University of Kwazulu-Natal Durban)",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Herbert Auinger",
+     "role": "supervision assistance, doctoral theses, finished (TU Wien (1991-2000))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Patrik Fiegl",
+     "role": "supervision assistance, doctoral theses, finished (TU Wien (1991-2000))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hoang-Giang Dang",
+     "role": "supervision assistance, doctoral theses, finished (TU Wien (1991-2000))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Robert Jahn",
+     "role": "supervision assistance, doctoral theses, finished (TU Wien (1991-2000))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hans Wassermann",
+     "role": "supervision assistance, doctoral theses, finished (TU Wien (1991-2000))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ali Algan",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Imad Al Kadi",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Markus Aßlaber",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Beham",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Klaus Brunner",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Reza Giahi",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Simone Hartmann",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Markus Hofer",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andreas Josef Horvath",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Hans Peter Huber",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Reinhard Jud",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Petra Karlhuber",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bert Klauninger",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Michael Löffler",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Robert Lukaseder",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Christian Meurers",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Andrea Moitzi",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Walter Nierer",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Klaus Nigsch",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Anas Omar",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yasser Omar",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Alexander Ortner",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Martin Rützler",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Thomas Simeoni",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Markus Schwärzler",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Stefan Talmacs",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Edgar Weippl",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sarah Wiener",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Alexander Zdravkowitsch",
+     "role": "supervision, master and diploma theses, finished (TU Wien (1991-2004 and 2010-))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marcel Halwa",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wolfgang Jagsch",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Karolin Pichler",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Elisabeth Priewasser",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Celina Raffl",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jasmin Schnegelberger",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kerstin Ulz",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (2004-2010))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wolfgang Bauer",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (partly supervision))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Ljiljana Borojevic",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (partly supervision))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Marietta Marte",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (partly supervision))",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gudrun Wolfschluckner",
+     "role": "supervision, master and diploma theses, finished (Universität Salzburg (partly supervision))",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "Own supervision page (modified April 2026). Salzburg-era and second-referee names are undated and left unexcluded (they do not count either way). External-referee theses excluded with the page's institution heading. No single captured line prints both name and other institution, so no outside_school_evidence."
+  },
+  {
+   "pi": "Wolfgang Zagler",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/55090",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/15086",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/8456",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/1831",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/3764",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/7989",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79162",
+     "source": "student row source"
+    },
+    {
+     "url": "https://repositum.tuwien.at/handle/20.500.12708/79704",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "aat.tuwien.ac.at personal page (retired) lists no students or members. Second look: aat.tuwien study pages are unit pages; the assigned-topics list names no adviser per person."
+  }
+ ],
+ "filled_by": "claude-s06-1228-filler-tuwien-r3",
+ "signoff": {
+  "reviewer": "claude-s06-1228-reviewer-tuwien-r3",
+  "date": "2026-12-29",
+  "note": "Checked all 30 entries against stored captures; no requests made. Changes: Shafique, Grosu, Schmid unverifiable->readable from the DC-RES team page (supervisor printed per person; 5/3/1 names). Arnold: added workgroup page en/mg/asc/mana (Arnold, Radanovic, Stephan, Egger PhD student); Faustmann years 2009, 2011. Gritschneder, Kaufmann robots_disallowed->page_unreachable (TLS failure). Leitsch page_unreachable->no_member_list_page. Kept: Cerny readable (own list; CU Boulder names excluded); Groeller, Purgathofer readable (own unit's thesis list; results 51-132 are 2011 or older, before the 2016 window); Fiebig readable. Open for coordinator: Kaufmann and Tjoa are each named once on another unit's thesis list (not counted); Cauchard's profile Theses section (not counted); award years kept as dates."
+ }
+}
