@@ -264,7 +264,10 @@
          ],
          "properties": {
           "type": {
-           "const": "researched_membership"
+           "enum": [
+            "researched_membership",
+            "direct_lab_membership"
+           ]
           },
           "historical_graduate_episode": {
            "const": true

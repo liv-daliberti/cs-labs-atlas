@@ -273,7 +273,8 @@ def withheld(row):
 
 def phd_episodes(row):
     """PhD dates belong to their role episode, not a later staff membership."""
-    relations = row.get('relations') or []
+    relations = [rel for rel in row.get('relations') or []
+                 if not is_student_alumnus_umbrella(rel.get('role'))]
     if not any(rel.get('role') for rel in relations):
         return relations if role_class(row) == 'phd' else []
     return [rel for rel in relations if role_class({'roles': [rel.get('role') or '']}) == 'phd']

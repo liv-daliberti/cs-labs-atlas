@@ -804,7 +804,7 @@ def corrections(ctx, stu):
                           or not relation['qualification'].strip()
                           or relation.get('student_period_unproven') is True))):
                 raise ValueError('student correction needs an explicit qualified historical graduate episode')
-            undated_historical = historical and relation.get('type') == 'researched_membership'
+            undated_historical = historical and relation.get('type') in {'researched_membership', 'direct_lab_membership'}
             if (isinstance(relation, dict) and 'student_period_unproven' in relation
                     and (type(relation['student_period_unproven']) is not bool
                          or relation['student_period_unproven'] and relation.get('role') != 'member')):

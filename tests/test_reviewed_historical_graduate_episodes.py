@@ -59,9 +59,11 @@ def apply(root, before, decision):
 
 
 @pytest.mark.parametrize(('original', 'historical'), [('masters', 'masters_alumnus'), ('phd', 'phd_alumnus')])
-def test_guarded_undated_alumni_keep_positive_degree_sources_and_unknown_dates(tmp_path, original, historical):
+@pytest.mark.parametrize('membership_type', ['researched_membership', 'direct_lab_membership'])
+def test_guarded_undated_alumni_keep_positive_degree_sources_and_unknown_dates(tmp_path, original, historical, membership_type):
     before = member(episode(original, []))
     proposed = member(episode(historical, [], True))
+    before['relations'][0]['type'] = proposed['relations'][0]['type'] = membership_type
     decision = correction(before, proposed)
     assert not schema_errors(decision)
     actual = apply(tmp_path, before, decision)
@@ -116,6 +118,19 @@ def test_later_masters_date_does_not_redate_a_doctoral_episode(phd_years, master
     assert facts['qualifying'] == facts['current'] == 1
     assert facts['current_phd'] == current_phd
     assert int(R.is_current_phd(row) or R.is_current_phd_undated(row)) == current_phd
+
+
+@pytest.mark.parametrize(('degree', 'source_year', 'current_phd'), [
+    ('phd_student', 2026, True), ('phd_student', 2019, False), ('masters', 2026, False),
+])
+def test_directory_umbrella_cannot_hide_specific_collection_degree_or_extend_its_date(degree, source_year, current_phd):
+    context = episode(None, [source_year])
+    context['type'] = 'source_advising_context'
+    row = member(context, episode('Student / alumnus', [2026]))
+    row['roles'].append(degree)
+    before = copy.deepcopy(row)
+    assert R.is_current_phd(row) == current_phd
+    assert row == before
 
 
 @pytest.mark.parametrize('change', ['plain_degree', 'missing_flag', 'false_flag', 'numeric_flag',
