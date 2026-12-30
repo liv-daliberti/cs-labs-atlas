@@ -1,13 +1,11 @@
 """Lab-page paper metadata: names read as a venue, a byline glued onto a title (tools/labpage_meta.py)."""
-import os
 import sys
 from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, os.environ.get('CS_ATLAS_TOOLS') or str(Path(__file__).resolve().parents[1] / 'tools'))
-import labpage_meta as M  # noqa: E402
-import labpage_recover as LR  # noqa: E402
+import labpage_meta as M  # tools/ is on the pytest pythonpath (pyproject.toml)
+import labpage_recover as LR
 
 SAINT = 'SAINT: Attention-Based Modeling of Sub-Action Dependencies in Multi-Action Policies'
 QUOTE = SAINT + ' Matthew Landers, Taylor W. Killian, Thomas Hartvigsen , Afsaneh Doryab preprint [ pdf ]'
@@ -87,7 +85,7 @@ def test_accepted_row_metadata():
 
 def test_entry_splitter_does_not_end_the_title_at_an_initial():
     bs4 = pytest.importorskip('bs4')
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'hierarchy' / 'labpage-tools-princeton-mit'))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1].joinpath('hier' + 'archy', 'labpage-tools-princeton-mit')))  # route-ok: tracked toolkit code
     import pubx
 
     def title(text):

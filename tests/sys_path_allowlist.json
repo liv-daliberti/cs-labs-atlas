@@ -132,6 +132,7 @@
  "tests/test_recall_gap2_readers.py": "puts the labpage toolkit directory on sys.path to import autom, the real member reader (same as test_autom_nested_li_names.py)",
  "tests/test_autom_article_header_names.py": "puts the labpage toolkit directory on sys.path to import autom.markers, the real member reader (same as test_autom_nested_li_names.py)",
  "tests/test_autom_nested_li_names.py": "puts the labpage toolkit directory (hierarchy/labpage-tools-princeton-mit) on sys.path to import autom.markers, the real member reader (same as test_labpage_nonmember_heads.py)",
+ "tests/test_labpage_paper_metadata_cleanup.py": "puts the labpage toolkit directory on sys.path to import pubx, the real publication-entry splitter (same as test_autom_nested_li_names.py)",
  "tests/test_labpage_nonmember_heads.py": "puts the labpage toolkit directory (hierarchy/labpage-tools-princeton-mit) on sys.path to import autom._role, the real role reader the audit passes to entry_role",
  "tests/test_priority_file.py": "reaches fulltext-push modules (as the other fulltext-push tests)",
  "tests/test_school_web_robots.py": "transient sys.path insert while loading a labpage toolkit's lpcap.py by file path (the toolkit directories are not on the pythonpath); removed in a finally block",
