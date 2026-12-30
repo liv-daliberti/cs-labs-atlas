@@ -44,7 +44,7 @@ def test_actual_faculty_cards_keep_unknown_PI_and_all_conservative_counts(tree):
     'no_heading', 'collaborators', 'visitors', 'nav', 'header', 'footer', 'aside',
     'template', 'publication', 'references', 'hidden_heading', 'hidden_heading_text', 'hidden_card', 'hidden_name',
     'aria_hidden', 'display_none', 'visibility_hidden', 'next_students',
-    'deeper_visitors', 'no_schema', 'student_role', 'wrong_name', 'fake_quote',
+    'deeper_visitors', 'nested_student_name', 'no_schema', 'student_role', 'wrong_name', 'fake_quote',
     'wrong_hash', 'duplicate_PI',
 ])
 def test_name_only_card_fails_closed_without_actual_visible_faculty_section(tree, problem):
@@ -77,6 +77,8 @@ def test_name_only_card_fails_closed_without_actual_visible_faculty_section(tree
         faculty = faculty.replace(card.format('Ada Other'), '<h3>Students</h3>' + card.format('Ada Other'))
     elif problem == 'deeper_visitors':
         faculty = faculty.replace(card.format('Ada Other'), '<h4>Visitors</h4>' + card.format('Ada Other'))
+    elif problem == 'nested_student_name':
+        faculty = faculty.replace(card.format('Ada Other'), '<h4>Students</h4><h5>Ada Other</h5>' + card.format('Ada Other'))
     elif problem == 'no_schema':
         faculty = faculty.replace(' itemscope', '')
     elif problem == 'student_role':

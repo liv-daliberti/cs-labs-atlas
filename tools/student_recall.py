@@ -1052,17 +1052,21 @@ def _faculty_section_quote_names(name, quote, raw):
     for heading in soup.find_all(headings):
         if norm_text(visible_text(heading)) not in ('faculty', 'faculty members') or not visible(heading):
             continue
-        subsection = ''
+        subsections = []
         for node in heading.next_elements:
             if getattr(node, 'name', None) in headings:
                 if int(node.name[1]) <= int(heading.name[1]):
                     break
-                subsection = norm_text(visible_text(node))
+                level = int(node.name[1])
+                while subsections and subsections[-1][0] >= level:
+                    subsections.pop()
+                subsections.append((level, norm_text(visible_text(node))))
             attrs = getattr(node, 'attrs', None) or {}
             if 'itemscope' not in attrs or attrs.get('itemtype') not in (
                     'http://schema.org/Person', 'https://schema.org/Person'):
                 continue
-            if subsection not in ('', 'faculty', 'faculty members', norm_text(name)):
+            if any(label not in ('faculty', 'faculty members', norm_text(name))
+                   for _, label in subsections):
                 continue
             if visible(node) and norm_text(visible_text(node)) == norm_text(name):
                 return True
