@@ -82,6 +82,8 @@ def _after_last_author(rest):
 # link labels a publication list prints after the venue ('... CoNEXT, 2026 Annotated slides Slides (PowerPoint)')
 LINK_LABELS = re.compile(r'(?:\s+(?:annotated slides|slides(?: \((?:powerpoint|pdf)\))?|pdf|code|video|poster|bibtex|project page|github)(?!\w)\.?)+\s*$',
                          re.I)
+MAX_VENUE = 300  # the longest real venue strings ('Proceedings of the ... International Conference on ...') stay well under
+TEX_QUOTES = re.compile(r"^\s*(?:``|'')\s*|\s*(?:''|``)\s*$")
 REPOSITORY = re.compile(r'(?i)\brepository\b|\bdspace\b|\beprints?\b|\binstitutional\b|\bscholarship@')
 
 
@@ -102,6 +104,8 @@ def clean_venue(venue, names=()):
     real venue when one follows a leading byline; else unchanged."""
     if not venue:
         return venue
+    if len(venue) > MAX_VENUE:  # a paragraph (the entry's abstract) read as the venue
+        return None
     v = re.sub(r'\s+', ' ', venue).strip()
     pats = _name_patterns(names)
     pos, hits = SEP.match(v).end(), 0
@@ -165,6 +169,7 @@ def clean_title_byline(title, names=(), quote=None):
     initial, or two or more of the PI's / byline names end it."""
     if not title:
         return title
+    title = TEX_QUOTES.sub('', title).strip() or title  # ``Title'' from a BibTeX-rendered list
     cut = _split_at_initial(title.rstrip(' .'), quote)
     if cut:
         return cut

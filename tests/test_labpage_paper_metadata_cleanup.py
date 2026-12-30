@@ -108,6 +108,16 @@ def test_repository_venue_yields_to_the_listed_venue():
     assert LR.accepted_metadata(x2, dict(title='T', venue=repo), [])[1] == repo
 
 
+def test_abstract_read_as_venue_and_tex_quotes():
+    abstract = 'The strong Lottery Ticket Hypothesis (LTH) claims the existence of a subnetwork ' * 5
+    assert M.clean_venue(abstract, []) is None
+    long_real = 'Proceedings of the 40th International Conference on Machine Learning (ICML 2023), Honolulu, Hawaii, USA'
+    assert M.clean_venue(long_real, []) == long_real
+    assert M.clean_title_byline("``Strong Lottery Ticket Hypothesis with perturbation", [], None) == 'Strong Lottery Ticket Hypothesis with perturbation'
+    assert M.clean_title_byline("``Quoted Title Here''", [], None) == 'Quoted Title Here'
+    assert M.clean_title_byline("It's a Title, Isn't It", [], None) == "It's a Title, Isn't It"
+
+
 def test_entry_splitter_does_not_end_the_title_at_an_initial():
     bs4 = pytest.importorskip('bs4')
     sys.path.insert(0, str(Path(__file__).resolve().parents[1].joinpath('hier' + 'archy', 'labpage-tools-princeton-mit')))  # route-ok: tracked toolkit code
