@@ -5,7 +5,7 @@ import collections, re, unicodedata
 import atlas_paths as P
 
 from .names import EAST_ASIAN_FAMILY, LETTERS, Name, one_edit, byline_name, clean_person_name, given_conflict, gwords, name_variants, nick_ok, student_on_byline, toks
-from .role_cues import VISITING_NOT_STUDENT, VISITING_STUDENT, student_by_entry
+from .role_cues import VISITING_NOT_STUDENT, VISITING_STUDENT, is_student_alumnus_umbrella, student_by_entry
 from .students import relation_names_other_adviser
 
 # R-STU-19 (2026-11-05, owner: UChicago/Georgia Tech stage-9 samples). Rule A: an initials-only name match ('Y. Zhou') cannot link a student to
@@ -44,7 +44,8 @@ def student_role_ok(s):
             return False
         s = dict(s, relations=trusted,
                  roles=[rel['role'] for rel in trusted if rel.get('role')] or s.get('roles'))
-    roles = [str(x).lower() for x in s.get('roles') or [] if x] or [str(rel.get('role') or '').lower() for rel in s.get('relations') or []]
+    roles = [str(x).lower() for x in s.get('roles') or [] if x and not is_student_alumnus_umbrella(x)] or [
+        str(rel.get('role') or '').lower() for rel in s.get('relations') or [] if not is_student_alumnus_umbrella(rel.get('role'))]
     if any(STUDENT_ROLE.search(x) and not NON_STUDENT_ROLE.search(x) for x in roles):
         return True
     quotes = [q.get('quote') or '' for rel in s.get('relations') or [] for q in rel.get('sources') or []]

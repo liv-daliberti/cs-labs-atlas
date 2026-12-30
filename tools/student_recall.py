@@ -51,6 +51,7 @@ from urllib.parse import urlsplit
 
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
+from pihier.role_cues import is_student_alumnus_umbrella
 
 # ---- THE THRESHOLDS: every number the gate uses lives here, and nowhere else (owner adjusts them) --------------------------------------------
 # The U / R2 bars RATCHET (owner 2026-11-11 'do it'): the owner raises RATCHET_LEVEL by changing that ONE constant. Every level must satisfy
@@ -200,7 +201,8 @@ def rebind(key):
 # ---- classification ---------------------------------------------------------------------------------------------------------------------------
 def role_class(row):
     """alumni | postdoc | phd | masters | undergrad | visiting | student_unspecified | member_other, from the row's roles and relation roles."""
-    x = ' '.join(list(row.get('roles') or []) + [str(rel.get('role') or '') for rel in row.get('relations') or []]).lower()
+    roles = list(row.get('roles') or []) + [str(rel.get('role') or '') for rel in row.get('relations') or []]
+    x = ' '.join(role for role in roles if not is_student_alumnus_umbrella(role)).lower()
     if 'alumn' in x:
         return 'alumni'
     if 'postdoc' in x:
@@ -241,7 +243,8 @@ def source_class(row):
 
 
 def max_year(row):
-    ys = [y for rel in row.get('relations') or [] for y in rel.get('years') or [] if isinstance(y, int)]
+    ys = [y for rel in row.get('relations') or [] if not is_student_alumnus_umbrella(rel.get('role'))
+          for y in rel.get('years') or [] if isinstance(y, int)]
     return max(ys) if ys else None
 
 

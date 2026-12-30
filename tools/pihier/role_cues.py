@@ -16,6 +16,11 @@ VISITING_NOT_STUDENT = re.compile(r"visiting\s+(?:scholar|professor|faculty|rese
 WINDOW = 700   # characters before the name searched for the nearest cue
 
 
+def is_student_alumnus_umbrella(role):
+    """A directory's combined category does not establish degree or former status."""
+    return bool(re.fullmatch(r'student\s*/\s*alumnus', str(role or '').strip(), re.I))
+
+
 def local_cue(text, name):
     """The role the entry states within 40 characters after `name` ('phd', 'masters', 'undergraduate', 'other'), or None."""
     j = text.rfind(name)
