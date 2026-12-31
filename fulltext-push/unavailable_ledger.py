@@ -149,10 +149,12 @@ def load_school(school):
             continue
         papers[k] = dict(key=k, school=school, r=r, cid=c.get('catalog'), status=c.get('status'), doi=F.ndoi(r.get('doi')) or None,
                          access=dict(verdict=c.get('access_verdict'), cause=c.get('access_cause')) if c.get('access_verdict') or c.get('access_cause') else None)
-    cat = F.FT / school / 'catalog.sqlite'
+    # P.store, as ftp_common reads and add_works writes the catalog: in the school placement a school with no <STORES>/<school>
+    # link (rice, unc, asu, yale, ucsb, cuboulder on 2026-12-29) has its catalog only at schools/<school>/store (2026-12-31)
+    cat = F.P.store(school) / 'catalog.sqlite'
     if not cat.exists():
         for p in papers.values():
-            p.update(group=[], attempts=[], cands=set())
+            p.update(group=[], attempts=[], cands=set(), untried=[], all_urls=set(), catalog_present=False, quarantined=False)
         return papers
     want_doi = {p['doi'] for p in papers.values() if p['doi']}
     want_t = {F.nt(p['r'].get('title')) for p in papers.values()} - {''}
@@ -189,7 +191,7 @@ def load_school(school):
             cand[w].add(u)
     db.close()
     if school == 'princeton':  # candidates waiting in discovery packages (imported at the Princeton stage's own pace)
-        for f in sorted((F.FT / 'princeton' / 'discovery').glob('claude-*/*candidates.jsonl')):
+        for f in sorted((F.P.store('princeton') / 'discovery').glob('claude-*/*candidates.jsonl')):
             with open(f) as fh:
                 for line in fh:
                     try:

@@ -19,3 +19,18 @@ def test_every_charter_school_has_a_repository_name_and_pattern():
         pat = re.compile(U.repo_pattern(s), re.I)
         if s in samples:
             assert pat.search('https://' + samples[s]), s
+
+
+def test_load_school_reads_the_catalog_where_ftp_common_does_and_a_missing_one_sets_every_field(tmp_path, monkeypatch):
+    """2026-12-31: rice/unc/asu ledgers died with KeyError 'all_urls' in the PMC stage; the ledger looked for <STORES>/<school>/catalog.sqlite
+    while add_works (P.store) had written schools/<school>/store, and the no-catalog branch left all_urls/untried unset."""
+    import json
+    F = U.F
+    (tmp_path / 'copies.json').write_text(json.dumps(dict(papers={'k1': dict(status='queued', catalog='W1')})))
+    monkeypatch.setattr(F.P, 'data', lambda name, school: tmp_path / name)
+    monkeypatch.setattr(F, 'lab_papers', lambda school: {'k1': dict(title='A paper title long enough', doi=None)})
+    asked = []
+    monkeypatch.setattr(F.P, 'store', lambda school: asked.append(school) or tmp_path / 'store')
+    p = U.load_school('newu')['k1']
+    assert asked == ['newu']
+    assert p['all_urls'] == set() and p['untried'] == [] and p['group'] == [] and p['catalog_present'] is False and p['quarantined'] is False
