@@ -1,9 +1,9 @@
 {
  "school": "brown",
- "decided_at": "2026-12-28",
+ "decided_at": "2027-01-01",
  "bar": "docs/LAB-PAGES.md, acceptance bar",
  "additions_file": "hierarchy/brown/reviewed/labpage-additions.json",
- "additions_sha256": "1573cb95c394877b5b3a0c598e6106d8f661374b29580b2d799093d2addfcef9",
+ "additions_sha256": "572381efc61505df9783ace72bf843ac4d58f615cbed40d71eebc3a640f4f06c",
  "students": {
   "accepted": true,
   "round": 2,
@@ -15,18 +15,27 @@
   "counts": {
    "proposed": 159
   },
-  "note": "20/20 on the PI's own page at Brown; one year error (degree year recorded as a start)"
+  "note": "20/20 on the PI's own page at Brown; one year error (degree year recorded as a start)",
+  "restamped_from": {
+   "sha256": "1573cb95c394877b5b3a0c598e6106d8f661374b29580b2d799093d2addfcef9",
+   "generated_at": "2026-12-28T23:32:13+00:00",
+   "removed": 0,
+   "reason": "rows removed by existing rules on regeneration (appointment periods R-PAP-01/03, strict current rule); no row added or changed"
+  }
  },
  "papers": {
   "accepted": true,
-  "round": 2,
-  "sampled": 0,
+  "round": 3,
+  "sampled": 20,
+  "seed": 8040107539,
   "errors": 0,
+  "doubtful_count": 0,
+  "score": 0.0,
   "counts": {
-   "proposed": 0
+   "proposed": 29
   },
-  "reviewer": "claude-s3-all-1219-reviewer2-brown",
-  "note": "no lab-page paper additions: the papers section of labpage-additions.json is empty, so nothing is wired and there is nothing to sample"
+  "reviewer": "claude-s3-all-1219-lppapers-brown-r1",
+  "note": "20 of 29 proposed after the OpenAlex-reset recovery: 20 ok, score 0 <= 1"
  },
- "additions_generated_at": "2026-12-28T23:32:13+00:00"
+ "additions_generated_at": "2027-01-01T03:58:07+00:00"
 }
