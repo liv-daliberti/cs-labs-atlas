@@ -953,7 +953,24 @@ def _captured_scope_time_context(proof, conn):
         else:
             row = conn.execute('select fetched_at from live where url=?', (url,)).fetchone()
             observed = datetime.datetime.fromisoformat(str(row[0]).replace('Z', '+00:00')).year if row else None
-        return page_text_lines(stored['raw']).splitlines(), observed
+        raw = stored['raw']
+        if not raw.startswith(b'%PDF-'):
+            from bs4 import BeautifulSoup
+            soup = BeautifulSoup(without_hidden_html(decode_page(raw)), 'html.parser')
+            # A hidden heading or degree row cannot establish a visible episode.
+            for node in list(soup.find_all(True)):
+                if node.attrs is None:  # already removed with a hidden ancestor
+                    continue
+                style = node.get('style') or ''
+                hidden_style = re.search(
+                    r'(?:^|;)\s*(?:display\s*:\s*none|visibility\s*:\s*(?:hidden|collapse))'
+                    r'\s*(?:!important\s*)?(?:;|$)', style, re.I)
+                if (node.name == 'template' or node.has_attr('hidden')
+                        or node.has_attr('inert') or node.get('aria-hidden', '').lower() == 'true'
+                        or hidden_style):
+                    node.decompose()
+            raw = str(soup).encode('utf-8')
+        return page_text_lines(raw).splitlines(), observed
     except (sqlite3.OperationalError, ValueError, TypeError, OverflowError):
         return None, None
 

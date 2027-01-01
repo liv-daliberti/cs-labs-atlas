@@ -105,3 +105,25 @@ def test_role_and_time_must_still_bind_same_original_and_quote():
     entry, proof, conn = document('Graduated\nKnown Person (PhD2025)')
     entry['scope_hold']['role_source']['sha256'] = '0' * 64
     assert R['scope_time_findings'](entry, proof, conn)
+
+
+@pytest.mark.parametrize('heading', [
+    '<h2 hidden>Graduated</h2>',
+    '<h2 hidden="false">Graduated</h2>',
+    '<div hidden><h2>Graduated</h2></div>',
+    '<h2 style="display: none">Graduated</h2>',
+    '<h2 style="color:red;DISPLAY:none!important;">Graduated</h2>',
+    '<h2 style="visibility:hidden">Graduated</h2>',
+    '<h2 aria-hidden="true">Graduated</h2>',
+    '<template><h2>Graduated</h2></template>',
+])
+def test_hidden_heading_cannot_establish_completed_episode(heading):
+    entry, proof, conn = document('Graduated\nKnown Person (PhD2025)')
+    body = ('<html><body>' + heading + '<p>Known Person (PhD2025)</p></body></html>').encode()
+    sha = hashlib.sha256(body).hexdigest()
+    conn.execute('update live set sha256=?,raw_zlib=?', (sha, zlib.compress(body)))
+    proof['sha256'] = sha
+    entry['scope_hold']['role_source']['sha256'] = sha
+    entry['scope_hold']['time_source']['sha256'] = sha
+    assert R['scope_time_findings'](entry, proof, conn)
+    assert R['source_scope_current_phd'](entry, conn=conn)
