@@ -1,0 +1,4104 @@
+{
+ "school": "whu",
+ "generated_at": "2027-01-01T00:38:18+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Jiangjian Yu",
+   "role": null,
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huizhi Zhu",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Liangyu Tu",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Liangyu Tu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu Jiang",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan Shiyuan Shen Jianchi Sun Hongsheng Zheng Xiangqian Shen Jiongming Qin Huasong Han Yu Jiang",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhongyun Bao",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "ZhongYun Bao Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenzhuo Fan",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shiyuan Shen",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan Shiyuan Shen",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiongming Qin",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan Shiyuan Shen Jianchi Sun Hongsheng Zheng Xiangqian Shen Jiongming Qin",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yusen Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yusen Wang Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tuo Cao",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Tuo Cao Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhi Jiang",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zhi Jiang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hongsheng Zheng",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan Shiyuan Shen Jianchi Sun Hongsheng Zheng",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jing Zhou",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Jing Zhou M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ziqi Yu",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Ziqi Yu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wentao Zou",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Wentao Zou M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chunjie Luo",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Chunjie Luo M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ziqi Wang",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Ziqi Wang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tao Hu",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Tao Hu Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students > Gang Fu Ph.D 12-2021",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zipei Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zipei Chen M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qing Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Qing Zhang Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students > Long Yang Ph.D 06-2017",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanping Fu",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yanping Fu Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students > Gang Fu Ph.D 12-2021",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hanning Yu",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Hanning Yu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinzhi Dong",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Xinzhi Dong M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jie Liao",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Jie Liao Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Former Doctor Students > Gang Fu Ph.D 12-2021",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinyun Fan",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Xinyun Fan M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daquan Liu",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Daquan Liu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mengqiang Wei",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Mengqiang Wei M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoran Yao",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Weiqi Huang",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yichi Wang",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhenghao Xu",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xiangqian Shen",
+   "role": null,
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Doctor Students Haoran Yao Wenxu Bai Weiqi Huang Yichi Wang Jiangjian Yu Zhenghao Xu Huizhi Zhu Wenzhuo Fan Shiyuan Shen Jianchi Sun Hongsheng Zheng Xiangqian Shen",
+   "note": "lab-page audit 2026-12-31; section: Current Doctor Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Weiqi Ding",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Qianyu Wang",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding Qianyu Wang",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xinjian Luo",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding Qianyu Wang Xinjian Luo",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ziwen Wang",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding Qianyu Wang Xinjian Luo Ziwen Wang",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jing Ruan",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding Qianyu Wang Xinjian Luo Ziwen Wang Jing Ruan",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yufei Ge",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Master Students Weiqi Ding Qianyu Wang Xinjian Luo Ziwen Wang Jing Ruan Qingcong Wang Yufei Ge",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yongle Liu",
+   "role": "masters",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yongle Liu Hao Dong",
+   "note": "lab-page audit 2026-12-31; section: Current Master Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yuxuan Yang",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Undergraduate Students Yuxuan Yang",
+   "note": "lab-page audit 2026-12-31; section: Current Undergraduate Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shuming Dong",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Current Undergraduate Students Yuxuan Yang Shuming Dong",
+   "note": "lab-page audit 2026-12-31; section: Current Undergraduate Students",
+   "pi": "肖春霞",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Huan Zhou",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Huan Zhou M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Bin Jiang",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Bin Jiang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhan Yin",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zhan Yin M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xianqi Wang",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Xianqi Wang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuanyu Cao",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yuanyu Cao M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junkui Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Junkui Zhang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yong Ma",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yong Ma M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tenghui Lai",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Tenghui Lai M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingbo Hu",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Jingbo Hu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zezheng Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zezheng Chen M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Enxu Zhao",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Enxu Zhao M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenyu Wang",
+   "role": "masters",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zhenyu Wang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ziqing Li",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Ziqing Li M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiaming Wu",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Jiaming Wu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shengjie Zheng",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Shengjie Zheng M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lin Wei",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Lin Wei M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xuhui Zheng",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Xuhui Zheng M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huajian Zhou",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Huajian Zhou M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yun Zhu",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yun Zhu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenjie Li",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Wenjie Li M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wendao Liu",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Wendao Liu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jianjiao Li",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Jianjiao Li M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hongpan Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Hongpan Zhang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Youmin Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Youmin Chen M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenjun Wu",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Wenjun Wu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lian Duan",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Lian Duan M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kun Zhao",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Kun Zhao M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu Hu",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yu Hu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Leheng Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Leheng Zhang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sinan Ren",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Sinan Ren M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yifan Shen",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yifan Shen M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhiquan Hu",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zhiquan Hu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shengyang Zhou",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Shengyang Zhou M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yao Zhu",
+   "role": "masters",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Yao Zhu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shiyao Wang",
+   "role": "masters",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Shiyao Wang M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qiu Yu",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Qiu Yu M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhichao Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Zhichao Chen M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junling Zheng",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Junling Zheng M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Miao Yi",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "http://graphvision.whu.edu.cn/",
+   "sha256": "329026f2eff44546915caea48578ebf4e3cecdce74521de55ca26b50442bf8d2",
+   "quote": "Miao Yi M.S",
+   "note": "lab-page audit 2026-12-31; section: Former Master Students",
+   "pi": "肖春霞",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haobo Wang",
+   "role": "phd",
+   "years": [
+    2018,
+    2023
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Haobo Wang, PhD",
+   "note": "lab-page audit 2026-12-31; section: Former Students:",
+   "pi": "刘威威",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuren Mao",
+   "role": "phd",
+   "years": [
+    2018,
+    2021
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Yuren Mao, Yu Hao, Weiwei Liu , Xuemin Lin, Xin Cao: Class-Imbalanced Aware Distantly Supervised Named Entity",
+   "note": "lab-page audit 2026-12-31; section: WELCOME! > Former Students",
+   "pi": "刘威威",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinjian Huang",
+   "role": "phd",
+   "years": [
+    2018,
+    2021
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Xinjian Huang, Weiwei Liu *, Bo Du, Dacheng Tao : Leveraged Matrix Completion with Noise . IEEE Transactions on C",
+   "note": "lab-page audit 2026-12-31; section: WELCOME! > Former Students",
+   "pi": "刘威威",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Changyi Li",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Changyi Li, PhD",
+   "note": "lab-page audit 2026-12-31; section: Current Students:",
+   "pi": "刘威威",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qinghui Zeng",
+   "role": "masters",
+   "years": [
+    2023,
+    2026
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Qinghui Zeng, Master student, 2023-2026, now at Shanghai Stock Exchange.",
+   "note": "lab-page audit 2026-12-31; section: Former Students:",
+   "pi": "刘威威",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuang Yun",
+   "role": "masters",
+   "years": [
+    2019,
+    2021
+   ],
+   "url": "https://sites.google.com/site/weiweiliuhomepage/",
+   "sha256": "b560ff4f70d0d1096ca5bac443cf1dbfdbf47e56c3df9279692770fbff89b379",
+   "quote": "Shuang Yun, Master student (co-supervised with Bo Du), 2019-2021, now Alibaba Group Professional Activity",
+   "note": "lab-page audit 2026-12-31; section: Former Students:",
+   "pi": "刘威威",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenke Huang",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Wenke Huang Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Ph.D. Students",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuoyi Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Shuoyi Chen Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Ph.D. Students",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xuankun Rong",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Xuankun Rong Ph.D",
+   "note": "lab-page audit 2026-12-31; section: Ph.D. Students > Yang Bai Ph.D. student (2024 Fall)",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiyang Fang",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Yiyang Fang M.S.",
+   "note": "lab-page audit 2026-12-31; section: Master Students > Qianxiang Meng M.S. student (2023 Fall)",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zihan Tan",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Zihan Tan Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Undergraduate Students",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zitong Shi",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Zitong Shi Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Undergraduate Students",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiyuan Yang",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Xiyuan Yang (2021 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuhang Chen",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Yuhang Chen (2021 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhangyi Hu",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Zhangyi Hu (2021 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenyue Li",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Chenyue Li (2021 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xintong Bi",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Xintong Bi (2021 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ding Jiang",
+   "role": null,
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Ding Jiang (2021 Master). Current: Wuhan Institute of Artificial Intelligence.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junwu Zhang",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Junwu Zhang (2019 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiaming Zhang",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://marswhu.github.io/team/index.htm",
+   "sha256": "9a0bdcc8ddc4b974728ff2970bdd1494514647ea60657c01b50b974b703606c1",
+   "quote": "Jiaming Zhang (2019 Undergrad",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "叶茫",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": [
+  {
+   "pi": "叶茫",
+   "key": "labpage:d893a088422e3913b78ea8876bfc3e9f04263ce9",
+   "title": "Energy-based Backdoor Defense Against Federated Graph Learning",
+   "year": 2025,
+   "doi": null,
+   "venue": "International Conference on Learning Representations",
+   "byline": [
+    "Guancheng Wan",
+    "Zitong Shi",
+    "Wenke Huang",
+    "Guibin Zhang",
+    "Dacheng Tao",
+    "Mang Ye"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7236535227",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University",
+     "text: Taikang Center for Life and Medical Sciences , Wuhan University"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University",
+     "Taikang Center for Life and Medical Sciences , Wuhan University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7236535227",
+     "authorships": [
+      {
+       "raw_author_name": "Guancheng Wan",
+       "author": {
+        "id": "https://openalex.org/A5102638295"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "Zitong Shi",
+       "author": {
+        "id": "https://openalex.org/A5129657161"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5162648717"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "Guibin Zhang",
+       "author": {
+        "id": "https://openalex.org/A5162712760"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I116953780",
+         "display_name": "Tongji University",
+         "lineage": [
+          "https://openalex.org/I116953780"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Tongji University"
+       ]
+      },
+      {
+       "raw_author_name": "Dacheng Tao",
+       "author": {
+        "id": "https://openalex.org/A5162704816"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Generative AI Lab , College of Computing and Data Science , Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University",
+        "Taikang Center for Life and Medical Sciences , Wuhan University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "Energy-based Backdoor Defense Against Federated Graph Learning Guancheng Wan, Zitong Shi, Wenke Huang, Guibin Zhang, Dacheng Tao, Mang Ye* The Thirteenth International Conference on Learning Representations (ICLR), 2025. Paper Code",
+     "listed_title": "Energy-based Backdoor Defense Against Federated Graph Learning",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "d6db59efe89bf2fa"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:d11642f540d0f4888246e39759e12ec5a5e0c095",
+   "title": "Prospective Representation Learning for Non-Exemplar Class-Incremental Learning",
+   "year": 2024,
+   "doi": "10.52202/079017-0030",
+   "venue": "neural information processing systems",
+   "byline": [
+    "Wuxuan Shi",
+    "Mang Ye"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4415799221",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: School of Computer Science, Wuhan University, Wuhan, China",
+     "text: Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science, Wuhan University, Wuhan, China",
+     "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415799221",
+     "authorships": [
+      {
+       "raw_author_name": "Wuxuan Shi",
+       "author": {
+        "id": "https://openalex.org/A5034250723"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "Prospective Representation Learning for Non-Exemplar Class-Incremental Learning Wuxuan Shi, Mang Ye* Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS), 2024. Paper Code",
+     "listed_title": "Prospective Representation Learning for Non-Exemplar Class-Incremental Learning",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "69c384f611b16e71"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:9039673f4811dd037dd1af39ade4ed1981be342b",
+   "title": "Parameter Disparities Dissection for Backdoor Defense in Heterogeneous Federated Learning",
+   "year": 2024,
+   "doi": "10.52202/079017-3843",
+   "venue": "neural information processing systems",
+   "byline": [
+    "Wenke Huang",
+    "Mang Ye",
+    "Zekun Shi",
+    "Guancheng Wan",
+    "He Li",
+    "Bo Du"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4415795286",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+     "text: Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+     "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415795286",
+     "authorships": [
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5018298375"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zekun Shi",
+       "author": {
+        "id": "https://openalex.org/A5101732368"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Guancheng Wan",
+       "author": {
+        "id": "https://openalex.org/A5102638295"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "He Li",
+       "author": {
+        "id": "https://openalex.org/A5100661187"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Bo Du",
+       "author": {
+        "id": "https://openalex.org/A5060042752"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "Parameter Disparities Dissection for Backdoor Defense in Heterogeneous Federated Learning Wenke Huang, Mang Ye* , Zekun Shi, Guancheng Wan, He Li*, Bo Du Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS), 2024. Paper Code",
+     "listed_title": "Parameter Disparities Dissection for Backdoor Defense in Heterogeneous Federated Learning",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "9289cf721987edc2"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:da6f47fe294199fd46a673a7296fcb18bb0fcf9e",
+   "title": "FedSSP: Federated Graph Learning with Spectral Knowledge and Personalized Preference",
+   "year": 2024,
+   "doi": "10.52202/079017-1090",
+   "venue": "neural information processing systems",
+   "byline": [
+    "Zihan Tan",
+    "Guancheng Wan",
+    "Wenke Huang",
+    "Mang Ye"
+   ],
+   "arxiv": "2410.20105",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4415798135",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+     "text: Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+     "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415798135",
+     "authorships": [
+      {
+       "raw_author_name": "Zihan Tan",
+       "author": {
+        "id": "https://openalex.org/A5072885035"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Guancheng Wan",
+       "author": {
+        "id": "https://openalex.org/A5102638295"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5018298375"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "FedSSP: Federated Graph Learning with Spectral Knowledge and Personalized Preference Zihan Tan # , Guancheng Wan # , Wenke Huang # , Mang Ye* Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS), 2024. Paper Code",
+     "listed_title": "FedSSP: Federated Graph Learning with Spectral Knowledge and Personalized Preference",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "3ce3b5c4e8e7675e"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:29904e9f234d00579864d48ac0496206ae6408bb",
+   "title": "Self-Driven Entropy Aggregation for Byzantine-Robust Heterogeneous Federated Learning",
+   "year": 2024,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Wenke Huang",
+    "Zekun Shi",
+    "Mang Ye",
+    "He Li",
+    "Bo Du"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7238664157",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China",
+     "text: Taikang Center for Life and Medical Sciences , Wuhan University , Wuhan , China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China",
+     "Taikang Center for Life and Medical Sciences , Wuhan University , Wuhan , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238664157",
+     "authorships": [
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5163574914"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zekun Shi",
+       "author": {
+        "id": "https://openalex.org/A5101732368"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China",
+        "Taikang Center for Life and Medical Sciences , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "He Li",
+       "author": {
+        "id": "https://openalex.org/A5163520013"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "Bo Du",
+       "author": {
+        "id": "https://openalex.org/A5163451385"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software , School of Computer Science , Wuhan University , Wuhan , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "Self-Driven Entropy Aggregation for Byzantine-Robust Heterogeneous Federated Learning Wenke Huang # , Zekun Shi # , Mang Ye* , He Li, Bo Du International Conference on Machine Learning (ICML), 2024. Paper Code",
+     "listed_title": "Self-Driven Entropy Aggregation for Byzantine-Robust Heterogeneous Federated Learning",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "4eff26eda3f4c34d"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:064a6ffe31ca9aea0b1840972aa718ce38f912f5",
+   "title": "S3GCL: Spectral, Swift, Spatial Graph Contrastive Learning",
+   "year": 2024,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Guancheng Wan",
+    "Yijun Tian",
+    "Wenke Huang",
+    "Nitesh V Chawla",
+    "Mang Ye"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7238669682",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, Wuhan, China",
+     "text: Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, Wuhan, China",
+     "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238669682",
+     "authorships": [
+      {
+       "raw_author_name": "Guancheng Wan",
+       "author": {
+        "id": "https://openalex.org/A5102638295"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Yijun Tian",
+       "author": {
+        "id": "https://openalex.org/A5163553939"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I107639228",
+         "display_name": "University of Notre Dame",
+         "lineage": [
+          "https://openalex.org/I107639228"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science, University of Notre Dame, USA"
+       ]
+      },
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5163574914"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Nitesh V Chawla",
+       "author": {
+        "id": "https://openalex.org/A5068157871"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I107639228",
+         "display_name": "University of Notre Dame",
+         "lineage": [
+          "https://openalex.org/I107639228"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science, University of Notre Dame, USA"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, School of Computer Science, Wuhan University, Wuhan, China",
+        "Taikang Center for Life and Medical Sciences, Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "S3GCL: Spectral, Swift, Spatial Graph Contrastive Learning Guancheng Wan, Yijun Tian, Wenke Huang, Nitesh V Chawla, Mang Ye* International Conference on Machine Learning (ICML), 2024. Paper Code",
+     "listed_title": "S3GCL: Spectral, Swift, Spatial Graph Contrastive Learning",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "8e1f08e0e0f75f8c"
+  },
+  {
+   "pi": "叶茫",
+   "key": "labpage:44166998393e5b3610855819602f02ca4c4e70c1",
+   "title": "Dynamic Personalized Federated Learning with Adaptive Differential Privacy",
+   "year": 2023,
+   "doi": "10.52202/075280-3160",
+   "venue": "neural information processing systems",
+   "byline": [
+    "Xiyuan Yang",
+    "Wenke Huang",
+    "Mang Ye"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7133205851",
+    "appointment": {
+     "listing": 2023
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Hubei Luojia Laboratory, Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Hubei Luojia Laboratory, Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7133205851",
+     "authorships": [
+      {
+       "raw_author_name": "Xiyuan Yang",
+       "author": {
+        "id": "https://openalex.org/A5127830783"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Hubei Luojia Laboratory, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenke Huang",
+       "author": {
+        "id": "https://openalex.org/A5018298375"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Hubei Luojia Laboratory, Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Mang Ye",
+       "author": {
+        "id": "https://openalex.org/A5008999954"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, Hubei Key Laboratory of Multimedia and Network Communication Engineering, School of Computer Science, Hubei Luojia Laboratory, Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://marswhu.github.io/publications/index.htm",
+     "capture_url": null,
+     "sha256": "7e519d6ad102ccf6a97bfe08b16266e3b150af8da4ec29b5e3a9c1f7393f82e3",
+     "quote": "Dynamic Personalized Federated Learning with Adaptive Differential Privacy Xiyuan Yang # , Wenke Huang # , Mang Ye* Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS), 2023. Paper Code",
+     "listed_title": "Dynamic Personalized Federated Learning with Adaptive Differential Privacy",
+     "listed_year": 2023
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ebbeb5d76c7be79c"
+  },
+  {
+   "pi": "董性平",
+   "key": "labpage:668dab5c54f2bc0f72b5dfebdf0f9837c9d52cf0",
+   "title": "Referring Multi-Object Tracking With Diverse Dynamic Expressions",
+   "year": 2026,
+   "doi": "10.1109/tpami.2026.3745142",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "byline": [
+    "Yani Zhang",
+    "Dongming Wu",
+    "Wencheng Han",
+    "Xingping Dong",
+    "Shengcai Liao",
+    "Bo Du"
+   ],
+   "arxiv": "2406.05039",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7222939912",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7222939912",
+     "authorships": [
+      {
+       "raw_author_name": "Yani Zhang",
+       "author": {
+        "id": "https://openalex.org/A5143258512"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Dongming Wu",
+       "author": {
+        "id": "https://openalex.org/A5157743562"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "The Chinese University of Hong Kong, Hong Kong, SAR China"
+       ]
+      },
+      {
+       "raw_author_name": "Wencheng Han",
+       "author": {
+        "id": "https://openalex.org/A5058329224"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I154099455",
+         "display_name": "Shandong University",
+         "lineage": [
+          "https://openalex.org/I154099455"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Shandong University, Jinan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Xingping Dong",
+       "author": {
+        "id": "https://openalex.org/A5080155791"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Shengcai Liao",
+       "author": {
+        "id": "https://openalex.org/A5019092879"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I201726411",
+         "display_name": "United Arab Emirates University",
+         "lineage": [
+          "https://openalex.org/I201726411"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "United Arab Emirates University (UAEU), Al Ain, UAE"
+       ]
+      },
+      {
+       "raw_author_name": "Bo Du",
+       "author": {
+        "id": "https://openalex.org/A5060042752"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University, Wuhan, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://xingpingdong.github.io/",
+     "capture_url": null,
+     "sha256": "cb6bd0129b0139021284d4f746311cbc22f56f974a59ba3d145e9d7512f55c18",
+     "quote": "[2] Yani Zhang#, Dongming Wu#, Wencheng Han, Xingping Dong , Shengcai Liao, Bo Du , “Referring Multi-Object Tracking with Diverse Dynamic Expressions”, DOI Bookmark: 10.1109/TPAMI.2026.3745142 in IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) , doi: 10.1109/TPAMI.2026.3745142. (SCI, IF=18.6, CCF Rank A) IEEE arXiv github",
+     "listed_title": "Referring Multi-Object Tracking with Diverse Dynamic Expressions",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "07aeb6b351f90267"
+  },
+  {
+   "pi": "董性平",
+   "key": "labpage:13c0d6385f0f6eb07ca70208186e9840e479f0ee",
+   "title": "SAMT: Generating Structured Avatar Meshes and Textures from a Single Image",
+   "year": 2026,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Muyu Wang",
+    "Jianzhe Gao",
+    "Xingping Dong",
+    "Yujia Wang",
+    "Wenguan Wang"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7238548066",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: School of Computer Science , National Engineering Research Center for Multimedia Software , Institute of Artificial Intelligence , Hubei Key Laboratory of Multimedia and Network Communication Engineering , Wuhan University , Wuhan , China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science , National Engineering Research Center for Multimedia Software , Institute of Artificial Intelligence , Hubei Key Laboratory of Multimedia and Network Communication Engineering , Wuhan University , Wuhan , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238548066",
+     "authorships": [
+      {
+       "raw_author_name": "Muyu Wang",
+       "author": {
+        "id": "https://openalex.org/A5163527942"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , National Engineering Research Center for Multimedia Software , Institute of Artificial Intelligence , Hubei Key Laboratory of Multimedia and Network Communication Engineering , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "Jianzhe Gao",
+       "author": {
+        "id": "https://openalex.org/A5102589918"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "The State Key Lab of Brain-Machine Intelligence , Zhe- jiang University , Zhejiang , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xingping Dong",
+       "author": {
+        "id": "https://openalex.org/A5080155791"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , National Engineering Research Center for Multimedia Software , Institute of Artificial Intelligence , Hubei Key Laboratory of Multimedia and Network Communication Engineering , Wuhan University , Wuhan , China"
+       ]
+      },
+      {
+       "raw_author_name": "Yujia Wang",
+       "author": {
+        "id": "https://openalex.org/A5163369552"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I1328775524",
+         "display_name": "Zhejiang Sci-Tech University",
+         "lineage": [
+          "https://openalex.org/I1328775524"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Zhejiang Sci-Tech University , Zhejiang , China"
+       ]
+      },
+      {
+       "raw_author_name": "Wenguan Wang",
+       "author": {
+        "id": "https://openalex.org/A5101433884"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "The State Key Lab of Brain-Machine Intelligence , Zhe- jiang University , Zhejiang , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://xingpingdong.github.io/",
+     "capture_url": null,
+     "sha256": "cb6bd0129b0139021284d4f746311cbc22f56f974a59ba3d145e9d7512f55c18",
+     "quote": "[42] Muyu Wang#, Jianzhe Gao#, Xingping Dong , Yujia Wang, Wenguan Wang, “SAMT: Generating Structured Avatar Meshes and Textures from a Single Image”, in **Forty-third International Conference on Machine Learning (ICML) , 2026. (CCF Rank A) openreview code",
+     "listed_title": "SAMT: Generating Structured Avatar Meshes and Textures from a Single Image",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "1f9f4b11c9b97b05"
+  },
+  {
+   "pi": "董性平",
+   "key": "labpage:ea94734ed4fe7823d4af02a45c3cb44f16e9fd7c",
+   "title": "MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding",
+   "year": 2026,
+   "doi": "10.1109/cvpr54509.2026.00255",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "byline": [
+    "Fan Yang",
+    "Xingping Dong",
+    "Xin Yu",
+    "Wenhan Luo",
+    "Wei Liu",
+    "Kaihao Zhang"
+   ],
+   "arxiv": "2512.02906",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4417010785",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: Wuhan University"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "Wuhan University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4417010785",
+     "authorships": [
+      {
+       "raw_author_name": "Fan Yang",
+       "author": {
+        "id": "https://openalex.org/A5000712515"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "HITSZ"
+       ]
+      },
+      {
+       "raw_author_name": "Xingping Dong",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "Xin Yu",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165143802",
+         "display_name": "The University of Queensland",
+         "lineage": [
+          "https://openalex.org/I165143802"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "The University of Queensland"
+       ]
+      },
+      {
+       "raw_author_name": "Wenhan Luo",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I200769079",
+         "display_name": "Hong Kong University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I200769079"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "HKUST"
+       ]
+      },
+      {
+       "raw_author_name": "Wei Liu",
+       "author": {
+        "id": null
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Video Rebirth"
+       ]
+      },
+      {
+       "raw_author_name": "Kaihao Zhang",
+       "author": {
+        "id": "https://openalex.org/A5103144603"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "HITSZ"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://xingpingdong.github.io/",
+     "capture_url": null,
+     "sha256": "cb6bd0129b0139021284d4f746311cbc22f56f974a59ba3d145e9d7512f55c18",
+     "quote": "[39] Fan Yang, Xingping Dong , Xin Yu, Wenhan Luo, Wei Liu, Kaihao Zhang*, “MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding”, in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , 2026. (CCF Rank A) arxiv code",
+     "listed_title": "MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "1675b73a86bb9664"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:f6bf787acd075e5d6b94afcd8830b530cdd0bee2",
+   "title": "REX-RAG: Reasoning Exploration with Policy Correction in Retrieval-Augmented Generation",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2508.08149",
+   "venue": "arXiv",
+   "byline": [
+    "Jiang, Wentao",
+    "Feng, Xiang",
+    "Wang, Zengmao",
+    "Luo, Yong",
+    "Xu, Pingbo",
+    "Chen, Zhe",
+    "Du, Bo",
+    "Zhang, Jing"
+   ],
+   "arxiv": "2508.08149",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4416854705",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: School of Computer Science , Wuhan University , China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science , Wuhan University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4416854705",
+     "authorships": [
+      {
+       "raw_author_name": "Jiang, Wentao",
+       "author": {
+        "id": "https://openalex.org/A5025619401"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Xiang",
+       "author": {
+        "id": "https://openalex.org/A5002988488"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Wang, Zengmao",
+       "author": {
+        "id": "https://openalex.org/A5086625735"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Luo, Yong",
+       "author": {
+        "id": "https://openalex.org/A5100866384"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Pingbo",
+       "author": {
+        "id": "https://openalex.org/A5166035811"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I19820366",
+         "display_name": "Chinese Academy of Sciences",
+         "lineage": [
+          "https://openalex.org/I19820366"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210098734",
+         "display_name": "Zhejiang Cancer Hospital",
+         "lineage": [
+          "https://openalex.org/I4210098734"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4405261136",
+         "display_name": "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
+         "lineage": [
+          "https://openalex.org/I19820366",
+          "https://openalex.org/I4405258660",
+          "https://openalex.org/I4405261136"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Anesthesiology , Zhejiang Cancer Hospital , China",
+        "Institute of Medicine , Chinese Academy of Sciences , Hangzhou , Zhejiang , China"
+       ]
+      },
+      {
+       "raw_author_name": "Chen, Zhe",
+       "author": {
+        "id": "https://openalex.org/A5100457679"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I196829312",
+         "display_name": "La Trobe University",
+         "lineage": [
+          "https://openalex.org/I196829312"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Information Technology , La Trobe University , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Du, Bo",
+       "author": {
+        "id": "https://openalex.org/A5060042752"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Jing",
+       "author": {
+        "id": "https://openalex.org/A5032383728"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "arXiv REX-RAG: Reasoning Exploration with Policy Correction in Retrieval-augmented Generation W Jiang, X Feng, Z Wang, Y Luo, P Xu, Z Chen, B Du, J Zhang# arXiv, 2025",
+     "listed_title": "REX-RAG: Reasoning Exploration with Policy Correction in Retrieval-augmented Generation",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ad0f86fc63226488"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:d39274ebca9f4411fc88bee81d292a8a2d446b6a",
+   "title": "Advances in Radiance Field for Dynamic Scene: From Neural Field to Gaussian Field",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2505.10049",
+   "venue": "arXiv",
+   "byline": [
+    "Fan, Jinlong",
+    "Zeng, Xuepu",
+    "Zhang, Jing",
+    "Gong, Mingming",
+    "Yang, Yuxiang",
+    "Tao, Dacheng"
+   ],
+   "arxiv": "2505.10049",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W4416445230",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: Wuhan University, Wuhan, China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "Wuhan University, Wuhan, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4416445230",
+     "authorships": [
+      {
+       "raw_author_name": "Fan, Jinlong",
+       "author": {
+        "id": "https://openalex.org/A5107226960"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I50760025",
+         "display_name": "Hangzhou Dianzi University",
+         "lineage": [
+          "https://openalex.org/I50760025"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Electronics and Information, Hangzhou Dianzi University, Hangzhou, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zeng, Xuepu",
+       "author": {
+        "id": "https://openalex.org/A5101283242"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I50760025",
+         "display_name": "Hangzhou Dianzi University",
+         "lineage": [
+          "https://openalex.org/I50760025"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Electronics and Information, Hangzhou Dianzi University, Hangzhou, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Jing",
+       "author": {
+        "id": "https://openalex.org/A5014482509"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Wuhan University, Wuhan, China"
+       ]
+      },
+      {
+       "raw_author_name": "Gong, Mingming",
+       "author": {
+        "id": "https://openalex.org/A5102023771"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Melbourne Centre for Data Science, School of Mathematics and Statistics, University of Melbourne, Parkville, VIC 3010, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Yang, Yuxiang",
+       "author": {
+        "id": "https://openalex.org/A5101437169"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I50760025",
+         "display_name": "Hangzhou Dianzi University",
+         "lineage": [
+          "https://openalex.org/I50760025"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Electronics and Information , Hangzhou Dianzi University , Hangzhou , China"
+       ]
+      },
+      {
+       "raw_author_name": "Tao, Dacheng",
+       "author": {
+        "id": "https://openalex.org/A5074103823"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Computing & Data Science at Nanyang Technological University, Nanyang Avenue, 639798, Singapore"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "arXiv Advances in Radiance Field for Dynamic Scene: From Neural Field to Gaussian Field J Fan, X Zeng, J Zhang , M Gong, Y Yang, D Tao arXiv, 2025",
+     "listed_title": "Advances in Radiance Field for Dynamic Scene: From Neural Field to Gaussian Field",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "8e17d4092ec117e6"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:869e99791a541e3955278ba2558c9816e973b5fb",
+   "title": "Dynamic Parallel Tree Search for Efficient LLM Reasoning",
+   "year": 2025,
+   "doi": "10.18653/v1/2025.acl-long.550",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "byline": [
+    "Yifu Ding",
+    "Wentao Jiang",
+    "Shunyu Liu",
+    "Yongcheng Jing",
+    "Jinyang Guo",
+    "Yingjie Wang",
+    "Jing Zhang",
+    "Zengmao Wang",
+    "Ziwei Liu",
+    "Bo Du",
+    "Xianglong Liu",
+    "Dacheng Tao"
+   ],
+   "arxiv": "2502.16235",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4412945401",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: School of Computer Science , Wuhan University , China"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science , Wuhan University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4412945401",
+     "authorships": [
+      {
+       "raw_author_name": "Yifu Ding",
+       "author": {
+        "id": "https://openalex.org/A5037855655"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": []
+      },
+      {
+       "raw_author_name": "Wentao Jiang",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Shunyu Liu",
+       "author": {
+        "id": "https://openalex.org/A5090854835"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Yongcheng Jing",
+       "author": {
+        "id": "https://openalex.org/A5074468971"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Jinyang Guo",
+       "author": {
+        "id": "https://openalex.org/A5061600427"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I82880672",
+         "display_name": "Beihang University",
+         "lineage": [
+          "https://openalex.org/I82880672"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Artificial Intelligence , Beihang University , China",
+        "State Key Laboratory of Complex & Critical Software Environment , Beihang University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Yingjie Wang",
+       "author": {
+        "id": "https://openalex.org/A5100350004"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Jing Zhang",
+       "author": {
+        "id": "https://openalex.org/A5100731098"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zengmao Wang",
+       "author": {
+        "id": "https://openalex.org/A5086625735"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Ziwei Liu",
+       "author": {
+        "id": "https://openalex.org/A5100406050"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Bo Du",
+       "author": {
+        "id": "https://openalex.org/A5060042752"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science , Wuhan University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xianglong Liu",
+       "author": {
+        "id": "https://openalex.org/A5062971711"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I82880672",
+         "display_name": "Beihang University",
+         "lineage": [
+          "https://openalex.org/I82880672"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Technology , Beihang University , China",
+        "State Key Laboratory of Complex & Critical Software Environment , Beihang University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Dacheng Tao",
+       "author": {
+        "id": "https://openalex.org/A5074103823"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University , Singapore"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "ACL Dynamic Parallel Tree Search for Efficient LLM Reasoning Y Ding, W Jiang, S Liu, Y Jing, J Guo, Y Wang, J Zhang , Z Wang, Z Liu ACL, 2025",
+     "listed_title": "Dynamic Parallel Tree Search for Efficient LLM Reasoning",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "592166abc3f689fb"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:bebfb5e1ac024b78029d891bbbf58f05b2d210d5",
+   "title": "TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2505.08723",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "2505.08723",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "marker",
+    "quotes": [
+     "Jing Zhang1",
+     "1 Wuhan University"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2505/2505.08723v1.pdf",
+    "pdf_sha256": "e8f3d1777a027b08bf1f6462974ab01ee7a945fb5e3370f4cd865a42b7a2fc50",
+    "step": "arxiv",
+    "match": "oai_exact_title",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "arxiv": "2505.08723",
+    "page1_text_variant": "markers_split",
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "arXiv TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series X Qin, D Wang, J Zhang# , F Wang, X Su, B Du, L Zhang arXiv, 2025",
+     "listed_title": "TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "87abcf58edbc1df6",
+   "title_basis": "page1_verified_title"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:bbaadb474dd1c3da5c8c9ab0a727c3dfd4714349",
+   "title": "SafeMap: Robust HD Map Construction from Incomplete Observations",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2507.00861",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Hao, Xiaoshuai",
+    "Kong, Lingdong",
+    "Yin, Rong",
+    "Wang, Pengwei",
+    "Zhang, Jing",
+    "Diao, Yunfeng",
+    "Zhao, Shu"
+   ],
+   "arxiv": "2507.00861",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4416888715",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Wuhan University",
+     "text: School of Computer Science, Wuhan University"
+    ],
+    "institutions": [
+     "Wuhan University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science, Wuhan University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4416888715",
+     "authorships": [
+      {
+       "raw_author_name": "Hao, Xiaoshuai",
+       "author": {
+        "id": "https://openalex.org/A5120675836"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210100255",
+         "display_name": "Beijing Academy of Artificial Intelligence",
+         "lineage": [
+          "https://openalex.org/I4210100255"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Beijing Academy of Artificial Intelligence"
+       ]
+      },
+      {
+       "raw_author_name": "Kong, Lingdong",
+       "author": {
+        "id": "https://openalex.org/A5086548564"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165932596",
+         "display_name": "National University of Singapore",
+         "lineage": [
+          "https://openalex.org/I165932596"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National University of Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Yin, Rong",
+       "author": {
+        "id": "https://openalex.org/A5058335424"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I19820366",
+         "display_name": "Chinese Academy of Sciences",
+         "lineage": [
+          "https://openalex.org/I19820366"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210156404",
+         "display_name": "Institute of Information Engineering",
+         "lineage": [
+          "https://openalex.org/I19820366",
+          "https://openalex.org/I4210156404"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute of Information Engineering, Chinese Academy of Sciences"
+       ]
+      },
+      {
+       "raw_author_name": "Wang, Pengwei",
+       "author": {
+        "id": "https://openalex.org/A5058947488"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210100255",
+         "display_name": "Beijing Academy of Artificial Intelligence",
+         "lineage": [
+          "https://openalex.org/I4210100255"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Beijing Academy of Artificial Intelligence"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Jing",
+       "author": {
+        "id": "https://openalex.org/A5120532903"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I37461747",
+         "display_name": "Wuhan University",
+         "lineage": [
+          "https://openalex.org/I37461747"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science, Wuhan University"
+       ]
+      },
+      {
+       "raw_author_name": "Diao, Yunfeng",
+       "author": {
+        "id": "https://openalex.org/A5026338785"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I16365422",
+         "display_name": "Hefei University of Technology",
+         "lineage": [
+          "https://openalex.org/I16365422"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science, Hefei University of Technology",
+        "Intelligent Interconnected Systems Laboratory of Anhui Province (Hefei University of Technology)"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Shu",
+       "author": {
+        "id": "https://openalex.org/A5120625078"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Independent Researcher"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "ICML SafeMap: Robust HD Map Construction from Incomplete Observations X Hao, L Liu, Y Diao, R Yin, P Wang, J Zhang , L Kong, S Zhao ICML, 2025",
+     "listed_title": "SafeMap: Robust HD Map Construction from Incomplete Observations",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "4a7bdc0eceff067a"
+  },
+  {
+   "pi": "张敬",
+   "key": "labpage:1a2d97d3bd5beb8e324129489c757690d6790e9a",
+   "title": "InstructVEdit: A Holistic Approach for Instructional Video Editing",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2503.17641",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "2503.17641",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "marker",
+    "quotes": [
+     "Jing Zhang4,†",
+     "4 Wuhan University Chang snow to cherry blossom petals falling"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2503/2503.17641v1.pdf",
+    "pdf_sha256": "241fdd8dc99e53ab5f37ccd9cf47609677f3d4e2360631f96655336b37f9d982",
+    "step": "arxiv",
+    "match": "oai_exact_title",
+    "appointment": {
+     "periodId": "s4p_whu_a31632206a_0"
+    },
+    "arxiv": "2503.17641",
+    "labpage": {
+     "url": "https://mililab.github.io/publications.html",
+     "capture_url": null,
+     "sha256": "4197bc79d2fd8619f4e5e3f1475067040abf68b77fbd9cc9aa0bbc0d280c2b9e",
+     "quote": "arXiv InstructVEdit: A Holistic Approach for Instructional Video Editing C Zhang, C Feng, F Yan, Q Zhang, M Zhang, Y Zhong, J Zhang# , L Ma arXiv, 2025",
+     "listed_title": "InstructVEdit: A Holistic Approach for Instructional Video Editing",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "86f572df9f437233",
+   "title_basis": "page1_verified_title"
+  }
+ ]
+}
