@@ -1,6 +1,6 @@
 {
  "school": "seu",
- "generated_at": "2026-11-18T02:50:04+00:00",
+ "generated_at": "2027-01-01T01:59:06+00:00",
  "tool": "tools/labpage_audit.py",
  "standard": "docs/LAB-PAGES.md",
  "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
@@ -8,6 +8,6350 @@
   "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
   "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
  },
- "students": [],
- "papers": []
+ "students": [
+  {
+   "name": "ZHU Hongtao",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHU Hongtao Email: ht-zhu@foxmail.com",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Wenxiang",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Wenxiang Email: wxzhang@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "CHE Keqin",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "CHE Keqin Email: kqche@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHU Jinxia",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHU Jinxia Email: jxzsuda@163.com",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "WANG Luqing",
+   "role": "phd",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WANG Luqing Email: luqingwang2020@163.com",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "KONG Xiangqin",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "KONG Xiangqin Email: 230259993@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Bo",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Bo Email: zhang_bo7@163.com",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "XIA Wenlong",
+   "role": "phd",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "XIA Wenlong Email: wenlongxia@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: PhD Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "HONG Tianjing",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "HONG Tianjing Email: htj@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "SUN Bo",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "SUN Bo Email: ericsun99@foxmail.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "MIAO Yurong",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "MIAO Yurong Email: ccclem@163.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "CHEN Xin",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "CHEN Xin Email: seu_cs_cx@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "QU Yifei",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "QU Yifei Email: uifei@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "WAN Yifan",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WAN Yifan Email: yfwan@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "WANG Gaolin",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WANG Gaolin Email: gaolinwang@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "XU Haoran",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "XU Haoran Email: haoranxu@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Ruilong",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Ruilong Email: 220245038@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Yan",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Yan Email: yan_zhang@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHUANG Xinran",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHUANG Xinran Email: 1684171589@qq.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "CHEN Yujia",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "CHEN Yujia Email: 220256452@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "CHEN Zhuo",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "CHEN Zhuo Email: 1916860189@qq.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "LIN Zehao",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "LIN Zehao Email: 1355735805@qq.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "QU Haoda",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "QU Haoda Email: hd_qu@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "WANG Tianqi",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WANG Tianqi Email: tianqi.wang@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Yiyang",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Yiyang Email: aladfar@foxmail.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "HU Yifan",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "HU Yifan Email: 220266581@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "SHI Jiabei",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "SHI Jiabei Email: 220265113@seu.edu.cn",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHOU Wenchao",
+   "role": "masters",
+   "years": null,
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHOU Wenchao Email: 1635188614@qq.com",
+   "note": "lab-page audit 2026-12-31; section: Master Students",
+   "pi": "杨绍富",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "ZHANG Zhen",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Zhen (PhD, 2026) SUN Cheng (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "CHANG Zhongyi",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "CHANG Zhongyi (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "LUO Ran",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "LUO Ran (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "LIU Jie",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "LIU Jie (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "WANG Wenjie",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WANG Wenjie (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "GUO Danyun",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "GUO Danyun (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "WANG Xintong",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WANG Xintong (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "WU Linjing",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WU Linjing (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZHANG Shuo",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Shuo (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "GONG Dechao",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "GONG Dechao (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "YANG Linfeng",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "YANG Linfeng (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "YUAN Xiaolan",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "YUAN Xiaolan (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZHOU Xinglin",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHOU Xinglin (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZHU Songran",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHU Songran (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "WEN Meijie",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "WEN Meijie (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "YANG Yuesen",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "YANG Yuesen (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZHANG Ying",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZHANG Ying (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "HU Minghao",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "HU Minghao (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "LUO Tian",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "LUO Tian (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZONG Yan",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "ZONG Yan (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "LIU Yahui",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "LIU Yahui (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "SHEN Yang",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sfyangcs.github.io/group.html",
+   "sha256": "f2e32d943807fbe916fb1d7a248cf41462addf2ca27998d14b83de0d601bea33",
+   "quote": "SHEN Yang (M.S.",
+   "note": "lab-page audit 2026-12-31; section: Alumni",
+   "pi": "杨绍富",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2017,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ying Zhou",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Ying Zhou Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 周颖",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Quan Zhao",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Quan Zhao Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 赵权",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Fei Yu",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Fei Yu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 于菲",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "JiangTao Liu",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "JiangTao Liu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 刘江涛",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Fa Zheng",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Fa Zheng Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 郑发",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lei Miao",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Lei Miao Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 缪磊",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lingxia Chen",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Lingxia Chen Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 陈玲霞",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhikai Zhang",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Zhikai Zhang Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 张致恺",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xuan Wu",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Xuan Wu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 吴璇",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanping Sun",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Yanping Sun Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 孙彦苹",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Linsen Guo",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Linsen Guo Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 郭林森",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayan Huang",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Jiayan Huang Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 黄佳艳",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lixing Zhu",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Lixing Zhu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 朱力行",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junpeng Fang",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Junpeng Fang Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 方军鹏",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zesen Chen",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Zesen Chen Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 陈泽森",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jinghan Wu",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Jinghan Wu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 吴敬晗",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ningning Lu",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Ningning Lu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 卢宁宁",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Suping Wang",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Suping Wang Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 汪苏平",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yunpeng Liu",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://palm.seu.edu.cn/members.html",
+   "sha256": "1685ceee88227adc313a04e0b92d56212bc5dda8f0085f3216d00f63508fb4fe",
+   "quote": "Yunpeng Liu Msc",
+   "note": "lab-page audit 2026-12-31; section: M.Sc. Student > 刘云鹏",
+   "pi": "李竹颖",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Peifeng Zhang",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Peifeng Zhang (Neuro-Symbolic Reasoning)",
+   "note": "lab-page audit 2026-12-31; section: Students > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chenchen Wu",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Chenchen Wu (LLM Security)",
+   "note": "lab-page audit 2026-12-31; section: Students > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xuan He",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Xuan He (Agentic Reasoning) (Paper in ISWC 2026)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yihao Wang",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Yihao Wang (Neuro-Symbolic Reasoning)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Tianzhe Hu",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Tianzhe Hu (LLM Fine-Tuning)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Teng Ouyang",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Teng Ouyang (Neuro-Symbolic Reasoning)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xirun Wei",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Xirun Wei (LLM+KG for QA)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yu Sun",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Yu Sun (AI for Medical Health)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2025:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Shiqi Zhang",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Shiqi Zhang (Few-Shot Uncertain Knowledge Graph Reasoning)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2024:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yuang Gu",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Yuang Gu (AI-based Blood Pressure Prediction) (Paper in ISWC 2026)",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2024:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Runfeng Liu",
+   "role": "masters",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Runfeng Liu (Knowledge-Enhanced Medication Recommendation) (Papers in CHIP 2024, JMIR Medical Informatics",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2024:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yilin Chen",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Yilin Chen (Rule Mining and Reasoning) (Papers in CCKS 2022, WISA 2024 (Best Student Paper Award)) (Next",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2021:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xudong Cao",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Xudong Cao (Domain Knowledge Graph Construction) (Papers in ISWC 2023, Data Intelligence 2023, 计算机研究与发展 2025;",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2021:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chaoyu Gao",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Chaoyu Gao (Knowledge Graph Completion) (Papers in EEKE 2022, Applied Sciences 2022) (Next Position: Civil",
+   "note": "lab-page audit 2026-12-31; section: Master Students: > 2020:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Peiji Yu",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Peiji Yu (Knowledge Graph based Question Answering) (Papers in COMPSAC 2024, IJSEKE 2025, ECML-PKDD 2026)",
+   "note": "lab-page audit 2026-12-31; section: Undergraduate Students: > 2023:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Jiewen Hou",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Jiewen Hou (Few-shot Knowledge Graph Completion) (Paper in ISWC 2024) (Next Position: PhD Student, Institute",
+   "note": "lab-page audit 2026-12-31; section: Undergraduate Students: > 2020:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Minghao Wang",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://tianxing-wu.github.io/students/",
+   "sha256": "072e77f040080c14f4dcf7c0a14254dc5a97eaf02ab2c30af7f1b2e26bf45c31",
+   "quote": "Minghao Wang (Infectious Disease Prediction) (Papers in Front. Public Health 2022, Epidemiology & Infection",
+   "note": "lab-page audit 2026-12-31; section: Undergraduate Students: > 2018:",
+   "pi": "吴天星",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yu Li",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Yu Li (2025-)",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shengtian Yang",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Shengtian Yang (2026-)",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhifang Zhang",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Zhifang Zhang (2025-) — co-supervised with Prof. Miao Xu",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ao Ke",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Ao Ke (2026-)",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shengjie Zhou",
+   "role": null,
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Shengjie Zhou (2026-)",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Han Luo",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Han Luo (2025-)",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiahao Xiao",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Jiahao Xiao (2025-) — co-supervised with Prof. Min-Ling Zhang",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ping Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Ping Chen (2026-)",
+   "note": "lab-page audit 2026-12-31; section: PhD students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenzhen Huang",
+   "role": "masters",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Zhenzhen Huang (2025-)",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liyu Jiang",
+   "role": "masters",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Liyu Jiang (2025-)",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tao Liu",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Tao Liu (2026-)",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liwen Cao",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Liwen Cao (2026-)",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhurun Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://lfeng1995.github.io/index.html#team",
+   "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+   "quote": "Master’s students Guorui Chen (2024-) Jianan Chen (2024-) Xiaoya Jiang (2024-) — co-supervised with Prof. Min-Ling Zhang Haoran Xu (2024-) — co-supervised with Prof. Shaofu Yang Zhenzhen Huang (2025-) Liyu Jiang (2025-) Guangfeng Cai (2025-) Yunlu Wan (2025-) Yanqiu Xu (2026-) Shengtian Yang (2026-) Bojun Yang (2026-) Kaibing Yang (2026-) Tao Liu (2026-) Liwen Cao (2026-) Yuheng Chen (2027-) Jinkun Chen (2027-) Yidan Zhang (2027-) Zijian Zhu (2027-) Zhurun Zhang",
+   "note": "lab-page audit 2026-12-31; section: Master’s students",
+   "pi": "冯 磊",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  }
+ ],
+ "papers": [
+  {
+   "pi": "吴天星",
+   "key": "labpage:a91e52e0a8807a1f3205cd934d6e944e0ebda495",
+   "title": "StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2604.26243",
+   "venue": "arXiv",
+   "byline": [],
+   "arxiv": "2604.26243",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "marker",
+    "quotes": [
+     "Tianxing Wu1,2",
+     "1 School of Computer Science and Engineering, Southeast University, China"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2604/2604.26243v1.pdf",
+    "pdf_sha256": "bd64662852bb34f36538a23fb7ec5a0005f4468b89fc2e485acafb69c0206c5e",
+    "step": "arxiv",
+    "match": "oai_title_in_citation",
+    "appointment": {
+     "listing": 2026
+    },
+    "arxiv": "2604.26243",
+    "labpage": {
+     "url": "https://tianxing-wu.github.io/selected_publications/",
+     "capture_url": null,
+     "sha256": "adebc8caffaa1b04a87b5e0480e92d47a7927d3fc7e2c8d6e3350431e192b069",
+     "quote": "[ACL 2026] Yerong Wu, Tianxing Wu , Minghao Zhu, Hangyu Sha, Haofen Wang. StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall, [Paper] . In: Proc. of the 64th Annual Meeting of the Association for Computational Linguistics (ACL) , Volume 1: Long Papers, 2026: 32309-32328. (Full Paper, CCF A)",
+     "listed_title": "StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall, [Paper]",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "3f7b7c89b91e57b2",
+   "listed_title": "StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall, [Paper]",
+   "title_basis": "arxiv_oai"
+  },
+  {
+   "pi": "吴天星",
+   "key": "labpage:cd9bcfbc27311bf4cb39c6f03c7fb050b539b531",
+   "title": "RTSKG: Building a Rail Transit Station Knowledge Graph Dataset",
+   "year": 2026,
+   "doi": "10.1007/978-3-032-42029-9_5",
+   "venue": "Lecture Notes in Computer Science",
+   "byline": [
+    "Shutong Zhu",
+    "Tianxing Wu",
+    "Runfeng Liu",
+    "Yuang Gu",
+    "Xuan He",
+    "Yuan Zhu"
+   ],
+   "arxiv": "2608.11080",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7202250724",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University), Ministry of Education, Nanjing, China"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University), Ministry of Education, Nanjing, China",
+     "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7202250724",
+     "authorships": [
+      {
+       "raw_author_name": "Shutong Zhu",
+       "author": {
+        "id": "https://openalex.org/A5082079401"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+       ]
+      },
+      {
+       "raw_author_name": "Tianxing Wu",
+       "author": {
+        "id": "https://openalex.org/A5059512471"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University), Ministry of Education, Nanjing, China",
+        "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+       ]
+      },
+      {
+       "raw_author_name": "Runfeng Liu",
+       "author": {
+        "id": "https://openalex.org/A5146983705"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+       ]
+      },
+      {
+       "raw_author_name": "Yuang Gu",
+       "author": {
+        "id": "https://openalex.org/A5146958475"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+       ]
+      },
+      {
+       "raw_author_name": "Xuan He",
+       "author": {
+        "id": "https://openalex.org/A5147023537"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, Southeast University, Dhaka, China"
+       ]
+      },
+      {
+       "raw_author_name": "Yuan Zhu",
+       "author": {
+        "id": "https://openalex.org/A5147025398"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Architecture, Southeast University, Nanjing, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://tianxing-wu.github.io/selected_publications/",
+     "capture_url": null,
+     "sha256": "adebc8caffaa1b04a87b5e0480e92d47a7927d3fc7e2c8d6e3350431e192b069",
+     "quote": "[ISWC 2026] Shutong Zhu, Tianxing Wu , Runfeng Liu, Yuang Gu, Xuan He, Yuan Zhu. RTSKG: Building a Rail Transit Station Knowledge Graph Dataset. In: Proc. of the 25th International Semantic Web Conference (ISWC) , 2026. (Full Paper, CCF B)",
+     "listed_title": "RTSKG: Building a Rail Transit Station Knowledge Graph Dataset",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "70939244f029793a"
+  },
+  {
+   "pi": "吴天星",
+   "key": "labpage:6d9d368ddac78b6b2a1b52fdd0f526a02391fcda",
+   "title": "Unifying Large Language Models and Knowledge Graphs for Question Answering: Recent Advances and Opportunities, [Link]",
+   "year": 2025,
+   "doi": null,
+   "venue": "In: Proc. of the 28th International Conference on Extending Database Technology (EDBT)",
+   "byline": [],
+   "arxiv": null,
+   "evidence": {
+    "basis": "page1_open",
+    "how": "near",
+    "quotes": [
+     "Tianxing Wu Southeast University"
+    ],
+    "url": "https://openproceedings.org/2025/conf/edbt/paper-T4.pdf",
+    "pdf_sha256": "822b653c55a9a49f35c7d87020d5f7d06a13304afb1749e8d6ea5d790d309f4a",
+    "step": "proceedings",
+    "match": "entry_link",
+    "appointment": {
+     "listing": 2025
+    },
+    "labpage": {
+     "url": "https://tianxing-wu.github.io/selected_publications/",
+     "capture_url": null,
+     "sha256": "adebc8caffaa1b04a87b5e0480e92d47a7927d3fc7e2c8d6e3350431e192b069",
+     "quote": "[EDBT 2025] Chuangtao Ma, Yongrui Chen, Tianxing Wu , Arijit Khan, Haofen Wang. Unifying Large Language Models and Knowledge Graphs for Question Answering: Recent Advances and Opportunities, [Link] . In: Proc. of the 28th International Conference on Extending Database Technology (EDBT) , 2025: 1174-1177. (Tutorial Paper, CCF B)",
+     "listed_title": "Unifying Large Language Models and Knowledge Graphs for Question Answering: Recent Advances and Opportunities, [Link]",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "2503c76ba1aaf53d"
+  },
+  {
+   "pi": "吕佳祺",
+   "key": "labpage:9729bb43585c745eedcd8b1b6251b837ece388df",
+   "title": "Learngene Tells You How to Customize: Task-Aware Parameter Initialization at Flexible Scales",
+   "year": 2025,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Jiaze Xu",
+    "Shiyu Xia",
+    "Xu Yang",
+    "Jiaqi Lv",
+    "Xin Geng"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_title_in_citation",
+    "oa": "https://openalex.org/W7238667100",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+     "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238667100",
+     "authorships": [
+      {
+       "raw_author_name": "Jiaze Xu",
+       "author": {
+        "id": "https://openalex.org/A5163437381"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+       ]
+      },
+      {
+       "raw_author_name": "Shiyu Xia",
+       "author": {
+        "id": "https://openalex.org/A5067520228"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu Yang",
+       "author": {
+        "id": "https://openalex.org/A5163405319"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+       ]
+      },
+      {
+       "raw_author_name": "Jiaqi Lv",
+       "author": {
+        "id": "https://openalex.org/A5163372245"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xin Geng",
+       "author": {
+        "id": "https://openalex.org/A5162688569"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Gener- ation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineering , Southeast Uni- versity , Nanjing 210096 , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lvjiaqi77.github.io/publication.html",
+     "capture_url": null,
+     "sha256": "88b61ce567883c36350a16f77c0ef18ace6d9b48015064ef5e5f09c7c5b7eff2",
+     "quote": "J. Xu, S. Xia, X. Yang, J. Lv#, X. Geng. Learngene tells you how to customize: Task-aware parameter initialization at flexible scales. In Proceedings of 42nd International Conference on Machine Learning (ICML 2025) , Vancouver, Canada, Jul 13--19, 2025.",
+     "listed_title": "42nd International Conference on Machine Learning (ICML 2025)",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "fb3dbbe1f77b447a"
+  },
+  {
+   "pi": "吕佳祺",
+   "key": "labpage:daa7bf221eee2f0da3f3334b08aaf5a6ca009b22",
+   "title": "Learning with Partial-Label and Unlabeled Data: A Uniform Treatment for Supervision Redundancy and Insufficiency",
+   "year": 2024,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Yangfan Liu",
+    "Jiaqi Lv",
+    "Xin Geng",
+    "Ning Xu"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_title_in_citation",
+    "oa": "https://openalex.org/W7238546140",
+    "appointment": {
+     "listing": 2024
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+     "text: School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+     "School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238546140",
+     "authorships": [
+      {
+       "raw_author_name": "Yangfan Liu",
+       "author": {
+        "id": "https://openalex.org/A5163590993"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Jiaqi Lv",
+       "author": {
+        "id": "https://openalex.org/A5163372245"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xin Geng",
+       "author": {
+        "id": "https://openalex.org/A5074742406"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Ning Xu",
+       "author": {
+        "id": "https://openalex.org/A5163551338"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisci- plinary Applications (Southeast University) , Ministry of Education , China",
+        "School of Computer Science and Engineer- ing , Southeast University , Nanjing , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lvjiaqi77.github.io/publication.html",
+     "capture_url": null,
+     "sha256": "88b61ce567883c36350a16f77c0ef18ace6d9b48015064ef5e5f09c7c5b7eff2",
+     "quote": "Y. Liu*, J. Lv*, X Geng, and N Xu. Learning with partial-label and unlabeled data: A uniform treatment for supervision redundancy and insufficiency. In Proceedings of 41st International Conference on Machine Learning (ICML 2024) , pp. 31614--31628, PMLR, Vienna, Austria, Jul 21--27, 2024.",
+     "listed_title": "41st International Conference on Machine Learning (ICML 2024)",
+     "listed_year": 2024
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "67c9251f43e649c2"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:deb4374cdc4f6d7c6ae1dc8e232c49f3c5a5debd",
+   "title": "Learning to Group and Order: Cross-Instance Self-Supervised RL for Vision-Centric MLLMs",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.00892",
+   "venue": "arXiv",
+   "byline": [
+    "Yang, Songming",
+    "Yu, Hong-Tao",
+    "Wei, Xiu-Shen"
+   ],
+   "arxiv": "2611.00892",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7225175140",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University",
+     "School of Computer Science and Engineering , Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225175140",
+     "authorships": [
+      {
+       "raw_author_name": "Yang, Songming",
+       "author": {
+        "id": "https://openalex.org/A5160423601"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Yu, Hong-Tao",
+       "author": {
+        "id": "https://openalex.org/A5160472404"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Xiu-Shen",
+       "author": {
+        "id": "https://openalex.org/A5160393593"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University",
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "Learning to Group and Order: Cross-Instance Self-Supervised RL for Vision-Centric MLLMs. S.-M. Yang, H.-T. Yu, X.-S. Wei* . Neural Information Processing Systems (NeurIPS’26) , Sydney, Australia, 2026, pp. xx-xx. (Acceptance Rates: 7900/30709=25.7%)",
+     "listed_title": "Neural Information Processing Systems (NeurIPS’26)",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "67e803ee994a5a80"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:43fc5d7c314f0ce72350205f681750f716bf36a9",
+   "title": "Equivariant Visual-Tactile Diffusion Policy for Contact-Rich Manipulation",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.03333",
+   "venue": "arXiv",
+   "byline": [
+    "Wong, Lik Hang Kenny",
+    "Ma, Yiyao",
+    "Wei, Xiu-Shen",
+    "Tan, Zelong",
+    "Song, Zhuheng",
+    "Xie, Dongsheng",
+    "Chen, Kai",
+    "Dou, Qi"
+   ],
+   "arxiv": "2610.03333",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7220432637",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7220432637",
+     "authorships": [
+      {
+       "raw_author_name": "Wong, Lik Hang Kenny",
+       "author": {
+        "id": "https://openalex.org/A5058695288"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Ma, Yiyao",
+       "author": {
+        "id": "https://openalex.org/A5085438856"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Xiu-Shen",
+       "author": {
+        "id": "https://openalex.org/A5157374493"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Tan, Zelong",
+       "author": {
+        "id": "https://openalex.org/A5129678748"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Song, Zhuheng",
+       "author": {
+        "id": "https://openalex.org/A5137344782"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Xie, Dongsheng",
+       "author": {
+        "id": "https://openalex.org/A5030685062"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Chen, Kai",
+       "author": {
+        "id": "https://openalex.org/A5157514506"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      },
+      {
+       "raw_author_name": "Dou, Qi",
+       "author": {
+        "id": "https://openalex.org/A5090516040"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I177725633",
+         "display_name": "Chinese University of Hong Kong",
+         "lineage": [
+          "https://openalex.org/I177725633"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Computer Science and Engineering , The Chinese University of Hong Kong"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "Equivariant Visual-Tactile Diffusion Policy for Contact-Rich Manipulation. L. H. Wong, Y. Ma, X.-S. Wei , Z. Tan, Z. Song, D. Xie, K. Chen, and Q. Dou. Conference on Robot Learning (CoRL’26) , Austin, Texas, 2026, pp. xx-xx. (Acceptance Rates: 687/2094=32.8%)",
+     "listed_title": "Equivariant Visual-Tactile Diffusion Policy for Contact-Rich Manipulation",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f8ac304232ab1ee4"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:921bd24dc7bcad514d9827f8f3935a02eac93eb5",
+   "title": "Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.19956",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Hai, Jia-Wei",
+    "Wang, Yijun",
+    "Wei, Xiu-Shen"
+   ],
+   "arxiv": "2605.19956",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7161764536",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering, and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+     "text: School of Intelligence Science and Engineering, Southeast University, China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering, and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+     "School of Intelligence Science and Engineering, Southeast University, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7161764536",
+     "authorships": [
+      {
+       "raw_author_name": "Hai, Jia-Wei",
+       "author": {
+        "id": "https://openalex.org/A5136546138"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wang, Yijun",
+       "author": {
+        "id": "https://openalex.org/A5136558963"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Xiu-Shen",
+       "author": {
+        "id": "https://openalex.org/A5132722481"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+        "School of Intelligence Science and Engineering, Southeast University, China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models . J.-W. Hai, Y. Wang, and X.-S. Wei* . International Conference on Machine Learning (ICML’26) , Seoul, South Korea, 2026, pp. xx-xx. (Acceptance Rates: 6352/23918=26.6%) [极市平台报道] [code]",
+     "listed_title": "Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "3d05997d04092651"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:bc93c2c96fde2c8267a2676c4ba102783a4d2aa1",
+   "title": "TAR: Token-Aware Refinement for Fine-Grained Generalized Category Discovery",
+   "year": 2026,
+   "doi": "10.1109/cvpr54509.2026.02984",
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "byline": [
+    "Xingyu Yang",
+    "Yu Zhang",
+    "Siya Mi",
+    "Xiu-Shen Wei"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7241841806",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+     "text: School of Intelligence Science and Engineering, Southeast University, China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+     "School of Intelligence Science and Engineering, Southeast University, China",
+     "Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7241841806",
+     "authorships": [
+      {
+       "raw_author_name": "Xingyu Yang",
+       "author": {
+        "id": "https://openalex.org/A5165199210"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Yu Zhang",
+       "author": {
+        "id": "https://openalex.org/A5165235567"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Siya Mi",
+       "author": {
+        "id": "https://openalex.org/A5049776286"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210155350",
+         "display_name": "Purple Mountain Laboratories",
+         "lineage": [
+          "https://openalex.org/I4210155350"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Purple Mountain Laboratories, Nanjing, China",
+        "Southeast University",
+        "State Key Laboratory of Digital Sensing and Processing IC Technology, China"
+       ]
+      },
+      {
+       "raw_author_name": "Xiu-Shen Wei",
+       "author": {
+        "id": "https://openalex.org/A5165208825"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications, Southeast University, China",
+        "School of Intelligence Science and Engineering, Southeast University, China",
+        "Southeast University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "TAR: Token-Aware Refinement for Fine-grained Generalized Category Discovery . X. Yang, Y. Zhang, S. Mi, and X.-S. Wei . IEEE Conference on Computer Vision and Pattern Recognition (CVPR’26) , Denver, Colorado, 2026, pp. 31995-32004. (Acceptance Rates: 4090/16092=25.4%) [code]",
+     "listed_title": "TAR: Token-Aware Refinement for Fine-grained Generalized Category Discovery",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "317cc4238ed390a7"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:c5d1af0df7f8a47572a7591de3d90c8485595b38",
+   "title": "Explanatory Instructions: Towards Unified Vision Tasks Understanding and Zero-shot Generalization",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2412.18525",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Shen, Yang",
+    "Wei, Xiu-Shen",
+    "Sun, Yifan",
+    "Song, Yuxin",
+    "Yuan, Tao",
+    "Jin, Jian",
+    "Xu, Heyang",
+    "Yao, Yazhou",
+    "Ding, Errui"
+   ],
+   "arxiv": "2412.18525",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4405792673",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , and Key Laboratory of New Genera- tion Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , and Key Laboratory of New Genera- tion Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4405792673",
+     "authorships": [
+      {
+       "raw_author_name": "Shen, Yang",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36399199",
+         "display_name": "Nanjing University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I36399199"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Nanjing Uni- versity of Science and Technology , China"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Xiu-Shen",
+       "author": {
+        "id": "https://openalex.org/A5066964304"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , and Key Laboratory of New Genera- tion Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Sun, Yifan",
+       "author": {
+        "id": "https://openalex.org/A5101677994"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I98301712",
+         "display_name": "Baidu (China)",
+         "lineage": [
+          "https://openalex.org/I98301712"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Baidu VIS"
+       ]
+      },
+      {
+       "raw_author_name": "Song, Yuxin",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I98301712",
+         "display_name": "Baidu (China)",
+         "lineage": [
+          "https://openalex.org/I98301712"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Baidu VIS"
+       ]
+      },
+      {
+       "raw_author_name": "Yuan, Tao",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I98301712",
+         "display_name": "Baidu (China)",
+         "lineage": [
+          "https://openalex.org/I98301712"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Baidu VIS"
+       ]
+      },
+      {
+       "raw_author_name": "Jin, Jian",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36399199",
+         "display_name": "Nanjing University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I36399199"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Nanjing Uni- versity of Science and Technology , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Heyang",
+       "author": {
+        "id": "https://openalex.org/A5113617381"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4387154005",
+         "display_name": "State Key Laboratory of Digital Medical Engineering",
+         "lineage": [
+          "https://openalex.org/I4387154005",
+          "https://openalex.org/I76569877"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Instrument Science and Engineering , and State Key Labora- tory of Digital Medical Engineering , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Yao, Yazhou",
+       "author": {
+        "id": "https://openalex.org/A5027545344"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36399199",
+         "display_name": "Nanjing University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I36399199"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Nanjing Uni- versity of Science and Technology , China",
+        "State Key Laboratory of Intelligent Manufacturing of Advanced Construction Machinery , China"
+       ]
+      },
+      {
+       "raw_author_name": "Ding, Errui",
+       "author": {
+        "id": "https://openalex.org/A5050031109"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I98301712",
+         "display_name": "Baidu (China)",
+         "lineage": [
+          "https://openalex.org/I98301712"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Baidu VIS"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "Explanatory Instructions: Towards Unified Vision Tasks Understanding and Zero-shot Generalization . Y. Shen, X.-S. Wei* , Y. Sun, Y. Song, T. Yuan, J. Jin, H.-Y. Xu, Y. Yao and E. Ding. International Conference on Machine Learning (ICML’25) , Vancouver, Canada, 2025, pp. 54515-54558. (Acceptance Rates: 3260/12107=26.9%) [code]",
+     "listed_title": "Explanatory Instructions: Towards Unified Vision Tasks Understanding and Zero-shot Generalization",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ad3d89a35c4e62a4"
+  },
+  {
+   "pi": "魏秀参",
+   "key": "labpage:e21f8c9168989e5618ad48804741089b6df64484",
+   "title": "Learning Attribute-Aware Hash Codes for Fine-Grained Image Retrieval via Query Optimization",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2509.17049",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Wang, Peng",
+    "Li, Yong",
+    "Zhao, Lin",
+    "Wei, Xiu-Shen"
+   ],
+   "arxiv": "2509.17049",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4415252798",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , Nanjing , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , Nanjing , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415252798",
+     "authorships": [
+      {
+       "raw_author_name": "Wang, Peng",
+       "author": {
+        "id": "https://openalex.org/A5100396039"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36399199",
+         "display_name": "Nanjing University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I36399199"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Nanjing Uni- versity of Science and Technology , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Li, Yong",
+       "author": {
+        "id": "https://openalex.org/A5103198945"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Lin",
+       "author": {
+        "id": "https://openalex.org/A5039507264"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I36399199",
+         "display_name": "Nanjing University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I36399199"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Nanjing Uni- versity of Science and Technology , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Xiu-Shen",
+       "author": {
+        "id": "https://openalex.org/A5066964304"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , and Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications , Southeast University , Nanjing , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "http://www.weixiushen.com/papers.html",
+     "capture_url": null,
+     "sha256": "296b6d796ae59d805634312c1b9e447a1a72b9ff7d7ff004664eff264a9cd9cc",
+     "quote": "Learning Attribute-Aware Hash Codes for Fine-Grained Image Retrieval via Query Optimization . P. Wang, Y. Li, L. Zhao, and X.-S. Wei* . International Conference on Machine Learning (ICML’25) , Vancouver, Canada, 2025, pp. 51433–51461. (Acceptance Rates: 3260/12107=26.9%) [code]",
+     "listed_title": "Learning Attribute-Aware Hash Codes for Fine-Grained Image Retrieval via Query Optimization",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "4d320aa307d4b7da"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:1f3d62c9089fdca1a98494c00eb11f29baeefb3e",
+   "title": "Choosing Before Acting: Comparative Value Estimation for Long-Horizon Tool-Use Agents",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.02330",
+   "venue": "arXiv",
+   "byline": [
+    "Li, Yu",
+    "Zhang, Zheng",
+    "Liu, Xin",
+    "Yang, Shengtian",
+    "Cai, Guangfeng",
+    "Feng, Lei"
+   ],
+   "arxiv": "2610.02330",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7220748430",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University , Nanjing , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , Southeast University , Nanjing , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7220748430",
+     "authorships": [
+      {
+       "raw_author_name": "Li, Yu",
+       "author": {
+        "id": "https://openalex.org/A5157785080"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Zheng",
+       "author": {
+        "id": "https://openalex.org/A5157672187"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I44445938",
+         "display_name": "Shandong Jianzhu University",
+         "lineage": [
+          "https://openalex.org/I44445938"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Shandong Jianzhu University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Liu, Xin",
+       "author": {
+        "id": "https://openalex.org/A5157700818"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I170239107",
+         "display_name": "University of South Australia",
+         "lineage": [
+          "https://openalex.org/I170239107",
+          "https://openalex.org/I4405259444"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "UniSA STEM , University of South Australia , Adelaide , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Yang, Shengtian",
+       "author": {
+        "id": "https://openalex.org/A5126264937"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Cai, Guangfeng",
+       "author": {
+        "id": "https://openalex.org/A5126205341"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5157767642"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , Nanjing , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "NeurIPS'26 Choosing Before Acting: Comparative Value Estimation for Long-Horizon Tool-Use Agents. Yu Li, Zheng Zhang, Xin Liu, Shengtian Yang, Guangfeng Cai, Lei Feng* . Proceedings of the 40th Conference on Neural Information Processing Systems ( NeurIPS'26 ) , 2026.",
+     "listed_title": "Choosing Before Acting: Comparative Value Estimation for Long-Horizon Tool-Use Agents",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "301bd7feae3778ee"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:0f2d3944ae1a51b659ae1e4a03aba639ef6992eb",
+   "title": "Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.10714",
+   "venue": "arXiv",
+   "byline": [
+    "Li, Jinhao",
+    "Erfani, Sarah",
+    "Feng, Lei",
+    "Li, Guangrui",
+    "Bailey, James",
+    "Liu, Feng"
+   ],
+   "arxiv": "2611.10714",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7225733317",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , Southeast University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7225733317",
+     "authorships": [
+      {
+       "raw_author_name": "Li, Jinhao",
+       "author": {
+        "id": "https://openalex.org/A5161409152"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems , The University of Melbourne , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Erfani, Sarah",
+       "author": {
+        "id": "https://openalex.org/A5070030398"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems , The University of Melbourne , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5161408398"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Li, Guangrui",
+       "author": {
+        "id": "https://openalex.org/A5161396384"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I1311688040",
+         "display_name": "Amazon (United States)",
+         "lineage": [
+          "https://openalex.org/I1311688040"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "AWS AI Labs , USA"
+       ]
+      },
+      {
+       "raw_author_name": "Bailey, James",
+       "author": {
+        "id": "https://openalex.org/A5101609697"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I56590836",
+         "display_name": "Monash University",
+         "lineage": [
+          "https://openalex.org/I56590836"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Data Science and Artificial Intelligence , Monash University , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Liu, Feng",
+       "author": {
+        "id": "https://openalex.org/A5161377029"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems , The University of Melbourne , Australia"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "NeurIPS'26 Spotlight Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation. Jinhao Li, Sarah Erfani, Lei Feng , Guangrui Li, James Bailey, Feng Liu. Proceedings of the 40th Conference on Neural Information Processing Systems ( NeurIPS'26 ) , 2026.",
+     "listed_title": "Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "6d7e78f163df2457"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:20bb52d8b328a19738995ffc019f2f1652416bd6",
+   "title": "AgentBrew: Offline Tool-Use Agent Learning from Raw Real-World Trajectories",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2609.05837",
+   "venue": "arXiv",
+   "byline": [
+    "Lyu, Zhiyi",
+    "Li, Yewen",
+    "Zheng, Longtao",
+    "Yang, Shengtian",
+    "Feng, Lang",
+    "Feng, Lei",
+    "Jiang, Peng",
+    "Gai, Kun",
+    "Cai, Qingpeng",
+    "An, Bo"
+   ],
+   "arxiv": "2609.05837",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7212026958",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University"
+    ],
+    "institutions": [
+     "Nanyang Technological University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Nanyang Technological University",
+     "Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7212026958",
+     "authorships": [
+      {
+       "raw_author_name": "Lyu, Zhiyi",
+       "author": {
+        "id": "https://openalex.org/A5128223759"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Li, Yewen",
+       "author": {
+        "id": "https://openalex.org/A5150901789"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726859",
+         "display_name": "Kuaishou (China)",
+         "lineage": [
+          "https://openalex.org/I4401726859"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Kuaishou Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Zheng, Longtao",
+       "author": {
+        "id": "https://openalex.org/A5011940311"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Yang, Shengtian",
+       "author": {
+        "id": "https://openalex.org/A5126264937"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lang",
+       "author": {
+        "id": "https://openalex.org/A5150916360"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University",
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5151060416"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University",
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Jiang, Peng",
+       "author": {
+        "id": "https://openalex.org/A5144204097"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726859",
+         "display_name": "Kuaishou (China)",
+         "lineage": [
+          "https://openalex.org/I4401726859"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Kuaishou Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Gai, Kun",
+       "author": {
+        "id": "https://openalex.org/A5062939922"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726859",
+         "display_name": "Kuaishou (China)",
+         "lineage": [
+          "https://openalex.org/I4401726859"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Kuaishou Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Cai, Qingpeng",
+       "author": {
+        "id": "https://openalex.org/A5016589992"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4401726859",
+         "display_name": "Kuaishou (China)",
+         "lineage": [
+          "https://openalex.org/I4401726859"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Kuaishou Technology"
+       ]
+      },
+      {
+       "raw_author_name": "An, Bo",
+       "author": {
+        "id": "https://openalex.org/A5122911684"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "NeurIPS'26 AgentBrew: Offline Tool-Use Agent Learning from Raw Real-World Trajectories. Zhiyi Lyu, Yewen Li, Longtao Zheng, Shengtian Yang, Lang Feng, Lei Feng , Peng Jiang, Kun Gai, Qingpeng Cai, Bo An. Proceedings of the 40th Conference on Neural Information Processing Systems ( NeurIPS'26 ) , 2026.",
+     "listed_title": "AgentBrew: Offline Tool-Use Agent Learning from Raw Real-World Trajectories",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "8ee0ed32f7ed8773"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:21ef56b20ae3f9505781f8977a2fed521bac3dce",
+   "title": "Beyond Next-Observation Prediction: Agent-Authored World Modeling for Sequential Decision Making",
+   "year": 2026,
+   "doi": "10.18653/2026.emnlp-main.599",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "byline": [
+    "Guangfeng Cai",
+    "Kaibing Yang",
+    "Shuo He",
+    "Yu Li",
+    "Shengtian Yang",
+    "Jiaqi Lv",
+    "Lei Feng"
+   ],
+   "arxiv": "2606.25421",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7165941689",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University , Nanjing , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University , Nanjing , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7165941689",
+     "authorships": [
+      {
+       "raw_author_name": "Guangfeng Cai",
+       "author": {
+        "id": "https://openalex.org/A5126205341"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Kaibing Yang",
+       "author": {
+        "id": "https://openalex.org/A5004882269"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Shuo He",
+       "author": {
+        "id": "https://openalex.org/A5125727201"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4405259410",
+         "display_name": "Meituan (China)",
+         "lineage": [
+          "https://openalex.org/I4405259410"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Meituan , Shanghai , China"
+       ]
+      },
+      {
+       "raw_author_name": "Yu Li",
+       "author": {
+        "id": "https://openalex.org/A5139371592"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Shengtian Yang",
+       "author": {
+        "id": "https://openalex.org/A5026769012"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Jiaqi Lv",
+       "author": {
+        "id": "https://openalex.org/A5128090147"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5125705973"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "EMNLP'26 SAC Highlight Award Beyond Next-Observation Prediction: Agent-Authored World Modeling for Sequential Decision Making. Guangfeng Cai, Kaibing Yang, Shuo He, Yu Li, Shengtian Yang, Jiaqi Lv, Lei Feng* . Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing ( EMNLP'26 ) , 2026.",
+     "listed_title": "Beyond Next-Observation Prediction: Agent-Authored World Modeling for Sequential Decision Making",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "5d971ab14ccb19a4"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:c71c3d0d2e53c37c3a0d6022e512ec11f325832d",
+   "title": "Generation-Gated Cascaded Routing for Large Language Models",
+   "year": 2026,
+   "doi": "10.18653/2026.emnlp-main.2071",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "byline": [
+    "Yanqiu Xu",
+    "Han Luo",
+    "Lei Feng"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7224276023",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University , Nanjing , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University , Nanjing , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7224276023",
+     "authorships": [
+      {
+       "raw_author_name": "Yanqiu Xu",
+       "author": {
+        "id": "https://openalex.org/A5160118446"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Han Luo",
+       "author": {
+        "id": "https://openalex.org/A5160137098"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5160066723"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University , Nanjing , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "EMNLP'26 Oral Generation-Gated Cascaded Routing for Large Language Models. Yanqiu Xu, Han Luo, Lei Feng* . Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing ( EMNLP'26 ) , 2026.",
+     "listed_title": "Generation-Gated Cascaded Routing for Large Language Models",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "ec6abd30ecfa3aa1"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:5509cf8bd4261e8dee99ce519644267c53800269",
+   "title": "Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.26684",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Cheng, Xin",
+    "He, Shuo",
+    "Feng, Lang",
+    "Xu, HaiYang",
+    "Yan, Ming",
+    "Feng, Lei",
+    "An, Bo"
+   ],
+   "arxiv": "2605.26684",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "Lei Feng 3",
+     "3 Southeast University, China. Correspondence to: Lei Feng <fenglei@seu.edu.cn>. Proceedings of the"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2605/2605.26684v1.pdf",
+    "pdf_sha256": "fdd9f470e5bd925d262e504f75be97e32ebffe4ce64c543e4563365cdaadba5f",
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7162494674",
+    "appointment": {
+     "listing": 2026
+    },
+    "arxiv": "2605.26684",
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'26 Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning. Xin Cheng, Shuo He, Lang Feng, Haiyang Xu, Ming Yan, Lei Feng* , Bo An. Proceedings of the 43rd International Conference on Machine Learning ( ICML'26 ) , 2026.",
+     "listed_title": "Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "1677a7e569bcb66d"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:61f308e7a1860505af65f1c393b47928978b34b2",
+   "title": "When More Experts Hurt: Underfitting in Multi-Expert Learning to Defer",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2602.17144",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Liu, Shuqi",
+    "Cao, Yuzhou",
+    "Feng, Lei",
+    "An, Bo",
+    "Ong, Luke"
+   ],
+   "arxiv": "2602.17144",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7130697411",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University * Equal"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University * Equal"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7130697411",
+     "authorships": [
+      {
+       "raw_author_name": "Liu, Shuqi",
+       "author": {
+        "id": "https://openalex.org/A5126521965"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Cao, Yuzhou",
+       "author": {
+        "id": "https://openalex.org/A5039818538"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5125916726"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University * Equal"
+       ]
+      },
+      {
+       "raw_author_name": "An, Bo",
+       "author": {
+        "id": "https://openalex.org/A5126448428"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      },
+      {
+       "raw_author_name": "Ong, Luke",
+       "author": {
+        "id": "https://openalex.org/A5025152913"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'26 When More Experts Hurt: Underfitting in Multi-Expert Learning to Defer. Shuqi Liu, Yuzhou Cao, Lei Feng , Bo An, Luke Ong. Proceedings of the 43rd International Conference on Machine Learning ( ICML'26 ) , 2026.",
+     "listed_title": "When More Experts Hurt: Underfitting in Multi-Expert Learning to Defer",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f764f7d9c96a4d53"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:a558cfbc258d28710cc1f2095c2ce88fa6da313e",
+   "title": "TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2509.24566",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Zhang, Zhifang",
+    "Tao, Qiqi",
+    "Lv, Jiaqi",
+    "Zhao, Na",
+    "Feng, Lei",
+    "Zhou, Joey Tianyi"
+   ],
+   "arxiv": "2509.24566",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4415336938",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engi- neering , Southeast University , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engi- neering , Southeast University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4415336938",
+     "authorships": [
+      {
+       "raw_author_name": "Zhang, Zhifang",
+       "author": {
+        "id": "https://openalex.org/A5101849591"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165143802",
+         "display_name": "The University of Queensland",
+         "lineage": [
+          "https://openalex.org/I165143802"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engi- neering , Southeast University , China",
+        "School of Electrical Engi- neering and Computer Science , University of Queensland , Aus - tralia"
+       ]
+      },
+      {
+       "raw_author_name": "Tao, Qiqi",
+       "author": {
+        "id": "https://openalex.org/A5101366839"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I152815399",
+         "display_name": "Singapore University of Technology and Design",
+         "lineage": [
+          "https://openalex.org/I152815399"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Information Systems Technology and Design Pillar , Singa- pore University of Technology and Design , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Lv, Jiaqi",
+       "author": {
+        "id": "https://openalex.org/A5112703048"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engi- neering , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Na",
+       "author": {
+        "id": "https://openalex.org/A5076473726"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I152815399",
+         "display_name": "Singapore University of Technology and Design",
+         "lineage": [
+          "https://openalex.org/I152815399"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Information Systems Technology and Design Pillar , Singa- pore University of Technology and Design , Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5100682348"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engi- neering , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhou, Joey Tianyi",
+       "author": {
+        "id": "https://openalex.org/A5045125183"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I115228651",
+         "display_name": "Agency for Science, Technology and Research",
+         "lineage": [
+          "https://openalex.org/I115228651"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I3004594783",
+         "display_name": "Institute of High Performance Computing",
+         "lineage": [
+          "https://openalex.org/I115228651",
+          "https://openalex.org/I3004594783",
+          "https://openalex.org/I91275662"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Centre for Frontier AI Research (CFAR) , Agency for Science, Technology and Research (A*STAR) , Singapore",
+        "Institute of High Perfor- mance Computing (IHPC) , Agency for Science, Technology and Research (A*STAR) , Singapore"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'26 TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models. Zhifang Zhang, Qiqi Tao, Jiaqi Lv, Na Zhao, Lei Feng* , Joey Tianyi Zhou. Proceedings of the 43rd International Conference on Machine Learning ( ICML'26 ) , 2026.",
+     "listed_title": "TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "935aeb06906f7cc6"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:659483ff648c8ef8b3cb74b05e90fdde9d14e608",
+   "title": "Long-Tailed Out-Of-Distribution Detection With Refined Separate Class Learning",
+   "year": 2026,
+   "doi": "10.1109/cvprf71909.2026.00634",
+   "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition ( CVPR'26-Findings )",
+   "byline": [
+    "Shuai Feng",
+    "Yuxin Ge",
+    "Baoming Zhang",
+    "Yuntao Du",
+    "Mingcai Chen",
+    "Chongjun Wang",
+    "Lei Feng"
+   ],
+   "arxiv": "2509.17034",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7220917856",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering, Southeast University"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering, Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7220917856",
+     "authorships": [
+      {
+       "raw_author_name": "Shuai Feng",
+       "author": {
+        "id": "https://openalex.org/A5159290197"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I119454577",
+         "display_name": "Nanjing Agricultural University",
+         "lineage": [
+          "https://openalex.org/I119454577"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Smart Agriculture (College of Artificial Intelligence), Nanjing Agricultural University"
+       ]
+      },
+      {
+       "raw_author_name": "Yuxin Ge",
+       "author": {
+        "id": "https://openalex.org/A5113409515"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I881766915",
+         "display_name": "Nanjing University",
+         "lineage": [
+          "https://openalex.org/I881766915"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanjing University"
+       ]
+      },
+      {
+       "raw_author_name": "Baoming Zhang",
+       "author": {
+        "id": "https://openalex.org/A5023999519"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I881766915",
+         "display_name": "Nanjing University",
+         "lineage": [
+          "https://openalex.org/I881766915"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanjing University"
+       ]
+      },
+      {
+       "raw_author_name": "Yuntao Du",
+       "author": {
+        "id": "https://openalex.org/A5159265300"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I154099455",
+         "display_name": "Shandong University",
+         "lineage": [
+          "https://openalex.org/I154099455"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "C-FAIR&School of Software, Shandong University"
+       ]
+      },
+      {
+       "raw_author_name": "Mingcai Chen",
+       "author": {
+        "id": "https://openalex.org/A5137921534"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I41198531",
+         "display_name": "Nanjing University of Posts and Telecommunications",
+         "lineage": [
+          "https://openalex.org/I41198531"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I881766915",
+         "display_name": "Nanjing University",
+         "lineage": [
+          "https://openalex.org/I881766915"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanjing University",
+        "Nanjing University of Posts and Telecommunications"
+       ]
+      },
+      {
+       "raw_author_name": "Chongjun Wang",
+       "author": {
+        "id": "https://openalex.org/A5044733681"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I881766915",
+         "display_name": "Nanjing University",
+         "lineage": [
+          "https://openalex.org/I881766915"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanjing University"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5159287814"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering, Southeast University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "CVPR'26-Findings Long-Tailed Out-of-Distribution Detection with Refined Separate Class Learning. Shuai Feng, Yuxin Ge, Baoming Zhang, Yuntao Du, Mingcai Chen, Chongjun Wang, Lei Feng* . Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition ( CVPR'26-Findings ) , 2026.",
+     "listed_title": "Long-Tailed Out-of-Distribution Detection with Refined Separate Class Learning",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "a8f029ec4045aa3d"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:cda1c209f882d887b1d6fa4b2f04413d7cac4956",
+   "title": "Do All Individual Layers Help? an Empirical Study of Task-Interfering Layers in Vision-Language Models",
+   "year": 2026,
+   "doi": "10.1109/cvprf71909.2026.00919",
+   "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition ( CVPR'26-Findings )",
+   "byline": [
+    "Zhiming Liu",
+    "Yujie Wei",
+    "Lei Feng",
+    "Xiu Su",
+    "Xiaobo Xia",
+    "Weili Guan",
+    "Zeke Xie",
+    "Shuo Yang"
+   ],
+   "arxiv": "2602.01167",
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_title_with_or_without_subtitle",
+    "oa": "https://openalex.org/W7220970216",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7220970216",
+     "authorships": [
+      {
+       "raw_author_name": "Zhiming Liu",
+       "author": {
+        "id": "https://openalex.org/A5159276119"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Shenzhen"
+       ]
+      },
+      {
+       "raw_author_name": "Yujie Wei",
+       "author": {
+        "id": "https://openalex.org/A5159291117"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5159276757"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Xiu Su",
+       "author": {
+        "id": "https://openalex.org/A5159278460"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I139660479",
+         "display_name": "Central South University",
+         "lineage": [
+          "https://openalex.org/I139660479"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Central South University"
+       ]
+      },
+      {
+       "raw_author_name": "Xiaobo Xia",
+       "author": {
+        "id": "https://openalex.org/A5159267060"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165932596",
+         "display_name": "National University of Singapore",
+         "lineage": [
+          "https://openalex.org/I165932596"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "National University of Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Weili Guan",
+       "author": {
+        "id": "https://openalex.org/A5075938343"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Shenzhen"
+       ]
+      },
+      {
+       "raw_author_name": "Zeke Xie",
+       "author": {
+        "id": "https://openalex.org/A5159284327"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4405261251",
+         "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+         "lineage": [
+          "https://openalex.org/I4405261251"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "The Hong Kong University of Science and Technology, Guangzhou"
+       ]
+      },
+      {
+       "raw_author_name": "Shuo Yang",
+       "author": {
+        "id": "https://openalex.org/A5159292778"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology, Shenzhen"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "CVPR'26-Findings Do All Individual Layers Help? An Empirical Study of Task-Interfering Layers in Vision-Language Model. Zhiming Liu, Yujie Wei, Lei Feng , Xiu Su, Xiaobo Xia, Weili Guan, Zeke Xie, Shuo Yang. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition ( CVPR'26-Findings ) , 2026.",
+     "listed_title": "Do All Individual Layers Help? An Empirical Study of Task-Interfering Layers in Vision-Language Model",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "9d8ecc4bd08b6350"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:257044fb8e6eadf16a190832f7144ce098076539",
+   "title": "Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2602.22817",
+   "venue": "International Conference on Learning Representations",
+   "byline": [
+    "He, Shuo",
+    "Feng, Lang",
+    "Wei, Qi",
+    "Cheng, Xin",
+    "Feng, Lei",
+    "An, Bo"
+   ],
+   "arxiv": "2602.22817",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7131883547",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Nanyang Technological University 1 , Southeast University"
+    ],
+    "institutions": [
+     "Nanyang Technological University",
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Nanyang Technological University 1 , Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7131883547",
+     "authorships": [
+      {
+       "raw_author_name": "He, Shuo",
+       "author": {
+        "id": "https://openalex.org/A5125525866"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lang",
+       "author": {
+        "id": "https://openalex.org/A5127421036"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Wei, Qi",
+       "author": {
+        "id": "https://openalex.org/A5127311364"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Cheng, Xin",
+       "author": {
+        "id": "https://openalex.org/A5127143238"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": "https://openalex.org/A5125705973"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "An, Bo",
+       "author": {
+        "id": "https://openalex.org/A5126448428"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University 1 , Southeast University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICLR'26 Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks. Shuo He, Lang Feng, Qi Wei, Xin Cheng, Lei Feng* , Bo An. Proceedings of the 14th International Conference on Learning Representations ( ICLR'26 ) , 2026.",
+     "listed_title": "Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "14c60e67eab67146"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:ff4124cf0fe96bba59f5bd733f400631649bfdb7",
+   "title": "Revisiting Confidence Calibration for Misclassification Detection in VLMs",
+   "year": 2026,
+   "doi": null,
+   "venue": "International Conference on Learning Representations",
+   "byline": [
+    "Jincheng Huang",
+    "Jie Xu",
+    "Xiaoshuang Shi",
+    "Ping Hu",
+    "Lei Feng",
+    "Xiaofeng Zhu"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7236552939",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University ,"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University ,"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7236552939",
+     "authorships": [
+      {
+       "raw_author_name": "Jincheng Huang",
+       "author": {
+        "id": "https://openalex.org/A5162638434"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Jie Xu",
+       "author": {
+        "id": "https://openalex.org/A5162640432"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I152815399",
+         "display_name": "Singapore University of Technology and Design",
+         "lineage": [
+          "https://openalex.org/I152815399"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Singapore University of Technology and Design"
+       ]
+      },
+      {
+       "raw_author_name": "Xiaoshuang Shi",
+       "author": {
+        "id": "https://openalex.org/A5162693130"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Ping Hu",
+       "author": {
+        "id": "https://openalex.org/A5100424736"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5162620080"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University ,"
+       ]
+      },
+      {
+       "raw_author_name": "Xiaofeng Zhu",
+       "author": {
+        "id": "https://openalex.org/A5162780441"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I20942203",
+         "display_name": "Hainan University",
+         "lineage": [
+          "https://openalex.org/I20942203"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Hainan University ,"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICLR'26 Revisiting Confidence Calibration for Misclassification Detection in VLMs. Jincheng Huang, Jie Xu, Xiaoshuang Shi, Ping Hu, Lei Feng* , Xiaofeng Zhu*. Proceedings of the 14th International Conference on Learning Representations ( ICLR'26 ) , 2026.",
+     "listed_title": "Revisiting Confidence Calibration for Misclassification Detection in VLMs",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f45dad20495c9b28"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:00a9ad87ae0f3a1fefb7c4fa700664fedd4d0b00",
+   "title": "Renewable Energy‐Driven Green Electricity Supplement for Empowering Blue Economy",
+   "year": 2026,
+   "doi": "10.1002/sus2.70073",
+   "venue": "SusMat",
+   "byline": [
+    "Ruibo Fan",
+    "Kai Feng",
+    "Tiankai Zhang",
+    "Heng Wu",
+    "Lei Feng",
+    "Xiangzhou Yuan"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7161792327",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering Southeast University  Nanjing China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering Southeast University  Nanjing China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7161792327",
+     "authorships": [
+      {
+       "raw_author_name": "Ruibo Fan",
+       "author": {
+        "id": "https://openalex.org/A5136534105"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of Functional Polymers for Sustainability of Jiangsu School of Energy and Environment Southeast University  Nanjing China",
+        "School of Energy and Environment Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education Southeast University  Nanjing China"
+       ]
+      },
+      {
+       "raw_author_name": "Kai Feng",
+       "author": {
+        "id": "https://openalex.org/A5136570675"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Materials Science and Engineering Southeast University  Nanjing China"
+       ]
+      },
+      {
+       "raw_author_name": "Tiankai Zhang",
+       "author": {
+        "id": "https://openalex.org/A5128895871"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Materials Science and Engineering Southeast University  Nanjing China"
+       ]
+      },
+      {
+       "raw_author_name": "Heng Wu",
+       "author": {
+        "id": "https://openalex.org/A5125704219"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Electrical Engineering Southeast University  Nanjing China"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5136552947"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering Southeast University  Nanjing China"
+       ]
+      },
+      {
+       "raw_author_name": "Xiangzhou Yuan",
+       "author": {
+        "id": "https://openalex.org/A5136595307"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Key Laboratory of Functional Polymers for Sustainability of Jiangsu School of Energy and Environment Southeast University  Nanjing China",
+        "School of Energy and Environment Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education Southeast University  Nanjing China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "SusMat Renewable Energy-Driven Green Electricity Supplement for Empowering Blue Economy. Ruibo Fan, Kai Feng, Tiankai Zhang*, Heng Wu*, Lei Feng* , Xiangzhou Yuan*. Sustainable Materials ( SusMat ) , 2026.",
+     "listed_title": "Renewable Energy-Driven Green Electricity Supplement for Empowering Blue Economy",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "2f6e15f389ecd4c2"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:a1de51a7ab1ac3e6be43411048d0ccbbbf87146f",
+   "title": "Towards Reverse Engineering of Language Models: A Survey",
+   "year": 2025,
+   "doi": "10.18653/v1/2025.findings-emnlp.395",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "byline": [
+    "Xinpeng Ti",
+    "Wentao Ye",
+    "Zhifang Zhang",
+    "Junbo Zhao",
+    "Chang Yao",
+    "Lei Feng",
+    "Haobo Wang"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W4416034973",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University"
+    ],
+    "institutions": [
+     "Southeast University",
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W4416034973",
+     "authorships": [
+      {
+       "raw_author_name": "Xinpeng Ti",
+       "author": {
+        "id": "https://openalex.org/A5120308713"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+        "School of Software Technology , Zhejiang University"
+       ]
+      },
+      {
+       "raw_author_name": "Wentao Ye",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Computer Science and Technology , Zhejiang University",
+        "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security"
+       ]
+      },
+      {
+       "raw_author_name": "Zhifang Zhang",
+       "author": {
+        "id": "https://openalex.org/A5082518475"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Junbo Zhao",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "College of Computer Science and Technology , Zhejiang University"
+       ]
+      },
+      {
+       "raw_author_name": "Chang Yao",
+       "author": {
+        "id": "https://openalex.org/A5039407314"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Software Technology , Zhejiang University"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5100415341"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I4210090971",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I4210090971"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University"
+       ]
+      },
+      {
+       "raw_author_name": "Haobo Wang",
+       "author": {
+        "id": "https://openalex.org/A5100765051"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Hangzhou High-Tech Zone (Binjiang ) Institute of Blockchain and Data Security",
+        "School of Software Technology , Zhejiang University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "EMNLP'25-Findings Towards Reverse Engineering of Language Models: A Survey. Xinpeng Ti, Wentao Ye, Zhifang Zhang, Junbo Zhao, Chang Yao, Lei Feng* , Haobo Wang*. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing ( EMNLP'25-Findings ) , 2025.",
+     "listed_title": "Towards Reverse Engineering of Language Models: A Survey",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "b07d9cf61f18844d"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:878ba0723a94ffbbfaa9dee0b24264d8fdb544e1",
+   "title": "Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models",
+   "year": 2025,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Xin Cheng",
+    "Jiabo Ye",
+    "Haiyang Xu",
+    "Ming Yan",
+    "Ji Zhang",
+    "Feng Liu",
+    "Fei Huang",
+    "Lei Feng"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7238629776",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering , Southeast University , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , Southeast University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238629776",
+     "authorships": [
+      {
+       "raw_author_name": "Xin Cheng",
+       "author": {
+        "id": "https://openalex.org/A5163377818"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Jiabo Ye",
+       "author": {
+        "id": "https://openalex.org/A5091465907"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Haiyang Xu",
+       "author": {
+        "id": "https://openalex.org/A5163620790"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Ming Yan",
+       "author": {
+        "id": "https://openalex.org/A5163419351"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Ji Zhang",
+       "author": {
+        "id": "https://openalex.org/A5163375276"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Feng Liu",
+       "author": {
+        "id": "https://openalex.org/A5100639398"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "TMLR Group , University of Melbourne"
+       ]
+      },
+      {
+       "raw_author_name": "Fei Huang",
+       "author": {
+        "id": "https://openalex.org/A5163408949"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5163471760"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , Southeast University , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'25 Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models. Xin Cheng, Jiabo Ye, Haiyang Xu, Ming Yan, Ji Zhang, Feng Liu, Fei Huang, Lei Feng* . Proceedings of the 42nd International Conference on Machine Learning ( ICML'25 ) , 2025.",
+     "listed_title": "Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "2e6f9205f6727b69"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:6ea9e1dc4b7381ed13508c89220d73c746830895",
+   "title": "Representation Surgery in Model Merging with Probabilistic Modeling",
+   "year": 2025,
+   "doi": null,
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Qi Wei",
+    "Shuo He",
+    "Enneng Yang",
+    "Tingcong Liu",
+    "Haobo Wang",
+    "Lei Feng",
+    "Bo An"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7238691522",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University, China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Southeast University, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7238691522",
+     "authorships": [
+      {
+       "raw_author_name": "Qi Wei",
+       "author": {
+        "id": "https://openalex.org/A5163524744"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Shuo He",
+       "author": {
+        "id": "https://openalex.org/A5163604633"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Enneng Yang",
+       "author": {
+        "id": "https://openalex.org/A5086494876"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Tingcong Liu",
+       "author": {
+        "id": "https://openalex.org/A5163441897"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore"
+       ]
+      },
+      {
+       "raw_author_name": "Haobo Wang",
+       "author": {
+        "id": "https://openalex.org/A5163518659"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76130692",
+         "display_name": "Zhejiang University",
+         "lineage": [
+          "https://openalex.org/I76130692"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Zhejiang University, China"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5163471760"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southeast University, China"
+       ]
+      },
+      {
+       "raw_author_name": "Bo An",
+       "author": {
+        "id": "https://openalex.org/A5163455787"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I172675005",
+         "display_name": "Nanyang Technological University",
+         "lineage": [
+          "https://openalex.org/I172675005"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Nanyang Technological University, Singapore",
+        "Skywork AI, Singapore"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'25 Representation Surgery in Model Merging with Probabilistic Modeling. Qi Wei, Shuo He, Enneng Yang, Tingcong Liu, Haobo Wang, Lei Feng* , Bo An. Proceedings of the 42nd International Conference on Machine Learning ( ICML'25 ) , 2025.",
+     "listed_title": "Representation Surgery in Model Merging with Probabilistic Modeling",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e13ef1316aebf577"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:569710647f613e20c72247982bba35c382067530",
+   "title": "Understanding Model Reprogramming for CLIP via Decoupling Visual Prompts",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2506.01000",
+   "venue": "International Conference on Machine Learning",
+   "byline": [
+    "Cai, Chengyi",
+    "Ye, Zesheng",
+    "Feng, Lei",
+    "Qi, Jianzhong",
+    "Liu, Feng"
+   ],
+   "arxiv": "2506.01000",
+   "evidence": {
+    "basis": "page1_arxiv",
+    "how": "footnote",
+    "quotes": [
+     "Lei Feng 2",
+     "2 School of Computer Science and Engineering, Southeast University"
+    ],
+    "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.01000v1.pdf",
+    "pdf_sha256": "39685241f28162abf725eacd0db175667ac061f0dd00d6a3231621dd6afc2a95",
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W4414894452",
+    "appointment": {
+     "listing": 2025
+    },
+    "arxiv": "2506.01000",
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICML'25 Understanding Model Reprogramming for CLIP via Decoupling Visual Prompts. Chengyi Cai, Zesheng Ye, Lei Feng , Jianzhong Qi, Feng Liu. Proceedings of the 42nd International Conference on Machine Learning ( ICML'25 ) , 2025.",
+     "listed_title": "Understanding Model Reprogramming for CLIP via Decoupling Visual Prompts",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "0e2c083b908dbdd0"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:9d713b087e07f07ad77fe9351237f926524f4a9e",
+   "title": "Endowing Visual Reprogramming with Adversarial Robustness",
+   "year": 2025,
+   "doi": null,
+   "venue": "International Conference on Learning Representations",
+   "byline": [
+    "Shengjie Zhou",
+    "Xin Cheng",
+    "Haiyang Xu",
+    "Ming Yan",
+    "Tao Xiang",
+    "Feng Liu",
+    "Lei Feng"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7236547508",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: Southeast University"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "Idealism Technology ( Beijing",
+     "Southeast University"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7236547508",
+     "authorships": [
+      {
+       "raw_author_name": "Shengjie Zhou",
+       "author": {
+        "id": "https://openalex.org/A5126491245"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I158842170",
+         "display_name": "Chongqing University",
+         "lineage": [
+          "https://openalex.org/I158842170"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Chongqing University"
+       ]
+      },
+      {
+       "raw_author_name": "Xin Cheng",
+       "author": {
+        "id": "https://openalex.org/A5162761469"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I158842170",
+         "display_name": "Chongqing University",
+         "lineage": [
+          "https://openalex.org/I158842170"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Chongqing University"
+       ]
+      },
+      {
+       "raw_author_name": "Haiyang Xu",
+       "author": {
+        "id": "https://openalex.org/A5162772188"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Ming Yan",
+       "author": {
+        "id": "https://openalex.org/A5162662713"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I45928872",
+         "display_name": "Alibaba Group (China)",
+         "lineage": [
+          "https://openalex.org/I45928872"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Alibaba Group"
+       ]
+      },
+      {
+       "raw_author_name": "Tao Xiang",
+       "author": {
+        "id": "https://openalex.org/A5162658894"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I158842170",
+         "display_name": "Chongqing University",
+         "lineage": [
+          "https://openalex.org/I158842170"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Chongqing University"
+       ]
+      },
+      {
+       "raw_author_name": "Feng Liu",
+       "author": {
+        "id": "https://openalex.org/A5162673501"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Melbourne"
+       ]
+      },
+      {
+       "raw_author_name": "Lei Feng",
+       "author": {
+        "id": "https://openalex.org/A5162620080"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Idealism Technology ( Beijing",
+        "Southeast University"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "ICLR'25 Endowing Visual Reprogramming with Adversarial Robustness. Shengjie Zhou, Xin Cheng, Haiyang Xu, Ming Yan, Tao Xiang, Feng Liu, Lei Feng* . Proceedings of the 13th International Conference on Learning Representations ( ICLR'25 ) , 2025.",
+     "listed_title": "Endowing Visual Reprogramming with Adversarial Robustness",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "c101b28d214e9e50"
+  },
+  {
+   "pi": "冯 磊",
+   "key": "labpage:c4ab1abf09643bcaa2973d4fa74871ba5f7ee714",
+   "title": "Exploring Weak-to-Strong Generalization for CLIP-based Classification",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2511.18396",
+   "venue": "Transactions on machine learning research",
+   "byline": [
+    "Li, Jinhao",
+    "Erfani, Sarah M.",
+    "Feng, Lei",
+    "Bailey, James",
+    "Liu, Feng"
+   ],
+   "arxiv": "2511.18396",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7106655245",
+    "appointment": {
+     "listing": 2025
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "Southeast University",
+     "text: School of Computer Science and Engineering Southeast University , China"
+    ],
+    "institutions": [
+     "Southeast University"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering Southeast University , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7106655245",
+     "authorships": [
+      {
+       "raw_author_name": "Li, Jinhao",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems University of Melbournem , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Erfani, Sarah M.",
+       "author": {
+        "id": "https://openalex.org/A5070030398"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems University of Melbourne , Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Feng, Lei",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I76569877",
+         "display_name": "Southeast University",
+         "lineage": [
+          "https://openalex.org/I76569877"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering Southeast University , China"
+       ]
+      },
+      {
+       "raw_author_name": "Bailey, James",
+       "author": {
+        "id": "https://openalex.org/A5101609697"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems University of Melbourne, Australia"
+       ]
+      },
+      {
+       "raw_author_name": "Liu, Feng",
+       "author": {
+        "id": null
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I165779595",
+         "display_name": "The University of Melbourne",
+         "lineage": [
+          "https://openalex.org/I165779595"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computing and Information Systems University of Melbourne , Australia"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://lfeng1995.github.io/index.html#publications",
+     "capture_url": null,
+     "sha256": "0e314820aa71242fb8919cb3994ed1a193b7d6947377dee4243e79b2cd604d98",
+     "quote": "TMLR Exploring Weak-to-Strong Generalization for CLIP-based Classification. Jinhao Li, Sarah Monazam Erfani, Lei Feng , James Bailey, Feng Liu. Transactions on Machine Learning Research ( TMLR ) , 2025.",
+     "listed_title": "Exploring Weak-to-Strong Generalization for CLIP-based Classification",
+     "listed_year": 2025
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "cf2b43401c256f76"
+  }
+ ]
 }
