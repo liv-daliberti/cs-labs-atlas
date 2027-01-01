@@ -160,6 +160,7 @@ def test_local_identity_hold_still_counts_as_catalog_present(tmp_path, monkeypat
     db.commit()
     db.close()
     monkeypatch.setattr(U.F, 'FT', tmp_path)
+    monkeypatch.setattr(U.F.P, 'store', lambda key: tmp_path / key)   # load_school reads the catalog via P.store (2026-12-31)
     monkeypatch.setattr(U.F.P, 'data', lambda name, key: school / name)
     monkeypatch.setattr(U.F, 'lab_papers', lambda key: {
         'w1': {'doi': '10.1109/x.1', 'title': 'Example paper title'},
