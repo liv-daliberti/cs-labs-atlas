@@ -101,6 +101,30 @@
    "role_year_errors": 0,
    "paper_score": 0.0,
    "result": "pass"
+  },
+  {
+   "round": 4,
+   "date": "2027-01-01",
+   "label": "papers round after the 2027-01-01 recover and audit (46 proposed): 20 sampled (seed 4892614920), independent reviewer claude-s3-all-1219-reviewer-bu; drawer claude-s3-all-1219",
+   "additions_generated_at": "2027-01-01T09:37:23+00:00",
+   "students": null,
+   "papers": {
+    "sampled": 20,
+    "seed": 4892614920,
+    "errors": 1,
+    "doubtful_count": 0
+   },
+   "items": {
+    "papers": [
+     "[13] Mark Crovella, Exploring Explanations for Matrix Factorization Recommender Systems (10.18122/b2r717): wrong year (row 2018 = the OpenAlex repository deposit date; the lab page lists the FATREC 2017 workshop proceedings, DOI path /fatrec/2017/1/7). Row rejected by hand review 2027-01-01"
+    ],
+    "papers_doubtful": []
+   },
+   "membership_score": null,
+   "role_year_errors": null,
+   "paper_score": 1.0,
+   "result": "pass",
+   "note": "Pass at the bar (score 1). The one error (a deposit-date year) is removed with a hand_review_20270101 rejection; the acceptance is re-stamped as a subset. Verdicts: scratch/s3-all-1219/s6/bu/lppapers-r4/verdicts-papers.json"
   }
  ]
 }
