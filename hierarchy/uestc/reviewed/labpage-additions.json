@@ -1,0 +1,2592 @@
+{
+ "school": "uestc",
+ "generated_at": "2026-12-31T23:46:59+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Xiao Cao",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xiao Cao (曹啸) 1260211256@qq.com 3D Reconstruction / Generation",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xupeng Chen",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xupeng Chen (陈旭鹏) xupeng_chen521@163.com VLM lightweight; AI Agent",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yongcai Chen",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yongcai Chen (陈泳财) Cyongcai@outlook.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhuo Chen",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhuo Chen (陈卓) 969159477@qq.com Video Generation",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Tong Chu",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Tong Chu (褚童) Mentor bolizawo@163.com Transfer learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zaiyi Hu",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zaiyi Hu (胡载宜) zaiyihu@gmail.com 3D Vision",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiankang Huang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiankang Huang (黄健康) 1378329579@qq.com Transfer learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Mengjia Li",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Mengjia Li (李梦嘉) 249006964@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "WeiWei Li",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "WeiWei Li (李巍炜) davelee.uestc@gmail.com Transfer learning, Computer Vision",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhikun Lin",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhikun Lin (林志坤) zhikun.lin@polarizon.com Engineer",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Wei Long",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Wei Long (龙伟) lwsch5940@163.com Image Restoration",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Wenhao Sun",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Wenhao Sun (孙文灏) anonymou3.sun@gmail.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yijian Wang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yijian Wang (王一剑) 545750145@qq.com Machine learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Haifeng Wu",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Haifeng Wu (吴海峰) haifengwu205@gmail.com 3D Vision",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yutong Wu",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yutong Wu (吴雨潼) 1439714378@qq.com Affective Computing, Embodied AI, AI Agents, LLM, Multimodal",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xinjun Xie",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xinjun Xie (谢昕君) xinjunUestc@163.com 3D Vision",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yuhao Yang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yuhao Yang (杨宇豪) 1764254117@qq.com Reinforcement learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Weiyi You",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Weiyi You (游炜熠) weiyiyou.ywy.@gmail.com",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Hengfu Yu",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Hengfu Yu (余恒甫) yuhengfu2019@163.com Transfer Learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jinhua Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jinhua Zhang (张进华) zjh17117428@gmail.com",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Leheng Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Leheng Zhang (张乐恒) lehengzhang12@gmail.com Low-level vision, Image Super-Resolution",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xingshuai Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xingshuai Zhang (张兴帅) 1789522162@qq.com Multimodal Learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Anqi Zhao",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Anqi Zhao (赵安琪) Mentor zhaoanqiii@gmail.com Adversarial Machine Learning",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yang Zheng",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yang Zheng (郑洋) zhengyangnexttomorrow@gmail.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Baoxing Zhong",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Baoxing Zhong (钟宝星) starroom123@126.com Object Detection",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xingyu Zhou",
+   "role": "phd",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xingyu Zhou (周星宇) xy.chous526@gmail.com Image/Video Restoration and Generation",
+   "note": "lab-page audit 2026-12-31; section: # Ph.D. Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Buzhou Chen",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Buzhou Chen (陈步洲) 3384889458@qq.com Autoregressive model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Youming Chen",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Youming Chen (陈又铭) 3197783956@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Cui Xingzhe",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Cui Xingzhe (崔性哲) 18623898795@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Cui Yao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Cui Yao (崔耀) 2734806717@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zaihua Huang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zaihua Huang (黄再华) 2021040401010@std.uestc.edu.cn Multivariate Time Series",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Taizhi Jiang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Taizhi Jiang (蒋泰智) 2356798398@qq.com computer vision, object detection, image generation/synthesis",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Haoming Li",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Haoming Li (李浩铭) leeviy66@163.com 3D Vision, Multimodal Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Li Zhicheng",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Li Zhicheng (李志成) 15271701385@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yisong Lin",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yisong Lin (林逸松) 1649671852@qq.com Computer Vision, Image Generation",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Hui Liu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Hui Liu (刘辉) 2491592139@qq.com Computer Vision",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiayu Luo",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiayu Luo (罗嘉瑜) 3561153100@qq.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Boxian Wu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Boxian Wu(吴柏贤) 2745395245@qq.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Huiyi Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Huiyi Zhang (张蕙贻) 2394218556@qq.com 3D Reconstruction; Open-vocabulary 3D Object Detection",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhang Xiaozhu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhang Xiaozhu (张筱竹) xiaozhuzhang27@gmail.com Image Enhancement",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Tianyi Zhong",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Tianyi Zhong (钟天贻) 892884016@qq.com Learned image compression, Image restoration",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhou Lingyun",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhou Lingyun (周灵云) islynn.chow@outlook.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Chen Junjie",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Chen Junjie (陈俊杰) 1985236028@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Hu Zichang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Hu Zichang (胡子昌) hzchbc@outlook.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Huang Yuxin",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Huang Yuxin (黄雨欣) 2068549947@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Huangfu Zexi",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Huangfu Zexi (皇甫泽熹) 19957825119@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ziyi Pang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Ziyi Pang (庞子怡) ziyiiipang@163.com Image Semantic Segmentation, Pose Estimation",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xinyu Xing",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xinyu Xing (邢鑫宇) xingxinyu0210@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Chen Yang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Chen Yang (杨晨) yc721092@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yu Jie",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yu Jie (俞颉) tiankongbuzhuozhe@gmail.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ruizhi Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Ruizhi Zhang (张瑞枝) 624763075@qq.com AI Agents",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yuhang Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yuhang Zhang (张宇航) astrome@qq.com Deep Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhen Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhen Zhang (张真) n717468@gmail.com Transfer learning, Object detection, Domain Adaptation",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yuxuan Zhao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yuxuan Zhao (赵宇轩) petrichor_1932@foxmail.com Computer Vision, Visual Reasoning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yingying Mao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yingying Mao (毛盈盈) maoyingying_2505@163.com 3D Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Haoran Cao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Haoran Cao (曹浩然) caohaoran_mail@163.com Graph Neural Networks, Graph D",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Wenhui Chen",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Wenhui Chen (陈文辉) Cwh50523@outlook.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Chenxi Dai",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Chenxi Dai (代晨希) solarDai@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Domain Adapatation",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Domain Adapatation",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Mei Deng",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Mei Deng (邓媚) zpotatopz@gmail.com Computer Vision",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xin Huang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xin Huang (黄鑫) 1411423062@qq.com Feature Compression in Machine Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiumiao Jia",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiumiao Jia (贾玖妙) 2192538618@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiafeng Li",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiafeng Li (李珈锋) ljiafeng798@gamil.com Image Compression",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shuqi Liu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Shuqi Liu (刘书奇) 610989956@qq.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Junyu Lou",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Junyu Lou (娄峻瑜) 202421081125@std.uestc.edu.cn Image Enhancement",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiajia Luo",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiajia Luo (罗佳佳) luojiajia2627@163.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiajie Luo",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiajie Luo (罗嘉杰) exclibersaber@outlook.com Novel View Synthesis",
+   "note": "lab-page audit 2026-12-31; section: # Master Students",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiayu Ren",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiayu Ren (任家雨) 957037513@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xiwen Tang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xiwen Tang (唐熙文) a4564563@gmail.com VLM, Reinforcement Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Rui Wang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Rui Wang (王睿) 2091949120@qq.com AIOS, FPGA",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Huaxiang Wu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Huaxiang Wu (武华祥) 3136625223@qq.com Regression Analysis, Machine Learning, Deep Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Lingdan Wu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Lingdan Wu (吴伶丹) 1120669978@qq.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yujia Wu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Yujia Wu (吴宇佳) dugehude@163.com Diffusion Model, Medical Image Analysis",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ting Xie",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Ting Xie (谢婷) xieting0302@163.com Reinforcement Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhen Xie",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhen Xie (谢镇) 202522080303@std.uestc.edu.cn Reinforcement Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Youzhi Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Youzhi Zhang (张友志) 766308192@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zihong Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zihong Zhang (张子宏) zihong.zhz@gmail.com Learned Image Compression",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Junyi Zhao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Junyi Zhao (赵峻艺) zhaojunyi020812@163.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiale Zou",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiale Zou (邹佳乐) sean2074575405@gmail.com Representation Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhilin Liu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Zhilin Liu (刘知林) 13927439419@163.com Computer vision, Machine learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xinyue Miao",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Xinyue Miao (苗馨月) 1114558582@qq.com Computer Vision，Machine Learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ruipu Tian",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Ruipu Tian (田睿朴) 706912797@qq.com Computer Vision",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jingqi Tong",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jingqi Tong (童婧棋) 3391407729@qq.com Computer Vision, Object Detection",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Feiyang Yang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Feiyang Yang (杨飞扬) 834498145@qq.com Computer Vision",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Botian Zheng",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Botian Zheng (郑博天) 2248384953@qq.com computer vision",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Kai Chen",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Kai Chen (陈恺) 2217763018@qq.com High dynamic range, Image denoising",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Tiansheng Fang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Tiansheng Fang (方天胜) 2275639035@qq.com",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Tongxian Guo",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Tongxian Guo (郭桐显) 1667182508@qq.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Linwei Li",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Linwei Li (李林蔚) 3210958659@qq.com Transfer learning",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiahua Liu",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Jiahua Liu (刘加华) liujiahua0208@163.com diffusion model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Anqi Tang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Anqi Tang (唐安淇) zoeytang33@gmail.com Diffusion Model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Fei Zhang",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Fei Zhang (张妃) zf15707160230@qq.com diffusion model",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Luying Zhou",
+   "role": "masters",
+   "years": null,
+   "url": "https://diggers.ai/people/",
+   "sha256": "cae7d505d84d181055d2e294d38fdbcac9bd58fc650b852a32089f7a311fd906",
+   "quote": "Luying Zhou (周璐莹) abyxkojw@163.com Computer Vision，Computer Graphics",
+   "note": "lab-page audit 2026-12-31; section: # Master Students > Chunyu Meng (蒙春雨)",
+   "pi": "段立新",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2016,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shiyuan He",
+   "role": null,
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Shiyuan He, Quan Rui (2021-)",
+   "note": "lab-page audit 2026-12-31; section: Students > PhD",
+   "pi": "杨阳",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiang Guan",
+   "role": null,
+   "years": [
+    2018,
+    2022
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Xiang Guan, Jiwei Wei (2018-2022) Jun Li, Yahui Xu (2019-)",
+   "note": "lab-page audit 2026-12-31; section: Students > PhD",
+   "pi": "杨阳",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mengqiu Hu",
+   "role": "masters",
+   "years": [
+    2015,
+    2018
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Mengqiu Hu, Xiu Huang, Yahui Xu (2015-2018)",
+   "note": "lab-page audit 2026-12-31; section: Students > Master",
+   "pi": "杨阳",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mingxing Zhang",
+   "role": null,
+   "years": [
+    2016,
+    2022
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Mingxing Zhang, Yi Bin (2016-2022) Liang Peng (2017-2022)",
+   "note": "lab-page audit 2026-12-31; section: Students > PhD",
+   "pi": "杨阳",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoxuan Li",
+   "role": null,
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Haoxuan Li (2022-) Ran Ran, Ke Liu, Chengwei Sun (2023-)",
+   "note": "lab-page audit 2026-12-31; section: Students > PhD",
+   "pi": "杨阳",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jie Zhou",
+   "role": "masters",
+   "years": [
+    2016,
+    2019
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Jie Zhou, Yaqian Duan, Jiangbo Ai, Shibing Zhu (2016-2019)",
+   "note": "lab-page audit 2026-12-31; section: Students > Master",
+   "pi": "杨阳",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinghan Chen",
+   "role": "masters",
+   "years": [
+    2017,
+    2020
+   ],
+   "url": "https://cfm.uestc.edu.cn/~yangyang/",
+   "sha256": "a78a10632772f4034c5ed71b338707ff0469fa59c48151098f271401e72c017c",
+   "quote": "Xinghan Chen, Hongyue Zhu, Jun Zhou, Junfan Zheng (2017-2020)",
+   "note": "lab-page audit 2026-12-31; section: Students > Master",
+   "pi": "杨阳",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2014,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": [
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:7e023270e619349a6c8fc189e1f9ad25b00897aa",
+   "title": "Exact Algorithms for Low-Capacity Multi-Depot Vehicle Routing with Restocking",
+   "year": 2026,
+   "doi": "10.4230/lipics.isaac.2026.61",
+   "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "byline": [
+    "Xu, Chao",
+    "Yang, Yichen",
+    "Zhang, Qian"
+   ],
+   "arxiv": null,
+   "evidence": {
+    "step": "openalex",
+    "match": "title_search_exact_title",
+    "oa": "https://openalex.org/W7242211560",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China, Chengdu, China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China, Chengdu, China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7242211560",
+     "authorships": [
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5081196371"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China, Chengdu, China"
+       ]
+      },
+      {
+       "raw_author_name": "Yang, Yichen",
+       "author": {
+        "id": "https://openalex.org/A5165934818"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "Digital Labs, WuXi Biologics, Shanghai, China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhang, Qian",
+       "author": {
+        "id": "https://openalex.org/A5052803048"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": [
+        "TigerGraph, Inc., Redwood City, CA, USA"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Exact Algorithms for Low-Capacity Multi-Depot Vehicle Routing with Restocking",
+     "listed_title": "Exact Algorithms for Low-Capacity Multi-Depot Vehicle Routing with Restocking",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "1617af576f5cf695"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:dbdfe1f257cabb53427eb2d2eea4c3e5956bdc70",
+   "title": "A Polynomial Time Algorithm for Finding a Minimum 5-Partition of a Submodular Function",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.21187",
+   "venue": "arXiv",
+   "byline": [
+    "Liu, Yuhao",
+    "Shi, Ke",
+    "Xu, Chao"
+   ],
+   "arxiv": "2611.21187",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7234786742",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7234786742",
+     "authorships": [
+      {
+       "raw_author_name": "Liu, Yuhao",
+       "author": {
+        "id": "https://openalex.org/A5162562771"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I135310074",
+         "display_name": "University of Wisconsin–Madison",
+         "lineage": [
+          "https://openalex.org/I135310074"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Wisconsin-Madison"
+       ]
+      },
+      {
+       "raw_author_name": "Shi, Ke",
+       "author": {
+        "id": "https://openalex.org/A5125953358"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I126520041",
+         "display_name": "University of Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I126520041",
+          "https://openalex.org/I19820366"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5162516933"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "A Polynomial Time Algorithm for Finding a Minimum 5-Partition of a Submodular Function Yuhao Liu Ke Shi Chao Xu · arXiv:2611.21187",
+     "listed_title": "A Polynomial Time Algorithm for Finding a Minimum 5-Partition of a Submodular Function",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e2a0db6f26704355"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:e20272ce2e006aae156e62f4df981956d10e60c1",
+   "title": "Cogirth-Strength Ratios and Matroid Rank Reduction",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.19447",
+   "venue": "arXiv",
+   "byline": [
+    "Cong, Yu",
+    "Xu, Chao",
+    "Zhao, Yajie"
+   ],
+   "arxiv": "2611.19447",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7235333343",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7235333343",
+     "authorships": [
+      {
+       "raw_author_name": "Cong, Yu",
+       "author": {
+        "id": "https://openalex.org/A5134780933"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5162516933"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Yajie",
+       "author": {
+        "id": "https://openalex.org/A5147441511"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Cogirth-Strength Ratios and Matroid Rank Reduction Yu Cong Chao Xu Yajie Zhao · arXiv:2611.19447",
+     "listed_title": "Cogirth-Strength Ratios and Matroid Rank Reduction",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "d7f40fd646b72a45"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:83f85562c10fca7b55b50ed7ec476a9f3fda8e7f",
+   "title": "Destroying Rigidity in the Plane",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.38396",
+   "venue": "arXiv",
+   "byline": [
+    "Cong, Yu",
+    "Xu, Chao",
+    "Zhao, Yajie"
+   ],
+   "arxiv": "2610.38396",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7224819767",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7224819767",
+     "authorships": [
+      {
+       "raw_author_name": "Cong, Yu",
+       "author": {
+        "id": "https://openalex.org/A5134780933"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5160189636"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Yajie",
+       "author": {
+        "id": "https://openalex.org/A5147441511"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Destroying Rigidity in the Plane Yu Cong Chao Xu Yajie Zhao · arXiv:2610.38396",
+     "listed_title": "Destroying Rigidity in the Plane",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "d7757c5d91184382"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:1781dff4a787a0c6843c83ad77250b80d4aac7fd",
+   "title": "Proximity Theorem and FPT Algorithm for Minimum Group-labeled Matroid Bases",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.32798",
+   "venue": "arXiv",
+   "byline": [
+    "Liu, Siyue",
+    "Oki, Taihei",
+    "Xu, Chao"
+   ],
+   "arxiv": "2610.32798",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7223661613",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7223661613",
+     "authorships": [
+      {
+       "raw_author_name": "Liu, Siyue",
+       "author": {
+        "id": "https://openalex.org/A5053479216"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I74973139",
+         "display_name": "Carnegie Mellon University",
+         "lineage": [
+          "https://openalex.org/I74973139"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Carnegie Mellon University, Pittsburgh, USA"
+       ]
+      },
+      {
+       "raw_author_name": "Oki, Taihei",
+       "author": {
+        "id": "https://openalex.org/A5056811970"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I205349734",
+         "display_name": "Hokkaido University",
+         "lineage": [
+          "https://openalex.org/I205349734"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210110652",
+         "display_name": "RIKEN",
+         "lineage": [
+          "https://openalex.org/I4210110652"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4210126580",
+         "display_name": "RIKEN Center for Advanced Intelligence Project",
+         "lineage": [
+          "https://openalex.org/I4210110652",
+          "https://openalex.org/I4210126580"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4405287179",
+         "display_name": "Institute for Chemical Reaction Design and Discovery",
+         "lineage": [
+          "https://openalex.org/I205349734",
+          "https://openalex.org/I4405287179"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I4405287234",
+         "display_name": "D3 Center, The University of Osaka",
+         "lineage": [
+          "https://openalex.org/I4405287234",
+          "https://openalex.org/I98285908"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Institute for Chemical Reaction Design and Discovery (ICReDD), Hokkaido University, Sapporo, Hokkaido, Japan",
+        "D3 Center, The University of Osaka, Osaka, Japan",
+        "Center for Advanced Intelligence Project, RIKEN, Tokyo, Japan"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5159646972"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Proximity Theorem and FPT Algorithm for Minimum Group-labeled Matroid Bases Siyue Liu Taihei Oki Chao Xu · arXiv:2610.32798",
+     "listed_title": "Proximity Theorem and FPT Algorithm for Minimum Group-labeled Matroid Bases",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "324ef0aa3c6933ef"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:0842112a315cd6b88cfe78f1d396c2aef43239c6",
+   "title": "Provable Transformer Context Compression for In-Context Reinforcement Learning",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.20004",
+   "venue": "arXiv",
+   "byline": [
+    "Zhao, Yajie",
+    "Mo, Yingjun",
+    "Wang, Zhiyong",
+    "Tang, Bo",
+    "Xu, Chao",
+    "Kong, Fang"
+   ],
+   "arxiv": "2610.20004",
+   "evidence": {
+    "step": "arxiv",
+    "match": "doi_arxiv",
+    "oa": "https://openalex.org/W7221998152",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7221998152",
+     "authorships": [
+      {
+       "raw_author_name": "Zhao, Yajie",
+       "author": {
+        "id": "https://openalex.org/A5001937454"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        },
+        {
+         "id": "https://openalex.org/I3045169105",
+         "display_name": "Southern University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I3045169105"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southern University of Science and Technology",
+        "University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Mo, Yingjun",
+       "author": {
+        "id": "https://openalex.org/A5019913356"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3045169105",
+         "display_name": "Southern University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I3045169105"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southern University of Science and Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Wang, Zhiyong",
+       "author": {
+        "id": "https://openalex.org/A5158822698"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I204983213",
+         "display_name": "Harbin Institute of Technology",
+         "lineage": [
+          "https://openalex.org/I204983213"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Harbin Institute of Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Tang, Bo",
+       "author": {
+        "id": "https://openalex.org/A5057816960"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3045169105",
+         "display_name": "Southern University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I3045169105"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southern University of Science and Technology"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5158807195"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China"
+       ]
+      },
+      {
+       "raw_author_name": "Kong, Fang",
+       "author": {
+        "id": "https://openalex.org/A5091538328"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I3045169105",
+         "display_name": "Southern University of Science and Technology",
+         "lineage": [
+          "https://openalex.org/I3045169105"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Southern University of Science and Technology"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Provable Transformer Context Compression for In-Context Reinforcement Learning Yajie Zhao Yingjun Mo Zhiyong Wang Bo Tang Chao Xu Fang Kong · arXiv:2610.20004",
+     "listed_title": "Provable Transformer Context Compression for In-Context Reinforcement Learning",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "f83f9487a89b7a57"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:ef504aa9568efbaf4318c0c9ed31d4264d69d90d",
+   "title": "Sharp Bounds on the Number of Small Cuts",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2609.10255",
+   "venue": "arXiv",
+   "byline": [
+    "Cong, Yu",
+    "Xu, Chao"
+   ],
+   "arxiv": "2609.10255",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7212137170",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7212137170",
+     "authorships": [
+      {
+       "raw_author_name": "Cong, Yu",
+       "author": {
+        "id": "https://openalex.org/A5134780933"
+       },
+       "institutions": [],
+       "raw_affiliation_strings": []
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5161949440"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , University of Electronic Science and Technology of China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Sharp Bounds on the Number of Small Cuts Yu Cong Chao Xu · arXiv:2609.10255",
+     "listed_title": "Sharp Bounds on the Number of Small Cuts",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e52368002e7bf3c5"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:ac10bc31f892815de79fdf9ed555897bc338f6a0",
+   "title": "Derandomizing Karger's Contraction Algorithm for Matroids",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2608.16298",
+   "venue": "arXiv",
+   "byline": [
+    "Cong, Yu",
+    "Xu, Chao",
+    "Zhao, Yajie"
+   ],
+   "arxiv": "2608.16298",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7203709541",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "University of Electronic Science and Technology of China , Chengdu , China"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7203709541",
+     "authorships": [
+      {
+       "raw_author_name": "Cong, Yu",
+       "author": {
+        "id": "https://openalex.org/A5134780933"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      },
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5147404889"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      },
+      {
+       "raw_author_name": "Zhao, Yajie",
+       "author": {
+        "id": "https://openalex.org/A5147441511"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "University of Electronic Science and Technology of China , Chengdu , China"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "Derandomizing Karger's Contraction Algorithm for Matroids Yu Cong Chao Xu Yajie Zhao · arXiv:2608.16298",
+     "listed_title": "Derandomizing Karger's Contraction Algorithm for Matroids",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "e02663e1d61049f5"
+  },
+  {
+   "pi": "Chao Xu",
+   "key": "labpage:35b8c6a5b88e4e2deee6cf3fc999c8eadc3f2819",
+   "title": "An Optimal Algorithm for Cardinality-Constrained Diameter Partitioning",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.03431",
+   "venue": "arXiv",
+   "byline": [
+    "Xu, Chao",
+    "Yang, Mingdong"
+   ],
+   "arxiv": "2605.03431",
+   "evidence": {
+    "step": "sweep",
+    "match": "exact_title",
+    "oa": "https://openalex.org/W7160411784",
+    "appointment": {
+     "listing": 2026
+    },
+    "basis": "openalex_authorship",
+    "school_via": [
+     "University of Electronic Science and Technology of China",
+     "text: School of Computer Science and Engineering , UESTC"
+    ],
+    "institutions": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "raw_affiliations": [
+     "School of Computer Science and Engineering , UESTC"
+    ],
+    "openalex_work": {
+     "id": "https://openalex.org/W7160411784",
+     "authorships": [
+      {
+       "raw_author_name": "Xu, Chao",
+       "author": {
+        "id": "https://openalex.org/A5135432321"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , UESTC"
+       ]
+      },
+      {
+       "raw_author_name": "Yang, Mingdong",
+       "author": {
+        "id": "https://openalex.org/A5135477622"
+       },
+       "institutions": [
+        {
+         "id": "https://openalex.org/I150229711",
+         "display_name": "University of Electronic Science and Technology of China",
+         "lineage": [
+          "https://openalex.org/I150229711"
+         ]
+        }
+       ],
+       "raw_affiliation_strings": [
+        "School of Computer Science and Engineering , UESTC"
+       ]
+      }
+     ]
+    },
+    "labpage": {
+     "url": "https://chaoxu.prof/#publications",
+     "capture_url": null,
+     "sha256": "1d7d587d7700e9392b6e499b7a9794441e4f7f9980e1bcd1602f1969ab497467",
+     "quote": "An Optimal Algorithm for Cardinality-Constrained Diameter Partitioning Chao Xu Mingdong Yang · arXiv:2605.03431",
+     "listed_title": "An Optimal Algorithm for Cardinality-Constrained Diameter Partitioning",
+     "listed_year": 2026
+    }
+   },
+   "rule": "LP-PAP-01",
+   "audit_key": "c154e6848ceeaf6f"
+  }
+ ]
+}
