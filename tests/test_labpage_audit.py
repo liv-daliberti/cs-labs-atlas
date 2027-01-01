@@ -303,6 +303,9 @@ def test_season_ranges_and_institution_listings():
     (dict(title='Implementation science for software engineering (keynote)', doi='10.1145/3238147.3264581'), 'talk_or_abstract_title'),
     (dict(title='Machine Learning Informed Decision-Making', doi='10.5465/ambpp.2021.264'), 'meeting_abstract:doi'),
     (dict(title='How Representative Are Web Crawlers', doi='10.5281/zenodo.22683521'), 'repository_record'),
+    (dict(title='Resistome patterns associated with vancomycin non-susceptibility in clinical Clostridioides difficile isolates',
+          doi='10.1093/ofid/ofad500.1787'), 'meeting_abstract:doi'),
+    (dict(title='A regular Open Forum Infectious Diseases article', doi='10.1093/ofid/ofad123'), None),
     (dict(title='Extreme Parkour with Legged Robots', doi='10.48550/arxiv.2309.14341'), None),
 ])
 def test_recovered_rows_that_are_not_papers(row, want):

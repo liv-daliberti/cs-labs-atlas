@@ -5062,7 +5062,7 @@ def apply_paper_metadata_reviews(rows, reviews, pages):
 REPOSITORY_DOI = re.compile(r'^10\.5281/zenodo\.|^10\.6084/m9\.figshare|^10\.17605/osf\.io|^10\.5061/dryad')
 ABSTRACT_CODE_TITLE = re.compile(r'^(?:[A-Z]{1,2}\d{1,3}(?:\.\d+)*\.|(?!(?:19|20)\d\d\s)\d{3,4})\s+\S')  # '0689 Automated ...', 'S72. FUNCTIONAL ...': a meeting abstract's number
 TALK_TITLE = re.compile(r'\((?:keynote|invited talk|invited|tutorial|panel|talk|abstract|poster|extended abstract)\)\s*$|^keynote\s*:', re.I)
-AOM_ABSTRACT_DOI = re.compile(r'^10\.5465/ambpp\.|^10\.5194/egusphere-egu|^10\.1093/schbul/sb[a-z]+\d+\.\d+|^10\.1093/sleep/zs[a-z]+\d+\.\d+')  # meeting abstracts (R-PAP-19): Academy of Management Proceedings, EGU General Assembly (egusphere-egu), Schizophrenia Bulletin supplements (EPFL round 1)
+AOM_ABSTRACT_DOI = re.compile(r'^10\.5465/ambpp\.|^10\.5194/egusphere-egu|^10\.1093/schbul/sb[a-z]+\d+\.\d+|^10\.1093/sleep/zs[a-z]+\d+\.\d+|^10\.1093/ofid/of[a-z]{2}\d+\.\d+')  # meeting abstracts (R-PAP-19): Academy of Management Proceedings, EGU General Assembly (egusphere-egu), Schizophrenia Bulletin supplements (EPFL round 1), Open Forum Infectious Diseases IDWeek supplements (Rice round 1; articles are ofad123, abstracts ofad500.1787)
 
 
 def addition_not_a_paper(row):
