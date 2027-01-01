@@ -1,9 +1,9 @@
 {
  "school": "northwestern",
- "decided_at": "2026-12-28",
+ "decided_at": "2027-01-01",
  "bar": "docs/LAB-PAGES.md, acceptance bar",
  "additions_file": "hierarchy/northwestern/reviewed/labpage-additions.json",
- "additions_sha256": "36cbb7ffa8582fd1de54881a82e8be5898dfa48d797e4cf5e689cb409e8fcb05",
+ "additions_sha256": "25191c7a7b23993f3b9fb644b72379797328fc1f445d5f03dfdc7cc1ef812095",
  "students": {
   "accepted": true,
   "round": 1,
@@ -15,17 +15,27 @@
   "counts": {
    "proposed": 13
   },
-  "note": "all 13 proposed students judged from the stored pages: each on the named PI lab page; recorded roles and years supported"
+  "note": "all 13 proposed students judged from the stored pages: each on the named PI lab page; recorded roles and years supported",
+  "restamped_from": {
+   "sha256": "36cbb7ffa8582fd1de54881a82e8be5898dfa48d797e4cf5e689cb409e8fcb05",
+   "generated_at": null,
+   "removed": 0,
+   "reason": "rows removed by existing rules on regeneration (appointment periods R-PAP-01/03, strict current rule); no row added or changed"
+  }
  },
  "papers": {
   "accepted": true,
-  "round": 1,
-  "sampled": 0,
+  "round": 2,
+  "sampled": 20,
+  "seed": 777067828,
   "errors": 0,
+  "doubtful_count": 0,
+  "score": 0.0,
   "counts": {
-   "proposed": 0
+   "proposed": 57
   },
-  "reviewer": "claude-s3-all-1219-reviewer-northwestern",
-  "note": "no lab-page paper additions: the papers section of labpage-additions.json is empty, so nothing is wired and there is nothing to sample"
- }
+  "reviewer": "claude-s3-all-1219-lppapers-northwestern-r2",
+  "note": "20 of 57 proposed after the OpenAlex-reset recovery: 20 ok, score 0 <= 1"
+ },
+ "additions_generated_at": "2027-01-01T04:43:54+00:00"
 }
