@@ -349,6 +349,14 @@ def _given_compat(a, b):
     return NICKNAMES.get(a) == b or NICKNAMES.get(b) == a
 
 
+GENERATIONAL_SUFFIXES = ('jr', 'sr', 'ii', 'iii', 'iv')
+
+
+def _without_suffix(tokens):
+    """'Alfred Krister Ulvog IV' and 'Alfred Krister Ulvog' are one person: a trailing generational suffix is not a surname."""
+    return tokens[:-1] if len(tokens) > 2 and tokens[-1] in GENERATIONAL_SUFFIXES else tokens
+
+
 def name_match(a, b):
     """The same person under spelling variants: equal token sets; or equal last token and compatible first (equal, an initial, a longer-name prefix, one edit apart, a common nickname);
     hyphen/space-insensitive equal given names (Jee-weon / Jeeweon); a shorter name whose tokens all occur in a longer one with the same last token (Ozge Akmandor / Ayten Ozge Akmandor);
@@ -356,7 +364,7 @@ def name_match(a, b):
     ha, hb = _han_name(a), _han_name(b)
     if ha and hb and ha != hb:
         return False
-    ta, tb = name_tokens(a), name_tokens(b)
+    ta, tb = _without_suffix(name_tokens(a)), _without_suffix(name_tokens(b))
     if len(ta) < 2 or len(tb) < 2:
         if ha and hb:
             return ha == hb

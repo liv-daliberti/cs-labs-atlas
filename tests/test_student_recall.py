@@ -1456,3 +1456,10 @@ def test_capture_honours_block_rows_of_the_school_stores_and_their_wayback_copie
     with pytest.raises(SystemExit):   # an unblocked host is requested (404 here)
         R.capture('u', 'PI00', 'https://open.example/p', store=c, sleep=lambda s: None)
     assert calls == ['https://open.example/p']
+
+
+def test_generational_suffix_does_not_break_a_name_match():
+    assert R.name_match('Alfred Krister Ulvog IV', 'Alfred Krister Ulvog')
+    assert R.name_match('John Smith Jr.', 'John Smith')
+    assert not R.name_match('John Smith Jr.', 'Jane Smith')
+    assert not R.name_match('Iv Smith', 'John Smith')
