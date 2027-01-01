@@ -1,0 +1,4165 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "rutgers",
+ "drawn_at": "2027-01-01T09:05:45Z",
+ "drawn_by": "",
+ "seed": 3411545210,
+ "binds": {
+  "students.json": "6cc8e27e40aea71783208707aac73b99485f354a01c7ece3f98e6587d1df891e",
+  "pis.json#stage6": "32616ca6e88ff33213c66037cca30997feccbb5d048dbca27b4c316062d803b9"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 28,
+  "1-2": 15,
+  "3+": 83
+ },
+ "picked": {
+  "0": 10,
+  "1-2": 10,
+  "3+": 10
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Christopher Scarvelis",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/christopher-scarvelis",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "REVIEWER: official CS profile names nobody; own site cscarv.github.io (stored) only recruits students for Fall 2027; scarvelis.github.io is a stored 404."
+  },
+  {
+   "pi": "Jalaj Upadhyay",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-jalaj-upadhyay.pdf",
+    "sha256": "4c7f03384b75e846d1417cda3b099834989c1e9b0bcc78fe9a99736e84e71655",
+    "quote": "Sharvani Nithin Tamaskar. (Master thesis)",
+    "fetched_at": "2027-01-01T04:11:28"
+   },
+   "listed": [
+    {
+     "name": "Sharvani Nithin Tamaskar",
+     "role": "Master thesis",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ]
+    },
+    {
+     "name": "Isha Vora",
+     "role": "Undergraduate thesis",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ]
+    }
+   ],
+   "notes": "Business-school CV, STUDENTS ADVISED section. Personal site (home, phd, research, collaborators) has no member list."
+  },
+  {
+   "pi": "John K-J. Li",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Stored BME profile pages (three addresses): says he advised many students but names none and links no lab page or CV."
+  },
+  {
+   "pi": "Konstantin Mischaikow",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Stored homepage sites.math.rutgers.edu/~mischaik (no student list; CV link is on closed math.rutgers.edu, not stored). chomp.rutgers.edu/People.html is a shared project team page of faculty collaborators, no students."
+  },
+  {
+   "pi": "Michael E. Saks",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Stored homepage sites.math.rutgers.edu/~saks and inquiries.html: no student list and no CV link."
+  },
+  {
+   "pi": "Mohsen A. Jafari",
+   "stratum": "0",
+   "candidate_urls": [],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "REVIEWER: the ise.rutgers.edu profile has stored 200 copies (2026-12-04): it counts the theses he advised and names nobody. His lab LESS: stored archived home and faculty pages link 'Current PhD Students' and 'Past Graduates', which are not stored; less.rutgers.edu is closed."
+  },
+  {
+   "pi": "Tawfiq Ammari",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://sites.comminfo.rutgers.edu/tammari",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://sites.comminfo.rutgers.edu/tammari/pubs/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://catalogs.rutgers.edu/generated/sci_2325/pg149.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Own site (home, research, publications), SC&I profile and CV: no student list. Shared Behavioral Informatics lab page names faculty only; behavioralinformatics.org is an expired domain. Stored http CV link on the site is a refused redirect."
+  },
+  {
+   "pi": "Xiaowei Jia",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/xiaowei-jia",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+    "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+    "quote": "PHD STUDENTS SUPERVISED at the University of Pittsburgh",
+    "fetched_at": "2027-01-01T04:19:42"
+   },
+   "listed": [
+    {
+     "name": "Xiaoting Li",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yue Wan",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Can Zheng",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Nasrin Kalanat",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Shiyuan Luo",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yingda Fan",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Qi Cheng",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yiming Sun",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Chonghao Qiu",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Rongchao Dong",
+     "role": "PHD STUDENT",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Erhu He",
+     "role": "PHD STUDENT",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Shengyu Chen",
+     "role": "PHD STUDENT",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Runlong Yu",
+     "role": "POST-DOC",
+     "section": "alumni",
+     "years": [
+      2023,
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Bangyan Li",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Bangyan Li (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    },
+    {
+     "name": "Fengyi Gao",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Fengyi Gao (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    },
+    {
+     "name": "Haonan Duan",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Haonan Duan (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    },
+    {
+     "name": "Declan Kutscher",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Declan Kutscher (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    },
+    {
+     "name": "Adarsha Ruwali",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Adarsha Ruwali (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    },
+    {
+     "name": "Hongtao Wang",
+     "role": "MASTERS & UNDERGRADUATE STUDENT",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sites.pitt.edu/~xiaowei/CV_XiaoweiJia_2025.pdf",
+      "sha256": "7ae2c74974c2d5b4ffc188fd7ccf10444871f2bd4614373032f1d00cea95ce5b",
+      "quote": "• Hongtao Wang (University of Pittsburgh)",
+      "school": "University of Pittsburgh"
+     }
+    }
+   ],
+   "notes": "No Rutgers member list; CS profile links no site. Used the CV on his stored Pitt homepage (found in the school capture store). All students are under headings \"at the University of Pittsburgh\"; PhD lines do not print the school on the same line, so they carry no proof. No page states his Rutgers start year. Committee memberships not listed."
+  },
+  {
+   "pi": "Ying Hung",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://www.yinghung.info/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://statistics.rutgers.edu/people-pages/faculty/people/397-ying-hung",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "yinghung.info home and biography and the statistics profile list no students. The linked CV is on Google Drive (viewer has no text); the download answered a 303 to drive.usercontent.google.com, not followed. REVIEWER: Ruobin Gong's CV prints 'Jiazhao Zhang (’23, Advisor: Ying Hung)', a colleague's own list, not used (same rule as Luo and Guo)."
+  },
+  {
+   "pi": "Zhiqiang Tan",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://statweb.rutgers.edu/ztan",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://statistics.rutgers.edu/people-pages/faculty/people/383-zhiqiang-tan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "Own homepage statweb.rutgers.edu/ztan is a closed address (stored answer is only a 301); statistics profile lists no students. REVIEWER: a stored April 2026 Wayback copy of the homepage was read and lists no students; the live address redirects (not followed)."
+  },
+  {
+   "pi": "Aarushi Goel",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://aarushigoel.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/aarushi-goel",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://aarushigoel.github.io/",
+    "sha256": "ddca079ab7bda123d7dee76b4f868c2b9077509cae81b0fa6c51676385f85e4e",
+    "quote": "Yuange Li (at Rutgers)",
+    "fetched_at": "2027-01-01T01:09:13"
+   },
+   "listed": [
+    {
+     "name": "Yuange Li",
+     "role": "Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Satvinder Singh",
+     "role": "Students",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://aarushigoel.github.io/",
+      "sha256": "ddca079ab7bda123d7dee76b4f868c2b9077509cae81b0fa6c51676385f85e4e",
+      "quote": "Satvinder Singh (co-advised at Purdue)",
+      "school": "Purdue"
+     }
+    }
+   ],
+   "notes": "Homepage \"Students\" section."
+  },
+  {
+   "pi": "Akash Sengupta",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/view/akash-k-sengupta/students",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/akash-sengupta",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/view/akash-k-sengupta/students",
+    "sha256": "7c002e8601fa973f7f0899ad16f1083de1e3293d5118d99dbc31ed96d4ed7d3a",
+    "quote": "Kyle Fenimore (Fall 2026 - Present)",
+    "fetched_at": "2027-01-01T01:09:26"
+   },
+   "listed": [
+    {
+     "name": "Kyle Fenimore",
+     "role": "Graduate students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Thejas Sajith",
+     "role": "Graduate students",
+     "section": "current",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "name": "Shreyas Sahoo",
+     "role": "Undergraduate students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "notes": "Students page. Thejas Sajith is printed with a future start (Fall 2027); kept as printed."
+  },
+  {
+   "pi": "Amelie Marian",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://yongfeng.me/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/amelie-marian",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://wordpress.cs.rutgers.edu/amelie-marian-cs-rutgers-edu/wp-content/uploads/sites/50/2025/12/Curriculum_Vitae_Amelie_Oct25.pdf",
+    "sha256": "be29c9542a8dd1885cd984740b9c96f087298bc0e55f454cec8c61b7a84dd175",
+    "quote": "Current Ph.D. Advisees",
+    "fetched_at": "2027-01-01T04:13:43"
+   },
+   "listed": [
+    {
+     "name": "Dog̃a Diren",
+     "role": "Ph.D. Advisee",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Cory Margarucci",
+     "role": "Ph.D. Advisee",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Daniel Ojeda",
+     "role": "Ph.D. Advisee",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Abraham (Yehuda) Gale",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Varvara Kalokyri",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Shuchang Liu",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Daniela Vianna",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Minji Wu",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Gayatree Ganu",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Wei Wang",
+     "role": "Ph.D. Advisee",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    }
+   ],
+   "notes": "CV linked from her pages (Oct 2025), Student Advising section. Defense-committee names not listed. Profile link www.cs.rutgers.edu/~amelie/ is on a closed host."
+  },
+  {
+   "pi": "Badri Nath",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.rutgers.edu/~sn624/srinivas-narayana.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/badri-nath",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "page": {
+    "url": "https://www.winlab.rutgers.edu/alumni/",
+    "sha256": "fec04afbc8f36166739adaa64a585fec80d717b6680283eea1c44953d76eaf57",
+    "quote": "Advisor(s): Professors Badri Nath and Yanyong Zhang",
+    "fetched_at": "2026-12-31T22:50:11"
+   },
+   "listed": [
+    {
+     "name": "Jaewon Kang",
+     "role": "Ph.D.",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    }
+   ],
+   "notes": "REVIEWER: replaced Srinivas Narayana's CV (a colleague's own list, not Nath's and not a shared roster; it prints Bhavana Vannarth Shobhana as co-advised with Nath). WINLAB's shared alumni list prints the adviser per person (campaign addendum); its one Nath entry is a 2007 defence. Nath's homepage lists no students; a 2013 archived undergraduate testimonials page of his (closed host) was read and not used."
+  },
+  {
+   "pi": "Benjamin Melamed",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-ben-melamed.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-ben-melamed.pdf",
+    "sha256": "5316f6bb82650eec4955340a99d7d04a814a4807e298fe66a2d08e90640d87c0",
+    "quote": "GRADUATE AND POSTDOCTORAL STUDENTS",
+    "fetched_at": "2027-01-01T01:10:44"
+   },
+   "listed": [
+    {
+     "name": "Aichih Chang",
+     "role": "PhD thesis advisor",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jose Benedicto B. Duhaylongsod",
+     "role": "Master’s thesis advisor",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Junmin Shi",
+     "role": "PhD thesis advisor",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Xiang Zhao",
+     "role": "PhD thesis advisor",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Yihong Fan",
+     "role": "PhD thesis advisor",
+     "section": "alumni",
+     "years": [
+      2008
+     ]
+    },
+    {
+     "name": "Shuo Pan",
+     "role": "PhD thesis advisor",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Santokh Singh",
+     "role": "postdoc supervisor",
+     "section": "alumni",
+     "years": [
+      1998,
+      2000
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Business-school CV."
+  },
+  {
+   "pi": "David Pennock",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://hnick2021.github.io/Qishen_CV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://hnick2021.github.io",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sci.rutgers.edu/sites/default/files/2025-08/SINGH_CV_Sep_2024_Web.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/david-pennock",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+    "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+    "quote": "Students Managed or co-Managed",
+    "fetched_at": "2027-01-01T04:15:32"
+   },
+   "listed": [
+    {
+     "name": "Arpita Ghosh",
+     "role": "Scientists Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Mohammad Mahdian",
+     "role": "Scientists Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Daniel Reeves",
+     "role": "Scientists Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Michael Schwarz",
+     "role": "Scientists Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ruggiero Cavallo",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "David Rothschild",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yiling Chen",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tracy Mullen",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dmitry Pavlov",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Sarah Bird",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ceren Budak",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tzu-Kuo Huang",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Thomas Pajor",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Amit Sharma",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Vasilis Syrgkanis",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Akshay Krishnamurthy",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ashton Anderson",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Raf Frongillo",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Andrew Mao",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Etan Green",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hussam Abu-Libdeh",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Solon Barocas",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Haipeng Luo",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Furong Huang",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Chicheng Zhang",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dean Knox",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "James Wright",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jia Liu",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junchen Jiang",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ming Yin",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Nan Jiang",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Steven Wu",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Timnit Gebru",
+     "role": "Postdocs Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dan Cosley",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Dan Cosley, University of Minnesota.",
+      "school": "University of Minnesota"
+     }
+    },
+    {
+     "name": "Rachel Cummings",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Rachel Cummings, Caltech.",
+      "school": "Caltech"
+     }
+    },
+    {
+     "name": "Varsha Dani",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Varsha Dani, University of Chicago.",
+      "school": "University of Chicago"
+     }
+    },
+    {
+     "name": "Kushal Davé",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Kushal Davé, Yale University.",
+      "school": "Yale University"
+     }
+    },
+    {
+     "name": "Sandip Debnath",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Sandip Debnath, Pennsylvania State University.",
+      "school": "Pennsylvania State University"
+     }
+    },
+    {
+     "name": "Quang Duong",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Quang Duong, University of Michigan.",
+      "school": "University of Michigan"
+     }
+    },
+    {
+     "name": "Jane Feng",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Jane Feng, Pennsylvania State University.",
+      "school": "Pennsylvania State University"
+     }
+    },
+    {
+     "name": "Rupert Freeman",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Rupert Freeman, Duke University.",
+      "school": "Duke University"
+     }
+    },
+    {
+     "name": "Alice Gao",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Alice Gao, Harvard University.",
+      "school": "Harvard University"
+     }
+    },
+    {
+     "name": "Eric Glover",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Eric Glover, University of Michigan.",
+      "school": "University of Michigan"
+     }
+    },
+    {
+     "name": "Mingyu Guo",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Mingyu Guo, Duke University.",
+      "school": "Duke University"
+     }
+    },
+    {
+     "name": "Hoda Heidari",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Hoda Heidari, University of Pennsylvania.",
+      "school": "University of Pennsylvania"
+     }
+    },
+    {
+     "name": "Anson Kahng",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Anson Kahng, Carnegie Mellon University.",
+      "school": "Carnegie Mellon University"
+     }
+    },
+    {
+     "name": "Alexy Khrabrov",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Alexy Khrabrov, University of Pennsylvania.",
+      "school": "University of Pennsylvania"
+     }
+    },
+    {
+     "name": "Sébatien Lahaie",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Sébatien Lahaie, Harvard University.",
+      "school": "Harvard University"
+     }
+    },
+    {
+     "name": "Shyong Lam",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Shyong Lam, University of Minnesota.",
+      "school": "University of Minnesota"
+     }
+    },
+    {
+     "name": "Nicolas Lambert",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Nicolas Lambert, Stanford.",
+      "school": "Stanford"
+     }
+    },
+    {
+     "name": "Seung-Taek Park",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Seung-Taek Park, Pennsylvania State University.",
+      "school": "Pennsylvania State University"
+     }
+    },
+    {
+     "name": "Alexandrin Popescul",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Alexandrin Popescul, University of Pennsylvania.",
+      "school": "University of Pennsylvania"
+     }
+    },
+    {
+     "name": "Rahul Sami",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Rahul Sami, Yale University.",
+      "school": "Yale University"
+     }
+    },
+    {
+     "name": "Rodrigo Lopes Cançado Fonseca",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Rodrigo Lopes Cançado Fonseca, U. Federal de Minas Gerais.",
+      "school": "U. Federal de Minas Gerais"
+     }
+    },
+    {
+     "name": "Finn Årup Nielsen",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Finn Årup Nielsen, Technical University of Denmark.",
+      "school": "Technical University of Denmark"
+     }
+    },
+    {
+     "name": "Chara Podimata",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Chara Podimata, Harvard University.",
+      "school": "Harvard University"
+     }
+    },
+    {
+     "name": "Paat Rusmevichientong",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Paat Rusmevichientong, Stanford University.",
+      "school": "Stanford University"
+     }
+    },
+    {
+     "name": "Sumit Sanghai",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Sumit Sanghai, University of Washington.",
+      "school": "University of Washington"
+     }
+    },
+    {
+     "name": "Nisarg Shah",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Nisarg Shah, Carnegie Mellon University.",
+      "school": "Carnegie Mellon University"
+     }
+    },
+    {
+     "name": "Secil Ugurel",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Secil Ugurel, Pennsylvania State University.",
+      "school": "Pennsylvania State University"
+     }
+    },
+    {
+     "name": "Jenn Wortman Vaughan",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Jenn Wortman Vaughan, University of Pennsylvania.",
+      "school": "University of Pennsylvania"
+     }
+    },
+    {
+     "name": "Elaine Wah",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Elaine Wah, University of Michigan.",
+      "school": "University of Michigan"
+     }
+    },
+    {
+     "name": "Xintong Wang",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "2020 Dissertation Committee, Xintong Wang, University of Michigan.",
+      "school": "University of Michigan"
+     }
+    },
+    {
+     "name": "Lirong Xia",
+     "role": "Students Managed or co-Managed",
+     "section": "alumni",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://dpennock.com/david-pennock-cv-web.pdf",
+      "sha256": "ab68f33c2e793bfd506d06757a757af3a0bdf6345c2377628202d44087175837",
+      "quote": "Lirong Xia, Duke University.",
+      "school": "Duke University"
+     }
+    }
+   ],
+   "notes": "CV embedded by his homepage dpennock.com. Management lists from his industry years; every student line prints another university. Rupert Freeman, Seung-Taek Park and Sébatien Lahaie (also under postdocs/scientists) listed once, as students."
+  },
+  {
+   "pi": "Feng Luo",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20251211095847id_/https://sites.rutgers.edu/jie-gao/resources/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sites.rutgers.edu/jie-gao/resources/",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "REVIEWER: his stored homepage and personal page list no students (CV is on closed math.rutgers.edu, not stored). The page used by the filler was Jie Gao's own student list (prints Kevin Lu as co-advised with Luo), a colleague's list, not Luo's and not a shared roster."
+  },
+  {
+   "pi": "Guosong Yang",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://guosong-yang.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://guosong-yang.github.io/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://catalogs.rutgers.edu/generated/nb-ug_2425/pg1266.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": null,
+   "listed": [],
+   "notes": "Homepage, publications, CV and ECE profile have no student list. A homepage NEWS line (not a member list) congratulates \"my Ph.D. students Mahmoud Zamani and Zhenghao Li\" (CDC 2026)."
+  },
+  {
+   "pi": "Rebecca Reynolds",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://sci.rutgers.edu/sites/default/files/CV_Rebecca_Reynolds_Feb24.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://catalogs.rutgers.edu/generated/sci_2325/pg149.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sci.rutgers.edu/sites/default/files/CV_Rebecca_Reynolds_Feb24.pdf",
+    "sha256": "4a7d0fa8b8f7003e3cecfeb1a2a29ec39d8955318ef7625580d7cc76b1fbd2ba",
+    "quote": "Bruce Duboff, SC&I, (Ph.D. complete, Advisor",
+    "fetched_at": "2027-01-01T04:19:40"
+   },
+   "listed": [
+    {
+     "name": "Veronica Armour",
+     "role": "SC&I doctoral student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Neil Grimes",
+     "role": "SC&I doctoral student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Bruce Duboff",
+     "role": "Ph.D. complete, Advisor",
+     "section": "alumni",
+     "years": []
+    }
+   ],
+   "notes": "CV (Feb 2024) linked from the SC&I profile; only entries marked Advisor are listed, committee-member entries are not supervision. Personal site rebeccabreynolds.com did not load."
+  },
+  {
+   "pi": "Weihong Grace Guo",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.ise.rutgers.edu/weihong-guo#main-content-basic",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20240818024529id_/https://sites.google.com/view/mkjeong-rutgers",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": null,
+   "listed": [],
+   "notes": "REVIEWER: own page ise.rutgers.edu/weihong-guo answered 403 (stored); its Wayback copy is not used (D-0221). The page used by the filler was Myong K. Jeong's own thesis list (prints Lui Song as co-advised with Guo), a colleague's list, not Guo's and not a shared roster."
+  },
+  {
+   "pi": "Anand D. Sarwate",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://adsarwate.github.io",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://adsarwate.github.io/group/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://adsarwate.github.io/publications/",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20240913154339id_/https://adsarwate.github.io/group/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://catalogs.rutgers.edu/generated/nb-ug_2425/pg1266.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://adsarwate.github.io/group/",
+    "sha256": "79adfca084c391446824e06ad955b6fb5a4748c08f5fe605b69a778a4a7834fa",
+    "quote": "Current and past group members",
+    "fetched_at": "2027-01-01T01:17:43"
+   },
+   "listed": [
+    {
+     "name": "Srinigha Anbu",
+     "role": "MS",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sinjini Banerjee",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xin Li",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Nitya Sathyavageeswaran",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yu Wu",
+     "role": "PhD",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ye Tao",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Daniel Bittner",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jeffrey Isaacs",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Sijie Xiong",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Soo Min Kwon",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mohsen Rajabpour",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Konstantinos Nikolakakis",
+     "role": "MS/PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Mohsen Ghassemi",
+     "role": "MS/PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Hafiz Imtiaz",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Liyang Xie",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Jafar Mohammadi",
+     "role": "Postdoc",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Simón Oya Díez",
+     "role": "Past Visiting Graduate Students and Interns",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Praneeth Damarla",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hasan Abdulrahman",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Madhav Subramaniyam",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Joshua Menezes",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Akshar Vedantham",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kirthana Ram",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Varun Kota",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Irina Mukhametzhanova",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ]
+    },
+    {
+     "name": "Haider Abdelrahman",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yunhyuk Chang",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Nicholas DiGirolamo",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Lakshya Gour",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Nicole Le",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Tanushree Mehta",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Ava Ostrom",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Victoria Parizot",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Jose Hoyos Sanchez",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Shreya Venugopal",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Cheng-Hao “Harry” Fu",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Ashley Hart",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Ken Erickson",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Zhenyuan (Desmond) Liu",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Yuxiao Qu",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jordan Troutman",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Michael Yang",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Priyanka Mohandas",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Anushka Desai",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ]
+    },
+    {
+     "name": "Kevin Sun",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2015,
+      2017
+     ]
+    },
+    {
+     "name": "Harshat Kumar",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Dean Coco",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Gautam Ramasubramanian",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Vanessa Putnam",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Zexi Song",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Joseph Azzolini",
+     "role": "Past Undergraduate Students",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    }
+   ],
+   "notes": "Group page. Interns from other universities were summer interns with him (visiting students are members), so not excluded. Soo Min Kwon also appears as an undergraduate researcher; listed once."
+  },
+  {
+   "pi": "Andrzej Ruszczyński",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-andrzej-ruszczynski.pdf",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.business.rutgers.edu/sites/default/files/documents/faculty/cv-andrzej-ruszczynski.pdf",
+    "sha256": "822496ce0415b9f863fe1afdca8f1cd32327806c9a95732d113bc42e91f5507f",
+    "quote": "Supervision of doctoral students",
+    "fetched_at": "2027-01-01T04:17:57"
+   },
+   "listed": [
+    {
+     "name": "Wojciech Syski",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      1982
+     ]
+    },
+    {
+     "name": "Pham Trong Quat",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      1886
+     ]
+    },
+    {
+     "name": "Jacek Gondzio",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      1991
+     ]
+    },
+    {
+     "name": "Artur Swietanowski",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Patrizia Beraldi",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "Concetta de Paolo",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Miguel Leje- une",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2004
+     ]
+    },
+    {
+     "name": "Nilay Noyan",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Naomi Miller",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Sungyong Choi",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2009
+     ]
+    },
+    {
+     "name": "Ricardo Collado",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Andrey Lizyayev",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Özlem Çavus",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2012
+     ]
+    },
+    {
+     "name": "Tsvetan Asamov",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Minh Pham",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2013
+     ]
+    },
+    {
+     "name": "Sitki Gülten",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2014
+     ]
+    },
+    {
+     "name": "Yu Du",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Jianing Yao",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Curtis McGinity",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Jingnan Fan",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Ruofan Yan",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Kaicheng Wu",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Ümit Köse",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Landi Zhu",
+     "role": "doctoral student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tiangang Zhang",
+     "role": "doctoral student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhengqi Lin",
+     "role": "doctoral student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shangzhe Yang",
+     "role": "doctoral student",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Business-school CV (homepage rusz.rutgers.edu lists none). \"1886\" is printed so (typo); the lines break inside \"Lejeune\"."
+  },
+  {
+   "pi": "Chengzhi Mao",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20251201023718id_/https://chengzhi-mao.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://chengzhi-mao.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/chengzhi-mao",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://chengzhi-mao.github.io/",
+    "sha256": "df8f75d784d5e1d28b70955eef8b7d7ba577c04c8413c009d087e8a0162c22ec",
+    "quote": "Yang Li — PhD Student Yuan Qing — PhD Student",
+    "fetched_at": "2027-01-01T01:18:02"
+   },
+   "listed": [
+    {
+     "name": "Yang Li",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yuan Qing",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yibin Wang",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zirui Zhang",
+     "role": "PhD Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shilong Xiang",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xinyan Gao",
+     "role": "Research Assistant",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "Homepage \"Students\" section; research assistants are printed under Students, not excluded."
+  },
+  {
+   "pi": "Desheng Zhang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20240715114513id_/https://people.cs.rutgers.edu/~dz220/Group.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://people.cs.rutgers.edu/~dz220/DeshengZhangCV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/desheng-zhang",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.rutgers.edu/~dz220/Group.html",
+    "sha256": "d15fec523a95f1037c695936e0a4e5a20a224c1334ba87c0c90ff0452d75748d",
+    "quote": "Current Students",
+    "fetched_at": "2027-01-01T04:18:15"
+   },
+   "listed": [
+    {
+     "name": "Fan Zhang",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Shuxin Zhong",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Wenjun Lyu",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Guang Yang",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Zhiqing Hong",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Yuequn Zhang",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Zejun Xie",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jinquan Hang",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Xinyue Feng",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Haijun Wu",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Qinchen Yang",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Taichi Liu",
+     "role": "Ph.D. students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yu Yang",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Guang Wang",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Yi Ding",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2016,
+      2022
+     ]
+    },
+    {
+     "name": "Zhihan Fang",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2020
+     ]
+    },
+    {
+     "name": "Xiaoyang Xie",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Zhou Qin",
+     "role": "Former and Visiting Students",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ]
+    },
+    {
+     "name": "Chaozhang Huang",
+     "role": "Master Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Chaoji Zuo",
+     "role": "Master Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Ryhan Moghe",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Grace Chen",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Samuel Malnati",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "William Yubeaton",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Biyun Wu",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Swapneil Singh",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Annie Wang",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jinal Shah",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Maya Ravichandran",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Rahoul Patel",
+     "role": "Undergrad Students (REU)",
+     "section": "other",
+     "years": [
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Bliss Y Hu",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2019,
+      2020,
+      2021
+     ]
+    },
+    {
+     "name": "Boyang Fu",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Xingcheng Rong",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Yuefei Chen",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Tongle Yao",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Jiamin Gong",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Hersh Patel",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Kaitlin Taylor",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Jianyu Qiu",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jia You",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Tsunming Yu",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Dengpan Yuan",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Jiaxu Su",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Diana Navarro",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Xiaofa Lin",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Yao Yongle",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jiwei Chen",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Douglas J Rudolph",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Ishan Patel",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Lawrence Park",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    },
+    {
+     "name": "Olaolu Emmanuel",
+     "role": "Independent Study",
+     "section": "other",
+     "years": [
+      2017
+     ]
+    }
+   ],
+   "notes": "Group page plus CV (same host) for master and REU students; thesis-committee names not listed. Group page is partly stale: home page news says Shuxin Zhong joined HKUST (GZ). REVIEWER: added the 21 further names of CV section VII.2 Independent Study Course Instruction. 'Rahul Patel' there (F2020) is taken as the REU 'Rahoul Patel' already listed.",
+   "extra_pages": [
+    {
+     "url": "https://people.cs.rutgers.edu/~dz220/DeshengZhangCV.pdf",
+     "sha256": "453927dd234d2b7c34e6c7d62f08187171d785f1eb5ef6d4133438da590d6e23"
+    }
+   ]
+  },
+  {
+   "pi": "Linjun Zhang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://linjunz.github.io/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://linjunz.github.io/People.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://statistics.rutgers.edu/people-pages/faculty/people/546-linjun-zhang",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://linjunz.github.io/People.html",
+    "sha256": "5899e89fb347f954c72085fd48b7219b8ad63e852c4355d92ae3a6e6923f0286",
+    "quote": "Undergraduate & master’s research interns",
+    "fetched_at": "2027-01-01T04:18:34"
+   },
+   "listed": [
+    {
+     "name": "Xiangrui Kong",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tianze Wang",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zihan Dong",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ruoxuan Zhang",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhixian Zhang",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yukun Dong",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhiqiu Xia",
+     "role": "PhD students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhe Zhang",
+     "role": "PhD alumni",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Xiaotian Hou",
+     "role": "PhD alumni",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Ryumei Nakada",
+     "role": "PhD alumni",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yinpeng Cai",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Zhekun Shi",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Lujing Zhang",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Qichuan Yin",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Puheng Li",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Haotian Ye",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Yiping Wang",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Wenlong Ji",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Mengyue Liu",
+     "role": "research intern",
+     "section": "other",
+     "years": [
+      2020
+     ]
+    }
+   ],
+   "notes": "People page. Interns printed with Peking or Zhejiang University are research interns of his (visiting students are members), so not excluded; REVIEWER may judge. Tianze Wang also appears as a past intern; listed once."
+  },
+  {
+   "pi": "Minsung Kim",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/view/excelcs/team",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/minsung-kim",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/view/excelcs/team",
+    "sha256": "008bb01b84f56ea8151911cc85863ac72b347daa57741bc13c3c7a6da2d4a4a3",
+    "quote": "Team Member",
+    "fetched_at": "2027-01-01T04:18:42"
+   },
+   "listed": [
+    {
+     "name": "Saavan Patel",
+     "role": "Visiting Scholars",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Shuo Huang",
+     "role": "PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zeqiao Zhou",
+     "role": "PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Alexander Markley",
+     "role": "MS Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Amir Vince Zaman",
+     "role": "MS Students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Thomas Trieu",
+     "role": "MS Students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Andy Chang",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Aaron Wu",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "name": "Jerome Kanattu",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Karthik Mudakalli",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Kevin Wang",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Oskar Iwaniuk",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Sanjeev Harikrishnan",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yiming Huang",
+     "role": "Undergraduate Students",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Byungjun Kim",
+     "role": "Postdoc",
+     "section": "alumni",
+     "years": [
+      2025,
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Alex Varjabedian",
+     "role": "B.S.",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "notes": "Lab team page plus his homepage (same host), which prints \"Dr. Saavan Patel\" under Visiting Scholars. Kevin Wang (Northwestern CS) is a visiting student with the group, so not excluded. REVIEWER: added Aaron Wu (Spring 2027 -), on the homepage list only.",
+   "extra_pages": [
+    {
+     "url": "https://sites.google.com/view/minsungk/",
+     "sha256": "02e981d76b0ea6014833daf6def2bc37a5192f84ebcd53e4f75341a81d68cf1b"
+    }
+   ]
+  },
+  {
+   "pi": "Sharon Levy",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/sharon-levy",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+    "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+    "quote": "High School & Undergraduate Student Mentoring",
+    "fetched_at": "2027-01-01T04:18:56"
+   },
+   "listed": [
+    {
+     "name": "Fatima Jahara",
+     "role": "PhD Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Adel Khorramrouz",
+     "role": "PhD Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Noah Carver",
+     "role": "PhD Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Anushka Sidkar",
+     "role": "Rutgers Interdisciplinary Honors Thesis",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Hardhik Atchakala",
+     "role": "Rutgers Honors Project",
+     "section": "alumni",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ayush Gupta",
+     "role": "Rutgers Honors Project",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Kuleen Sasse",
+     "role": "JHU BS",
+     "section": "alumni",
+     "years": [
+      2023,
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Kuleen Sasse (JHU BS, 2023-2024)",
+      "school": "JHU"
+     }
+    },
+    {
+     "name": "Alex Mei",
+     "role": "UCSB BS/MS",
+     "section": "alumni",
+     "years": [
+      2022,
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Alex Mei (UCSB BS/MS, 2022-2023)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Anisha Kabir",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Anisha Kabir (UCSB BS, 2022, CRA Outstanding Undergraduate Researcher Award Honorable Men-",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "John Judge",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• John Judge (UCSB BS, 2022)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Matthew Ho",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Matthew Ho (UCSB BS, 2021-2022, Chancellor’s Award for Undergraduate Research, CRA Outstand-",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Justin Chang",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Justin Chang (UCSB BS, 2021-2022)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Aditya Sharma",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Aditya Sharma (UCSB BS, 2021-2022)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Nga Ngo",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Nga Ngo (UCSB BS, 2021-2022)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Kevin Mo",
+     "role": "Princeton BS",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Kevin Mo (Princeton BS, 2021)",
+      "school": "Princeton"
+     }
+    },
+    {
+     "name": "Aesha Parekh",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Aesha Parekh (UCSB BS, 2019-2021, Chancellor’s Award in Undergraduate Research, CRA Outstand-",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Lily Ou",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Lily Ou (UCSB BS, 2019-2021)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Samhita Honnavalli",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Samhita Honnavalli (UCSB BS, 2019-2021, CRA Outstanding Undergraduate Researcher Award Hon-",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Sophie Groenwold",
+     "role": "UCSB BS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Sophie Groenwold (UCSB BS, 2019-2021)",
+      "school": "UCSB"
+     }
+    },
+    {
+     "name": "Kai Nakamura",
+     "role": "High school/Caltech BS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Kai Nakamura (High school/Caltech BS, 2019-2022)",
+      "school": "Caltech"
+     }
+    },
+    {
+     "name": "Ksenia Zhizhimontova",
+     "role": "Cornell BS",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://sharonlevy.github.io/files/CV%20(12).pdf",
+      "sha256": "c68bc54078e513d6bf6d67d6c43aa3b9a3013c9f32c29ae3e00692dffd8d5710",
+      "quote": "• Ksenia Zhizhimontova (Cornell BS, 2019)",
+      "school": "Cornell"
+     }
+    }
+   ],
+   "notes": "CV. Earlier-school mentees print the other university on their own line (she joined Rutgers 9/2024)."
+  },
+  {
+   "pi": "Sheng Wei",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "http://eceweb1.rutgers.edu/~sw891/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "http://eceweb1.rutgers.edu/~sw891/publications.html",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20181221042823id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20200919163248id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://catalogs.rutgers.edu/generated/nb-ug_2425/pg1266.html",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+    "sha256": "2a58a871a5b3f889a45d78ba54108c417f603f8b687c6ae4b4edc8079ff5967b",
+    "quote": "Zichen Zhu (Rutgers ECE), sustainable video streaming systems",
+    "fetched_at": "2027-01-01T04:19:02"
+   },
+   "listed": [
+    {
+     "name": "Zichen Zhu",
+     "role": "PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ke Xia",
+     "role": "PhD Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhongze Tang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Mengmei Ye",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Xianglong Feng",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Akshay Gangal",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Nan Jiang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "2a58a871a5b3f889a45d78ba54108c417f603f8b687c6ae4b4edc8079ff5967b",
+      "quote": "- Nan Jiang (UNL CSE PhD, 2021, co-advised), now Lecturer at Zhejiang Sci-Tech University in China.",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Mehrdad Zaker Shahrak",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "2a58a871a5b3f889a45d78ba54108c417f603f8b687c6ae4b4edc8079ff5967b",
+      "quote": "- Mehrdad Zaker Shahrak (UNL CSE MS, 2016), PhD from ASU, and now Staff ML Scientist at Grainger.",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Umama Ahmed",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Steven Coulter",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jake Rodin",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Yiwen Zhou",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Zeyang Bao",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Jonathan Sherman",
+     "role": "MS Students",
+     "section": "other",
+     "years": [
+      2015,
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b",
+      "quote": "- Jonathan Sherman (UNL, Fall 2015-Fall 2017, co-advised with Prof. Witawas Srisa-an)",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Zecheng Li",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b",
+      "quote": "- Zecheng Li (Junior, UNL, started Fall 2016)",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Eric Tran",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b",
+      "quote": "- Eric Tran (Junior, UNL, started Summer 2017)",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Quavanti Hart",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b",
+      "quote": "- Quavanti Hart (Senior, Jackson State University, Summer 2017 through the UNL Summer Research Program)",
+      "school": "Jackson State University"
+     }
+    },
+    {
+     "name": "Endi Xu",
+     "role": "Undergraduate Students",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+      "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b",
+      "quote": "- Endi Xu (Undergrad, UNL, graduated May 2017, joined UCLA for graduate study in Fall 2017)",
+      "school": "UNL"
+     }
+    },
+    {
+     "name": "Laura Francisco",
+     "role": "High School Students",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "rotation_or_highschool"
+    }
+   ],
+   "notes": "Students page (live) plus the stored 2022-11-29 Wayback copy of the same page (imported from school-captures with capture --file, no request), which lists the undergraduate, high-school and UNL students the live page no longer shows. 2018/2020/2022/2024/2026 copies read: no further names.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20221129085644id_/http://eceweb1.rutgers.edu/~sw891/students.html",
+     "sha256": "6abff7f85a8bdbe83601a35dcf82e05b7547c4b6a66887091eedef934ebab09b"
+    }
+   ]
+  },
+  {
+   "pi": "Sudarsun Kannan",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://people.cs.rutgers.edu/~sk2113/rsrl.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://www.cs.rutgers.edu/people/professors/details/sudarsun-kannan",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://people.cs.rutgers.edu/~sk2113/rsrl.html",
+    "sha256": "67a93f9f619f9f114b574ecda69458d6abbe9daf75f448ea080a2ce12920047d",
+    "quote": "PhD Students",
+    "fetched_at": "2027-01-01T04:19:18"
+   },
+   "listed": [
+    {
+     "name": "David Domingo",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Jian Zhang",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Linfeng He",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Haoyu Li",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Devon Lewis",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Long Tran",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Minrui Tian",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Linjie Ma",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Abhilash Nambissan",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Sumanta Das",
+     "role": "Undergraduate",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yujie Ren",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018,
+      2023
+     ]
+    },
+    {
+     "name": "Krishnan Gosakan",
+     "role": "Visiting Researcher",
+     "section": "alumni",
+     "years": [
+      2021,
+      2023
+     ]
+    },
+    {
+     "name": "Shaleen Garg",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Sreeram Maddineni",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2019,
+      2020
+     ]
+    },
+    {
+     "name": "Jae Woo Joo",
+     "role": "MS",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ]
+    },
+    {
+     "name": "Avin Abraham",
+     "role": "BS",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kyle Stratton",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2019
+     ]
+    },
+    {
+     "name": "Benjamin Watkins",
+     "role": "BS",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Rohit Rao",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Aayush Agnihotri",
+     "role": "High School",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Laksh Kotain",
+     "role": "M.S. and Other Graduate Advisees",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Saumya Sachdev",
+     "role": "M.S. and Other Graduate Advisees",
+     "section": "other",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Atharva Patil",
+     "role": "Undergraduate Mentoring",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Daniel Elwell",
+     "role": "Undergraduate Mentoring",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Benjamin Wiggins",
+     "role": "Undergraduate Mentoring",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Paul John",
+     "role": "Undergraduate Mentoring",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Vaishnavi Mathena",
+     "role": "Undergraduate Mentoring",
+     "section": "other",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Tanvi Bhagwat",
+     "role": "BS Student",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Tanvi Bhagwat, BS Student at UW-Madison Summer 2018- Fall 2018",
+      "school": "UW-Madison"
+     }
+    },
+    {
+     "name": "Abigail Matthews",
+     "role": "BS Student",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Abigail Matthews, BS Student at UW-Madison Summer 2018- Fall 2018",
+      "school": "UW-Madison"
+     }
+    },
+    {
+     "name": "Tianyi Shan",
+     "role": "BS Student",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Tianyi Shan, BS Student at UW-Madison Summer 2018- Fall 2018",
+      "school": "UW-Madison"
+     }
+    },
+    {
+     "name": "Hakan Memisoglu",
+     "role": "Ph.D. Student",
+     "section": "other",
+     "years": [
+      2017,
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Hakan Memisoglu, Ph.D. Student at UW-Madison Fall 2017- Fall 2018",
+      "school": "UW-Madison"
+     }
+    },
+    {
+     "name": "Pradeep Fernando",
+     "role": "Ph.D. Student",
+     "section": "other",
+     "years": [
+      2015,
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Pradeep Fernando, Ph.D. Student at Georgia Tech Fall 2015- Fall 2018",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Thaleia-Dimitra Doudali",
+     "role": "Ph.D. Student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Thaleia-Dimitra Doudali, Ph.D. Student at Georgia Tech Spring 2016",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Andrea Hu",
+     "role": "BS Student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Andrea Hu, BS Student at Georgia Tech Spring 2016",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Albert",
+     "role": "BS Student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Albert, BS Student at Georgia Tech Spring 2016",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Nitish Bhatt",
+     "role": "MS Student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Nitish Bhatt, MS Student at Georgia Tech (now at VMWare) 2016",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Amaro Emmanuel",
+     "role": "MS Student",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Amaro Emmanuel, MS Student at Georgia Tech, (Ph.D. Student, U.C. Berkeley) Spring 2015",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Preethi Sreenivasan",
+     "role": "MS Student",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Preethi Sreenivasan, MS Student at Georgia Tech, (now at Amazon) Summer 2015",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Ravi Mangal",
+     "role": "Ph.D. Student",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Ravi Mangal, Ph.D. Student at Georgia Tech Spring 2011",
+      "school": "Georgia Tech"
+     }
+    },
+    {
+     "name": "Sasi Siddharth",
+     "role": "MS Student",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+      "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf",
+      "quote": "Sasi Siddharth, MS Student @ Georgia Tech, (now at HP) Spring 2011",
+      "school": "Georgia Tech"
+     }
+    }
+   ],
+   "notes": "Lab page plus CV June 2024 (same host) for years and further advisees; committee names not listed. CV spells Lingfeng He and Nambissan with a middle name.",
+   "extra_pages": [
+    {
+     "url": "https://people.cs.rutgers.edu/~sk2113/cv-kannan-June24-website.pdf",
+     "sha256": "aaac0ff7e8b4bebdbe3418ce923977f3bcec16c80c4a56a1f75ce892199faedf"
+    }
+   ]
+  },
+  {
+   "pi": "Vijayalakshmi Atluri",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sites.rutgers.edu/vijay-atluri/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://sites.rutgers.edu/vijay-atluri/publications/",
+     "source": "audit lab_page.pubs_page"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.rutgers.edu/vijay-atluri/stuents/",
+    "sha256": "4594162fa746a3ab3442ae742d630a7078b6f79f6e3da969af96c9c77f1f94e6",
+    "quote": "PhD Students",
+    "fetched_at": "2027-01-01T04:19:39"
+   },
+   "listed": [
+    {
+     "name": "Wei-Kuang Huang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "name": "Igg Adiwijaya",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2000
+     ]
+    },
+    {
+     "name": "June-Suh Cho",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2001
+     ]
+    },
+    {
+     "name": "Soon Ae Chun",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2003
+     ]
+    },
+    {
+     "name": "Li Qin",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Mahamoud Youseff Mohamed",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2005
+     ]
+    },
+    {
+     "name": "Ahmed Gomaa",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Songmei Yu",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Dihua Guo",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2006
+     ]
+    },
+    {
+     "name": "Vandana Janeja",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Janice Warner",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2007
+     ]
+    },
+    {
+     "name": "Qi Guo",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Heechang Shin",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2010
+     ]
+    },
+    {
+     "name": "Haibing Lu",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2011
+     ]
+    },
+    {
+     "name": "Emre Uzun",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2015
+     ]
+    },
+    {
+     "name": "Nazia Badar",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2016
+     ]
+    },
+    {
+     "name": "Sadhana Jha",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Ussama Yaqub",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "name": "Gunjan Batra",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "notes": "Students page. CV link (http) is a stored 301, not followed."
+  }
+ ],
+ "filled_by": "claude-s06-1228-filler-rutgers-r5",
+ "signoff": {
+  "reviewer": "claude-s06-1228-reviewer-rutgers-r5",
+  "date": "2027-01-01",
+  "note": "All 30 entries checked against stored pages. Changes: Badri Nath now read from the shared WINLAB alumni list (Jaewon Kang) instead of a colleague's CV; Feng Luo and Weihong Grace Guo now unverifiable (only a colleague's own list); Sheng Wei +11 names from the 2022 copy of the students page; Desheng Zhang +21 independent-study names from the CV; Minsung Kim +1 (Aaron Wu); notes of Jafari, Scarvelis, Tan, Ying Hung. Judgement left as filled: David Pennock stays readable (own CV, every student line prints another university; no date and no current section, no Rutgers student on it)."
+ },
+ "filled_date": "2027-01-01"
+}
