@@ -1,0 +1,5081 @@
+{
+ "schema": 1,
+ "scope_hold_schema": 1,
+ "school": "cuhksz",
+ "drawn_at": "2026-12-30T04:23:02Z",
+ "drawn_by": "",
+ "seed": 4011840575,
+ "binds": {
+  "students.json": "c9a966bba7845bbff5268ee8bf1b4e020094d0e77e2e00e6c302c3f64491d1cd",
+  "pis.json#stage6": "94b364317215ba635e6e2f50847bbfa006d9e41140b5181e66ff24ec2ec220bf"
+ },
+ "current_from_year": 2025,
+ "sizes": {
+  "0": 20,
+  "1-2": 8,
+  "3+": 48
+ },
+ "picked": {
+  "0": 11,
+  "1-2": 8,
+  "3+": 11
+ },
+ "how": "tools/student_recall.py draw: seeded stratified sample by recorded student rows (0 / 1-2 / 3+); the checker fills `verdict`, `page` and `listed`",
+ "sample": [
+  {
+   "pi": "Connie Chang-Hasnain",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://myweb.cuhk.edu.cn/conniechang",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://myweb.cuhk.edu.cn/conniechang/Home/AcademicPublications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20260925143321id_/https://sse.cuhk.edu.cn/en/teacher-search",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20251208133711id_/https://myweb.cuhk.edu.cn/conniechang",
+    "sha256": "df7704761f5d498ecec893d41ca0f7ee4fd3fabb3fb0e8a8f4318e1d0138fd90",
+    "quote": "",
+    "fetched_at": "2026-12-29T18:30:08"
+   },
+   "listed": [],
+   "notes": "Stored myweb homepage, Labs and Projects captures print no member names; no lab link."
+  },
+  {
+   "pi": "David Zhang",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0002-5027-5286/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "http://www4.comp.polyu.edu.hk/~csdzhang/",
+    "sha256": "bc03f7fc161a2e6d22d25e6b6e564c3ede111cfd4d0a634cedad8d8b68116402",
+    "quote": "",
+    "fetched_at": "2026-12-14T22:43:50"
+   },
+   "listed": [],
+   "notes": "Homepage, teaching page and CV carry no member list (CV only old student awards, e.g. Ke Yan, Tsinghua, 2016). Biometrics centre link redirects to an unapproved target.",
+   "extra_pages": [
+    {
+     "url": "http://www4.comp.polyu.edu.hk/~csdzhang/David_CV.pdf",
+     "sha256": "ff3357f30dced96a7346bb7326fd73b0c06edcc68fd01d6c59c42fe8a0c40265"
+    }
+   ]
+  },
+  {
+   "pi": "Jun Han",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0002-7286-062X/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://stevenhan1991.github.io/group/",
+    "sha256": "aaed597e4b97a6b583a22ec373411fdfd45af3c451cf4b7a30fcc6f5350af954",
+    "fetched_at": "2026-12-29T23:59:58",
+    "quote": ""
+   },
+   "listed": [],
+   "notes": "Reviewer: the earlier note missed the PI's own site (stevenhan1991.github.io, the appointment evidence in pis.json). Its group page lists HKUST members only (PI left CUHK-Shenzhen in 2024); the 2022 homepage lists no members; the only archived group page found is from 2025. No list of CUHK-Shenzhen members.",
+   "extra_pages": [
+    {
+     "url": "https://stevenhan1991.github.io/",
+     "sha256": "a67dfe25504de392a4e15860093689b07757f5d8300d6567c430158e44923afe"
+    },
+    {
+     "url": "https://web.archive.org/web/20220721043605id_/https://stevenhan1991.github.io/",
+     "sha256": "099dbbc63d991bb0587ed85c1aa4d468a7898d2175d4810dd092d21b080cfd11"
+    }
+   ]
+  },
+  {
+   "pi": "Kai Zhou",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0001-9859-1758/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20260124051159id_/https://sse.cuhk.edu.cn/en/faculty/zhoukai",
+    "sha256": "3c7e62c1fa5e38078e9756422c335d5b2ef53c13d9b566c326e9eef5086b87aa",
+    "quote": "",
+    "fetched_at": "2026-12-17T03:53:33"
+   },
+   "listed": [],
+   "notes": "SSE profile lists no members; myweb page not archived; FIAS profile answers 302 and was not followed."
+  },
+  {
+   "pi": "Pooi Yuen Kam",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0001-5543-5034/public-record.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20250421081316id_/https://sse.cuhk.edu.cn/en/faculty/pooiyuenkam",
+    "sha256": "a4d7bdab8f9f767418bdc81c3caa35bb62048b30930e8eea57dc7c7f4d5d2a4b",
+    "quote": "",
+    "fetched_at": "2026-12-17T03:26:29"
+   },
+   "listed": [],
+   "notes": "SSE profile lists no members; only personal link is orcid.org (never contacted)."
+  },
+  {
+   "pi": "SHUAI, Zhigang",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://myweb.cuhk.edu.cn/shuaizhigang",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20251208123959id_/https://myweb.cuhk.edu.cn/shuaizhigang",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260925143321id_/https://sse.cuhk.edu.cn/en/teacher-search",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "page_unreachable",
+   "page": {
+    "url": "https://web.archive.org/web/20251208123959id_/https://myweb.cuhk.edu.cn/shuaizhigang",
+    "sha256": "b2ed9e23d54a0cfaf28e74bbfd650c47d65775e7614ff20a3c5a09b05d74da77",
+    "quote": "",
+    "fetched_at": "2026-12-17T04:51:02+00:00"
+   },
+   "listed": [],
+   "notes": "myweb homepage names no member; Labs/Projects not archived; lab site shuaigroup.net is closed to us (403). Reviewer: reason changed from no_member_list_page: the PI's linked lab site answers HTTP 403 (stored block row), so it cannot be said that there is no member list."
+  },
+  {
+   "pi": "Shixiong Chen",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0002-5868-6952/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20251109031849id_/https://med.cuhk.edu.cn/en/teacher/1062",
+    "sha256": "e3cbd29e580ef225b07c10aa580f530285ab5674be369fe3365e7acc55de5997",
+    "fetched_at": "2026-12-29T18:32:36",
+    "quote": ""
+   },
+   "listed": [],
+   "notes": "Reviewer: the stored MED profile (the appointment evidence in pis.json) lists no members and no lab link; no archived myweb or SSE page."
+  },
+  {
+   "pi": "Shuguang Cui",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://myweb.cuhk.edu.cn/cuishuguang",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://orcid.org/0000-0003-2608-775X/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20260423083121id_/https://myweb.cuhk.edu.cn/cuishuguang",
+    "sha256": "98217d7ce43db604a773d05b9398238f05719d692cb3f623e5c2a4437d38501a",
+    "quote": "",
+    "fetched_at": "2026-12-29T18:31:39"
+   },
+   "listed": [],
+   "notes": "myweb homepage names no member and has no external lab link; Labs and Projects pages not archived."
+  },
+  {
+   "pi": "Wenye Li",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0002-5679-9670/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20250210133745id_/https://mypage.cuhk.edu.cn/academics/wyli/",
+    "sha256": "b905178cabdc581058bca1b92ad6bd2286b38d2562f065365607a52d6e13fc27",
+    "quote": "",
+    "fetched_at": "2026-12-29T22:32:06"
+   },
+   "listed": [],
+   "notes": "Stored mypage says only \"Under construction.\" Reviewer: the 2024 SDS profile (teacher/317) links only the same mypage site and lists no members."
+  },
+  {
+   "pi": "Yang Li",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0000-0002-2053-6393/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "list_not_current",
+   "page": {
+    "url": "https://yangli-feasibility.com/home/group.html",
+    "sha256": "4eac3bf232bd3898a0ab86988ddee3863ebfb83c7645befb785b88d29ca65bfb",
+    "quote": "Graduated Students",
+    "fetched_at": "2026-12-29T05:20:26"
+   },
+   "listed": [],
+   "notes": "Group page names only Spring 2022-2025 graduates from before the 2026 move (CV: CUHK-SZ from Feb 2026; Tsinghua SIGS before). Current students given only as counts.",
+   "extra_pages": [
+    {
+     "url": "https://yangli-feasibility.com/home/media/cv_2026.pdf",
+     "sha256": "490777b4df9369b9ab57acc5e36084f2d29ae42dd1eb3dded3259734b92faf67"
+    },
+    {
+     "url": "https://yangli-feasibility.com/home/",
+     "sha256": "aa4117676c709b3f0c27e2044f4e265b4f66721998c3b3bc6dd790539d4bf7d8"
+    }
+   ]
+  },
+  {
+   "pi": "Yuhua Jin",
+   "stratum": "0",
+   "candidate_urls": [
+    {
+     "url": "https://orcid.org/0009-0009-3353-3712/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "unverifiable",
+   "unverifiable_reason": "no_member_list_page",
+   "page": {
+    "url": "https://web.archive.org/web/20251211121520id_/https://sse.cuhk.edu.cn/en/faculty/jinyuhua",
+    "sha256": "9126a22e13df2cae501a89374f3903e3917be8a1ee639a568c8c80338d5f8709",
+    "quote": "",
+    "fetched_at": "2026-12-29T18:32:27"
+   },
+   "listed": [],
+   "notes": "SSE profile, personal site and CV list no members (site only says the team is being built); myweb page not archived."
+  },
+  {
+   "pi": "Arnulf Jentzen",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20240927171915id_/https://ajentzen.de/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251208014325id_/https://ajentzen.de/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://ajentzen.de/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119195024id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=112",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-9840-3339/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://ajentzen.de/",
+    "sha256": "75bd8cb3f911dfbd20be927bc337d8aff1bbf0c2d5f7f6f69d69971f4a95da7a",
+    "quote": "Current members of the research group",
+    "fetched_at": "2026-12-14T23:43:07"
+   },
+   "listed": [
+    {
+     "name": "Thang Do",
+     "role": "PhD student at the School of Data Science",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Davide Gallon",
+     "role": "PhD Student, University of Münster",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://ajentzen.de/",
+      "quote": "Davide Gallon (PhD Student at the Faculty of Mathematics and Computer Science at University of Münster)",
+      "school": "University of Münster",
+      "sha256": "75bd8cb3f911dfbd20be927bc337d8aff1bbf0c2d5f7f6f69d69971f4a95da7a"
+     }
+    },
+    {
+     "name": "Robin Graeber",
+     "role": "PhD Student at the School of Data Science",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Sonja Hannibal",
+     "role": "PhD Student, University of Münster",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://ajentzen.de/",
+      "quote": "Sonja Hannibal (PhD Student at the Faculty of Mathematics and Computer Science at University of Münster)",
+      "school": "University of Münster",
+      "sha256": "75bd8cb3f911dfbd20be927bc337d8aff1bbf0c2d5f7f6f69d69971f4a95da7a"
+     }
+    },
+    {
+     "name": "Shokhrukh Ibragimov",
+     "role": "PhD Student, University of Münster",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://ajentzen.de/",
+      "quote": "Shokhrukh Ibragimov (PhD Student at the Faculty of Mathematics and Computer Science at University of Münster)",
+      "school": "University of Münster",
+      "sha256": "75bd8cb3f911dfbd20be927bc337d8aff1bbf0c2d5f7f6f69d69971f4a95da7a"
+     }
+    },
+    {
+     "name": "Arnulf Jentzen",
+     "role": "Head of the research group",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Julian Kranz",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Timo Kröger",
+     "role": "PhD Student, University of Münster",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://ajentzen.de/",
+      "quote": "Timo Kröger (PhD Student at the Faculty of Mathematics and Computer Science at University of Münster)",
+      "school": "University of Münster",
+      "sha256": "75bd8cb3f911dfbd20be927bc337d8aff1bbf0c2d5f7f6f69d69971f4a95da7a"
+     }
+    },
+    {
+     "name": "Benno Kuckuck",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Adrian Riekert",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Philippe von Wurstemberger",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Christian Beck",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2017,
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20181220082508id_/https://ajentzen.de/",
+      "quote": "Christian Beck (PhD student at ETH Zurich, D-MATH, joint supervision with Prof. Dr. Norbert Hungerbühler)",
+      "school": "ETH Zurich",
+      "sha256": "294f25ec2baaab3fab91f04a62d134a07b6174a8c42f1b23f224c68600e078be"
+     }
+    },
+    {
+     "name": "Sebastian Becker",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2010,
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+      "quote": "Sebastian Becker (PhD student at Frankfurt University, Institute of Mathematics, joint supervision with Prof. Dr. Peter E. Kloeden)",
+      "school": "Frankfurt University",
+      "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+     }
+    },
+    {
+     "name": "Sonja Cox",
+     "role": "former Postdoc/Fellow",
+     "section": "alumni",
+     "years": [
+      2012,
+      2014
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Simon Eberle",
+     "role": "former Postdoc",
+     "section": "alumni",
+     "years": [
+      2021,
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Fabian Hornung",
+     "role": "former Postdoc/Fellow",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Raphael Kruse",
+     "role": "former Postdoc",
+     "section": "alumni",
+     "years": [
+      2012,
+      2014
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ryan Kurniawan",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2014,
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+      "quote": "Ryan Kurniawan (PhD Student at ETH Zurich, D-MATH, Seminar for Applied Mathematics)",
+      "school": "ETH Zurich",
+      "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+     }
+    },
+    {
+     "name": "Siyu Liang",
+     "role": "former Postdoc",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Ariel Neufeld",
+     "role": "former Postdoc/Fellow",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Primoz Pusnik",
+     "role": "former PhD Student",
+     "section": "alumni",
+     "years": [
+      2014,
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+      "quote": "Primoz Pusnik (PhD Student at ETH Zurich, D-MATH, Seminar for Applied Mathematics)",
+      "school": "ETH Zurich",
+      "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+     }
+    },
+    {
+     "name": "Florian Rossmannek",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2019,
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221208152019id_/https://ajentzen.de/",
+      "quote": "Florian Rossmannek (PhD student at D-MATH, ETH Zurich, joint supervision with Prof. Dr. Patrick Cheridito)",
+      "school": "ETH Zurich",
+      "sha256": "1933a548a223268c42a25a721b5d61c9fb4042bcf51ff7d95f7b2b5bef3779da"
+     }
+    },
+    {
+     "name": "Diyora Salimova",
+     "role": "former PhD student",
+     "section": "alumni",
+     "years": [
+      2016,
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+      "quote": "Diyora Salimova (PhD student at ETH Zurich, D-MATH, Seminar for Applied Mathematics)",
+      "school": "ETH Zurich",
+      "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+     }
+    },
+    {
+     "name": "Michaela Szölgyenyi",
+     "role": "former Postdoc/Fellow",
+     "section": "alumni",
+     "years": [
+      2017,
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Frederic Weber",
+     "role": "former Postdoc",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Timo Welti",
+     "role": "former PhD Student",
+     "section": "alumni",
+     "years": [
+      2015,
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+      "quote": "Timo Welti (PhD Student at ETH Zurich, D-MATH, Seminar for Applied Mathematics)",
+      "school": "ETH Zurich",
+      "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+     }
+    },
+    {
+     "name": "Larisa Yaroslavtseva",
+     "role": "former Postdoc",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Philipp Zimmermann",
+     "role": "PhD student at D-MATH, ETH Zurich",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20221208152019id_/https://ajentzen.de/",
+      "quote": "Philipp Zimmermann (PhD student at D-MATH, ETH Zurich, joint supervision with Prof. Dr. Patrick Cheridito)",
+      "school": "ETH Zurich",
+      "sha256": "1933a548a223268c42a25a721b5d61c9fb4042bcf51ff7d95f7b2b5bef3779da"
+     }
+    }
+   ],
+   "notes": "Own research-group section (newest). Page states 2021- at CUHK-SZ; group is split with Münster (same line says so). Older copies used only for outside-school proof; Zimmermann appears only on the 2022 copy. Reviewer: 'Primoz Pusnik' is the spelling on the 2017/2018 copies; the current page prints 'Primož Pušnik'. Same person, kept so the proof line matches.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20171210145923id_/https://ajentzen.de/",
+     "sha256": "8522b1d82211b44cfc0ed9bece718f962a3c400d11d9b95f1a5113f0ad3d2883"
+    },
+    {
+     "url": "https://web.archive.org/web/20181220082508id_/https://ajentzen.de/",
+     "sha256": "294f25ec2baaab3fab91f04a62d134a07b6174a8c42f1b23f224c68600e078be"
+    },
+    {
+     "url": "https://web.archive.org/web/20221208152019id_/https://ajentzen.de/",
+     "sha256": "1933a548a223268c42a25a721b5d61c9fb4042bcf51ff7d95f7b2b5bef3779da"
+    }
+   ]
+  },
+  {
+   "pi": "Cosme Louart",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+     "source": "student row source"
+    },
+    {
+     "url": "https://cosmital.github.io/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+    "sha256": "d5e92698ad437279b29bb906b7e6ac84a1a6a2554f8b43fb8c4720e320d1c299",
+    "quote": "Supervisor：Cosme LOUART",
+    "fetched_at": "2026-12-29T18:29:06"
+   },
+   "listed": [
+    {
+     "name": "Wenrang ZHANG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. Own homepage, CV, CV PDF and teaching page print no members."
+  },
+  {
+   "pi": "Gallego, Guillermo",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=4",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119230010id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=117",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-9664-3750/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260119230010id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=117",
+    "sha256": "5f73592c89f7b70f47c18a87239d32ccf55181f4ebca304c05858f10a04badf0",
+    "quote": "Supervisor：Guillermo GALLEGO",
+    "fetched_at": "2026-12-29T23:30:51"
+   },
+   "listed": [
+    {
+     "name": "Man LUO",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Pengyu ZUO",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. No own member list found (no homepage recorded).",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+     "sha256": "d5e92698ad437279b29bb906b7e6ac84a1a6a2554f8b43fb8c4720e320d1c299"
+    }
+   ]
+  },
+  {
+   "pi": "Jiaqi Lu",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=5",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-9492-7426/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=5",
+    "sha256": "d63f00b53405d662c90665a96400bc9f3eff1f9ff764f0284685898d2e40cbf0",
+    "quote": "Supervisor：Jiaqi LU",
+    "fetched_at": "2026-12-29T18:28:58"
+   },
+   "listed": [
+    {
+     "name": "Xingyu LIN",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. Own Google site (home, research) prints no students."
+  },
+  {
+   "pi": "Li Jiang",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20260110042058id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=122",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251209045014id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=124",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0001-7058-6957/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20251209045014id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=124",
+    "sha256": "1388852947ca261b1825fad17b91b458f34083ca9f8e9a7e7d5660f97343c3f5",
+    "quote": "Supervisor：Li JIANG",
+    "fetched_at": "2026-12-29T20:27:08"
+   },
+   "listed": [
+    {
+     "name": "Chen SHI",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Jingjing QIAN",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. Own github page prints no members.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20260110042058id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=122",
+     "sha256": "f018618fb23873f3ed05dde00161105e26ba635dadadb916d8d7c0caaf407abc"
+    }
+   ]
+  },
+  {
+   "pi": "Minghua Chen",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://www.mhchen.com/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://www.mhchen.com/team.html",
+     "source": "audit lab_page.people_page"
+    },
+    {
+     "url": "https://www.mhchen.com/publications.html",
+     "source": "audit lab_page.pubs_page"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.mhchen.com/team.html",
+    "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714",
+    "quote": "Ruizhe Li (PhD, 26 - present, BS from SUST",
+    "fetched_at": "2026-12-29T02:53:02"
+   },
+   "listed": [
+    {
+     "name": "Enming Liang",
+     "role": "Research Assistant Professor",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Min Zhou",
+     "role": "PostDoc Fellow",
+     "section": "current",
+     "years": [
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Bocheng Liu",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Hongbin Huang",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yaoming Deng",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Yaoming Deng (PhD, 21 - present, BS from South China University of Science and Technology; joint CityU-SUST PhD program, co-supervised with Prof. Zaiyue Yang at SUST)",
+      "school": "CityU",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Jiawei Zhao",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Chenghao Liu",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Xinpeng Li",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ruifeng Xionghong",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ruizhe Li",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Yuqiu Zhang",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Titing Cui",
+     "role": "selected MS from KTH who did research in the group",
+     "section": "alumni",
+     "years": [
+      2018,
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Titing Cui (selected MS from KTH who did research in the group, 2018-2019; next hop: PhD student in OR, University of Pittsburgh with a 5-year fellowship, which is a rare and ultimate support)",
+      "school": "KTH",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Litian Liu",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Peida Tian",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yu Chen",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Shichao Yue",
+     "role": "selected undergrad who was a summer research intern in the group",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ka-Kit Lam",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2010,
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Xuhang Ying",
+     "role": "selected undergrad who did research in the group",
+     "section": "alumni",
+     "years": [
+      2012,
+      2013
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yanfang Mo",
+     "role": "Research Associate",
+     "section": "alumni",
+     "years": [
+      2020,
+      2022
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Wanjun Huang",
+     "role": "Postdoc Fellow",
+     "section": "alumni",
+     "years": [
+      2020,
+      2021
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Qiulin Lin",
+     "role": "Research Assistant Professor",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Min Zhou",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Min Zhou (PostDoc Fellow, 26- present; undergrad from Nanjing Univ; PhD from CityU-HK)",
+      "school": "CityU-HK",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Junyan Su",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Enming Liang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021,
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Enming Liang (Research Assistant Professor, 25- present; undergrad from SYSU; PhD from CityU-HK)",
+      "school": "CityU-HK",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Jianing Zhai",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017,
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Xiang Pan",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018,
+      2022
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Tianyu Zhao",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017,
+      2021
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Qiulin Lin",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2016,
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Qiulin Lin (Research Assistant Professor, 21- 26; undergrad from USTC; PhD from CUHK)",
+      "school": "CUHK",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Wenjie Xu",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2018,
+      2020
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ali Menati",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2016,
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/papers/lei.deng.PhD.thesis.17.pdf",
+      "quote": "Lin, and Ali Menati. I really enjoyed the life with them at CUHK in the last four years.",
+      "school": "CUHK",
+      "sha256": "aff401b6d26ba74c40effee31b27055ff287e7ee22f888f466b7a39cfc4eca4b"
+     }
+    },
+    {
+     "name": "Qi Chen",
+     "role": "PostDoc Fellow",
+     "section": "alumni",
+     "years": [
+      2016,
+      2018
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Qingyu Liu",
+     "role": "PhD in ECE, Virginia Tech; co-supervised",
+     "section": "alumni",
+     "years": [
+      2014,
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Qingyu Liu (PhD in ECE, Virginia Tech, 2014-2019; co-supervised; first job: postdoc in Virginia Tech)",
+      "school": "Virginia Tech",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Hanling Yi",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2014,
+      2018
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Lei Deng",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2013,
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Ying Zhang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2013,
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Mohammad Hassan Hajiesmaili",
+     "role": "PostDoc Fellow",
+     "section": "alumni",
+     "years": [
+      2014,
+      2016
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Peijian Wang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Benedit Max",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2014,
+      2017
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Lin Yang",
+     "role": "Graduate student",
+     "section": "alumni",
+     "years": [
+      2015,
+      2016
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Lichao Yan",
+     "role": "Research Associate",
+     "section": "alumni",
+     "years": [
+      2014,
+      2015
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hanxu Hou",
+     "role": "PhD, CUHK-PKU joint program",
+     "section": "alumni",
+     "years": [
+      2012,
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Hanxu Hou (PhD, CUHK-PKU joint program, 2012-2015)",
+      "school": "PKU",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Shaoquan Zhang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2008,
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/papers/hanxu.hou.PhD.thesis.15.pdf",
+      "quote": "in CUHK: Shaoquan Zhang, Lian Lu, Jinlong Tu, Ziyu Shao,",
+      "school": "CUHK",
+      "sha256": "8728f6cdd7de6b9010eaf86a19cc15d91609669512ae948ebf1feb72d72bab59"
+     }
+    },
+    {
+     "name": "Jincheng Zhang",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2012,
+      2014
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Wenjie Zhang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2013,
+      2014
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Guanglin Zhang",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2013,
+      2014
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yang Yang",
+     "role": "RA",
+     "section": "alumni",
+     "years": [
+      2013,
+      2014
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jinlong Tu",
+     "role": "Mphil and then RA",
+     "section": "alumni",
+     "years": [
+      2011,
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/papers/hanxu.hou.PhD.thesis.15.pdf",
+      "quote": "in CUHK: Shaoquan Zhang, Lian Lu, Jinlong Tu, Ziyu Shao,",
+      "school": "CUHK",
+      "sha256": "8728f6cdd7de6b9010eaf86a19cc15d91609669512ae948ebf1feb72d72bab59"
+     }
+    },
+    {
+     "name": "Lian Lu",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2011,
+      2013
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/papers/hanxu.hou.PhD.thesis.15.pdf",
+      "quote": "in CUHK: Shaoquan Zhang, Lian Lu, Jinlong Tu, Ziyu Shao,",
+      "school": "CUHK",
+      "sha256": "8728f6cdd7de6b9010eaf86a19cc15d91609669512ae948ebf1feb72d72bab59"
+     }
+    },
+    {
+     "name": "Sheng Cai",
+     "role": "Mphil-PhD student",
+     "section": "alumni",
+     "years": [
+      2010,
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Robert Shao",
+     "role": "postdoc",
+     "section": "alumni",
+     "years": [
+      2010,
+      2012
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yao Guo",
+     "role": "Research assistant",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Xiangwen Chen",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Tan Lu",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Zhe Zhu",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jihang Ye",
+     "role": "Mphil",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Robert Shao",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Wei Chen",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Liang Chen",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/papers/shaoquan.zhang.phd.thesis.pdf",
+      "quote": "My friends at CUHK make my PhD life full of joy. They are Liang Chen,",
+      "school": "CUHK",
+      "sha256": "9e4f8bb84e6eff2fa632c25ed4fc40c95559e52bd38e752767898eb49f4179a8"
+     }
+    },
+    {
+     "name": "Yue Wang",
+     "role": "Postdoc Fellow of CUHK",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yao Wang",
+     "role": "MSc student",
+     "section": "alumni",
+     "years": [
+      2009,
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Lichao Yan",
+     "role": "MSc student",
+     "section": "alumni",
+     "years": [
+      2009,
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yang Zhou",
+     "role": "MSc student and a short term RA",
+     "section": "alumni",
+     "years": [
+      2009,
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Jun Sun",
+     "role": "a visiting student from Zhejiang University",
+     "section": "other",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Jun Sun (March - June 2018, a visiting student from Zhejiang University)",
+      "school": "Zhejiang University",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Qingyu Liu",
+     "role": "a visiting student from Virginia Tech",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Qingyu Liu (Aug 2017 - Dec 2017, a visiting student from Virginia Tech)",
+      "school": "Virginia Tech",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Boya Di",
+     "role": "a visiting student from EECS, Peking University",
+     "section": "other",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Boya Di (June 2014 - Aug. 2014, a visiting student from EECS, Peking University)",
+      "school": "Peking University",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Chi-Kin Chau",
+     "role": "a frequent visitor, a Croucher Foundation Fellow",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Chi-Kin Chau (a frequent visitor, a Croucher Foundation Fellow from University of Cambridge)",
+      "school": "University of Cambridge",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Hao Zhang",
+     "role": "a visiting student from EECS department, UC Berkeley",
+     "section": "other",
+     "years": [
+      2010,
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Hao Zhang (Dec 2010 - Jan 2011, a visiting student from EECS department, UC Berkeley)",
+      "school": "UC Berkeley",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Taoyu Li",
+     "role": "a visiting student from Tsinghua University, CERNET Research Center",
+     "section": "other",
+     "years": [
+      2008,
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.mhchen.com/team.html",
+      "quote": "Taoyu Li (Oct 2008 - Nov 2009, a visiting student from Tsinghua University, CERNET Research Center)",
+      "school": "Tsinghua University",
+      "sha256": "da165f15d108074929cc64e5352719552a70f055736e1c373e45502914c5a714"
+     }
+    },
+    {
+     "name": "Shao Liu",
+     "role": "a postdoc researcher",
+     "section": "other",
+     "years": [
+      2008
+     ],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Own lab team page (newest, 09/2026). CV: CUHK-SZ since 2025 (CityU 2019-, CUHK HK 2007-2019): names dated before 2025 are outside_school per brief, incl. current CityU-era students (reviewer judgement). Reviewer: removed the Lichao Yan (MSc) proof ('was an RA in CUHK' is a job, not the MSc enrolment). Added same-line proof from the acknowledgements of PhD theses hosted on the PI's site (lines as the PDF breaks them). The theses are used for proof only: their lists of friends and labmates are not a member list and were not added as names. Titing Cui ('MS from KTH') kept, could be read as an earlier degree.",
+   "extra_pages": [
+    {
+     "url": "https://www.mhchen.com/cv/cv.pdf",
+     "sha256": "b623b0fae7425eb9c55e67aa01e36f304182815951732ea5ba7b74c389eb1e3f"
+    },
+    {
+     "url": "https://www.mhchen.com/papers/hanxu.hou.PhD.thesis.15.pdf",
+     "sha256": "8728f6cdd7de6b9010eaf86a19cc15d91609669512ae948ebf1feb72d72bab59"
+    },
+    {
+     "url": "https://www.mhchen.com/papers/shaoquan.zhang.phd.thesis.pdf",
+     "sha256": "9e4f8bb84e6eff2fa632c25ed4fc40c95559e52bd38e752767898eb49f4179a8"
+    },
+    {
+     "url": "https://www.mhchen.com/papers/lei.deng.PhD.thesis.17.pdf",
+     "sha256": "aff401b6d26ba74c40effee31b27055ff287e7ee22f888f466b7a39cfc4eca4b"
+    }
+   ]
+  },
+  {
+   "pi": "Satoshi Nakamura",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20260120025030id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=108",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0001-6956-3803/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260120025030id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=108",
+    "sha256": "22ca54f5898a4104d1294ae16502026bde5154324ee5883c355fc115b48a2e8b",
+    "quote": "Supervisor：Satoshi NAKAMURA",
+    "fetched_at": "2026-12-29T23:30:09"
+   },
+   "listed": [
+    {
+     "name": "Xi CHEN",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Zeyu YANG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. No own member list found. Includes \"Nakamura SATOSHI\" order; both co-supervised with Haizhou LI.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "sha256": "9daceb0ffb95f9c00a5eaf883a3d35ec4b3ae72333c016abff5fb731bb2e6fef"
+    }
+   ]
+  },
+  {
+   "pi": "Tianshi CHEN",
+   "stratum": "1-2",
+   "candidate_urls": [
+    {
+     "url": "https://sds.cuhk.edu.cn/en/teacher/265",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20260811111802id_/https://sds.cuhk.edu.cn/en/teacher/265",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119211533id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=113",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20240622095643id_/https://sds.cuhk.edu.cn/en/teacher-search",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260119211533id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=113",
+    "sha256": "452fefe5e99d6d4afc9ca809ff9c64fdb99d442d8cfb5961a2a2bcf49fd2d195",
+    "quote": "Supervisor：Tianshi CHEN",
+    "fetched_at": "2026-12-29T23:30:30"
+   },
+   "listed": [
+    {
+     "name": "Shuyan HUANG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. SDS profile (2026-08) prints no members."
+  },
+  {
+   "pi": "Baoyuan Wu",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/site/baoyuanwu2015/home",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260120025030id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=108",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251118044127id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=128",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20251118044127id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=128",
+    "sha256": "ad7f7409c3e8c188e2df592d894270f756483472e70a7d0dc13a3bc013ca6703",
+    "quote": "Supervisor：Baoyuan WU",
+    "fetched_at": "2026-12-29T23:31:04"
+   },
+   "listed": [
+    {
+     "name": "Ruotong WANG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Hongrui CHEN",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Kangran ZHAO",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Meixi ZHENG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. Own Google site has no member list; its lab link scl.sribd.cn was refused (robots) and not retried.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20260120025030id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=108",
+     "sha256": "22ca54f5898a4104d1294ae16502026bde5154324ee5883c355fc115b48a2e8b"
+    },
+    {
+     "url": "https://web.archive.org/web/20260113001645id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=131",
+     "sha256": "d5e92698ad437279b29bb906b7e6ac84a1a6a2554f8b43fb8c4720e320d1c299"
+    }
+   ]
+  },
+  {
+   "pi": "Benyou Wang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://freedomintelligence.github.io/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://wabyking.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250919075659id_/https://freedomintelligence.github.io/people/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=8",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260120025030id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=108",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260110035152id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=115",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=4",
+     "source": "student row source"
+    },
+    {
+     "url": "https://mingyan08.github.io/content/shared.md",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://freedomintelligence.github.io/people/",
+    "sha256": "d91fce0069a932b6fb43cbdbd8748dd8a200bb20cbb7a49f3788fac6f7855ee9",
+    "quote": "Member 成员",
+    "fetched_at": "2026-12-29T22:26:08"
+   },
+   "listed": [
+    {
+     "name": "Benyou Wang",
+     "role": "Assistant Professor",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Junying Chen",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Xidong Wang",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shunian Chen",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Shunlin Lu",
+     "role": "PhD student, co-supervised with Prof. Ruimao Zhang",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fei Yu",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Juhao Liang",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tongxu Luo",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Ke Ji",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhenyang Cai",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Rongsheng Wang",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Minghao Wu",
+     "role": "PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jiale Han",
+     "role": "Research Assistant Professor, SLAI",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Xiang Li",
+     "role": "Research Scientist, SRIBD",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yan Hu",
+     "role": "Collaborating member",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Piaohong Wang",
+     "role": "Research Assistant Professor, SLAI",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Xiaoxiao Liu",
+     "role": "Postdoctoral Fellow, CUHK-Shenzhen",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zhihong Chen",
+     "role": "First PhD graduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Zhengyang Tang",
+     "role": "PhD graduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Bohao Li",
+     "role": "PhD graduate",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Feng Jiang",
+     "role": "Associate Professor, SUAT; former postdoctoral research fellow",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zhan Su",
+     "role": "Assistant Professor, Halmstad University",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jianqing Zhu",
+     "role": "Research Assistant Professor, SLAI",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yazhou Zhang",
+     "role": "Visiting scholar collaborator; Associate Researcher",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yan Hu",
+     "role": "Research Scientist",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Anningzhe Gao",
+     "role": "Researcher at ByteDance",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Guiming Hardy Chen",
+     "role": "Former research engineer",
+     "section": "alumni",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Dingjie Song",
+     "role": "Former research assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wenya Xie",
+     "role": "Former research assistant; PhD student, University of Minnesota",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nuo Chen",
+     "role": "Alumni collaborator",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Chen Zhang",
+     "role": "Former lab research assistant",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sunzhu Li",
+     "role": "page does not say",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hongbo Zhang",
+     "role": "PhD student, Westlake University / Zhejiang University",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nathan Guanyu Chen",
+     "role": "Former visiting high school student",
+     "section": "alumni",
+     "years": [],
+     "exclude": "rotation_or_highschool"
+    }
+   ],
+   "notes": "PI own group page (FreedomAI). Alumni/collaborators are undated."
+  },
+  {
+   "pi": "Chenye WU",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.wuchenye.cn/lab.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250810041533id_/https://www.wuchenye.cn/lab.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20220924200526id_/https://www.wuchenye.cn/Group.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-5730-916X/public-record.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.wuchenye.cn/lab.html",
+    "sha256": "3d941ebb8abac39e6469333cfa3697b5196a6ed18e3576acbf4311435c04291f",
+    "quote": "Current Ph.D. Students",
+    "fetched_at": "2026-12-28T23:46:50"
+   },
+   "listed": [
+    {
+     "name": "Xingyu Gao",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20220924200526id_/https://www.wuchenye.cn/Group.html",
+      "quote": "Xingyu Gao (PhD student at THU, graduated from THU)",
+      "school": "THU",
+      "sha256": "1fb527a2da8f53ff764861bcf8dad17ea4307f7f416b0997a41fa9670d33bc1c"
+     }
+    },
+    {
+     "name": "Ruo Peng",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zhirui Tian",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chen Ling",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Wenpu Sun",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yusen Kong",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yunxuan Ma",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Diyu Gui",
+     "role": "Ph.D. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yixuan Hou",
+     "role": "M.Sc. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Tingmao Ye",
+     "role": "M.Sc. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Junxiang Tang",
+     "role": "M.Sc. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Wenquan Wang",
+     "role": "M.Sc. Student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Chenbei Lu",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiahao Zhang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Hongyu Yi",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Sirui He",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Nan Gu",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Wenqian Jiang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yaoyu Zhang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jingshi Cui",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiasheng Zhang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jian Sun",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Kui Wang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiaman Wu",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haoxiang Wang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Songpeng Cao",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Qiushi Huang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jiaqi Huang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gaoyang Mou",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Jinhao Liang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Haojun Wang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Yunxiao Zhang",
+     "role": "Alumni",
+     "section": "alumni",
+     "years": []
+    },
+    {
+     "name": "Gaoyuan Xu",
+     "role": "Master student at CUHKSZ",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Zhiqi Wang",
+     "role": "Master student at THU",
+     "section": "other",
+     "years": [],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20220924200526id_/https://www.wuchenye.cn/Group.html",
+      "quote": "Zhiqi Wang (Master student at THU, graduated from THU)",
+      "school": "THU",
+      "sha256": "1fb527a2da8f53ff764861bcf8dad17ea4307f7f416b0997a41fa9670d33bc1c"
+     }
+    }
+   ],
+   "notes": "PI own lab page, newest stored live copy. Alumni undated. Reviewer: added the 2022 Group.html copy. It lists Xingyu Gao as 'PhD student at THU' under Grade 2017 (PI at Tsinghua until Aug. 2020, CV), so he is outside_school although lab.html still lists him under Current Ph.D. Students (judgement call: the proof is from 2022). Gaoyuan Xu and Zhiqi Wang appear only on the 2022 copy: listed as other, undated.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20220924200526id_/https://www.wuchenye.cn/Group.html",
+     "sha256": "1fb527a2da8f53ff764861bcf8dad17ea4307f7f416b0997a41fa9670d33bc1c"
+    }
+   ]
+  },
+  {
+   "pi": "Fangxin Wang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://naislab.cn/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251030045150id_/https://mypage.cuhk.edu.cn/academics/wangfangxin/people.html",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0003-2559-045X/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://naislab.cn/",
+    "sha256": "3b7d92ee8a66795f133883413d53cc8482d90533f374a3ee311b8d0811d8c4a4",
+    "quote": "PhD Students",
+    "fetched_at": "2026-12-29T00:06:27"
+   },
+   "listed": [
+    {
+     "name": "Fangxin Wang",
+     "role": "Principal Investigator, Assistant Professor",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Panlong Wu",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Zhicheng Liang",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Zengli Li",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Tianyi Gong",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Wei Sun",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Jiaxuan Chen",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Boyan Li",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Zijian Cao",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yifei Zhong",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Ting Wang",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yuhang Zhang",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Zixing Zhang",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Ruijun Mao",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Xize Duan",
+     "role": "Research Assistants; UG CUHK-Shenzhen",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Dayou Zhang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Haowen Yang",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Xianda Wang",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yongting Chen",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Duo Wu",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Kaiyuan Hu",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Chenrui Wu",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yili Jin",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Rongyu Zhang",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yun Chen",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Ruoyu Zhang",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yaqi Qiao",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Kaiying Han",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Junhua Liu",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Kai Shen",
+     "role": "BS",
+     "section": "alumni",
+     "years": [
+      2022
+     ]
+    }
+   ],
+   "notes": "PI own lab site team section. Xize Duan is a UG at CUHK-Shenzhen listed under Research Assistants (kept eligible)."
+  },
+  {
+   "pi": "Haizhou Li",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://www.colips.org/~eleliha/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251005015941id_/https://www.colips.org/~eleliha/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251118044127id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=128",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260109134345id_/https://sds.cuhk.edu.cn/en/student-search",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=4",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260110020434id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=114",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260112235006id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=106",
+     "source": "student row source"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://www.colips.org/~eleliha/",
+    "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+    "quote": "HU (CUHKSZ-SLAI), 09/2026 -",
+    "fetched_at": "2026-12-29T18:25:45"
+   },
+   "listed": [
+    {
+     "name": "Haoqi HU",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jinming ZHANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Lutong YU",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Rui KE",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jialu SUN",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Yunrong MA",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Jiacheng ZHANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Shaochen ZHANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Shuhan ZHANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Duojia LI",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "10. Duojia LI (XMU-SLAI), 09/2025 -",
+      "school": "XMU"
+     }
+    },
+    {
+     "name": "Sirui LI",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Youcun ZHENG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Fan BU",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Chenyu YANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Kuang WANG",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Qibing BAI",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Zhijun LIU",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Zheyuan LIN",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Dedimuni Dashanka Nadeeshan De Silva",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "19. Dedimuni Dashanka Nadeeshan De Silva (U Bremen), 2023 -",
+      "school": "U Bremen"
+     }
+    },
+    {
+     "name": "Saurav Pahuja",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022,
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "20. Saurav Pahuja (U Bremen), EEG-based Auditory Attention Tracking in Dynamic Multi-Talker Scenes, 08/2022 – 08/2026, thesis",
+      "school": "U Bremen"
+     }
+    },
+    {
+     "name": "Wenxuan WU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022,
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "21. Wenxuan WU (CUHK), Audio-Visual Target Speech Extraction with Contextual Cues and Linguistic Knowledge, 09/2022 – 06/2026, thesis",
+      "school": "CUHK"
+     }
+    },
+    {
+     "name": "Sho INOUE",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Mehmet Sinan YILDIRIM",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "23. Mehmet Sinan YILDIRIM (NUS), 01/2022 -",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Jingru LIN",
+     "role": "PhD",
+     "section": "current",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "24. Jingru LIN (NUS), 08/2022 –",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Junyi AO",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022,
+      2026
+     ]
+    },
+    {
+     "name": "Yidi JIANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "26. Yidi JIANG (NUS), Target Speech and Audio Event Detection via Multimodal Cues, 08/2021 -01/2026, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Zeyang SONG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "27. Zeyang SONG (NUS), Scalable and Efficient Spiking Neural Networks for Speech Processing, 08/2021 -02/2026",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Yi MA",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "28. Yi MA (NUS), Leveraging Interpretability for Speaker Verification, 08/2020 – 12/2025, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Junchen LU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020,
+      2026
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "29. Junchen LU (NUS), Expressive Speech Synthesis, 08/2020 – 02/2026",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Marvin Borsdorf",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "30. Marvin Borsdorf (U Bremen), Speech Separation for Monolingual and Multilingual Cocktail Party Scenarios, 2025.10, web, thesis",
+      "school": "U Bremen"
+     }
+    },
+    {
+     "name": "Wupeng WANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "31. Wupeng WANG (NUS), Domain-Invariant Speech Separation in Real Scenarios, 2025.06, web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Yiming CHEN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "32. Yiming CHEN (NUS), Semi-Supervised and Adversarial Data Synthesis for Language Modeling, 2025, web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Victor Li Chuang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2025
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "33. Victor Li Chuang (NUS), Towards Holistic and Proactive Conversational Recommender Systems, 2025, web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Tianchi LIU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "34. Tianchi LIU (NUS), Advances in Robust and Practical Speaker Verification, 2024, web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Qu YANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "35. Qu YANG (NUS), Speech Processing Using Spiking Neural Networks, 2024, web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Xuehao ZHOU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "36. Xuehao ZHOU (NUS), Cross-Regional Text-to-Speech Synthesis with Language and Accent Diversity, 2024 (Huawei, Singapore) web, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Jiadong WANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "37. Jiadong WANG (NUS), Cross-Modality Complementarity for Audio-Visual Speech Recognition, 2024 (TUM Germany) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Xianghu YUE",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2024
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "38. Xianghu YUE (NUS), Self-Supervised Modeling for Multimodal Understanding, 2024 (NUS Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Zexu PAN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "39. Zexu PAN (NUS) , Look Attentively to Hear: Audio-Visual Speaker Extraction , 2023 (Alibaba DAMO Academy, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Qinyi WANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "40. Qinyi WANG (NUS), Code-Switch Detection Techniques and Language Modeling Strategies for Automatic Speech Recognition , 2023 (Huawei, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Kun ZHOU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "41. Kun ZHOU (NUS) , Emotion Modeling for Speech Generation , 2023 (Alibaba DAMO Academy, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Chen ZHANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "42. Chen ZHANG (NUS), Self-Supervised Modeling for Open-Domain Dialogue Evaluation, 2023 web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Ruijie TAO",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "43. Ruijie TAO (NUS), Audio-Visual Active Speaker Detection and Recognition, 2023 web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Nana HOU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "44. Nana HOU (NTU) , Mismatch Problem in Deep‑learning based Speech Enhancement , 2023 (Zoom, Singapore) web , thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Xiaoxue GAO",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "45. Xiaoxue GAO (NUS) , Automatic Lyrics Transcription of Polyphonic Music , 2022 (A*STAR, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Zihan CHEN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "46. Zihan CHEN (SUTD), Adaptive Communication-efficient Federated Learning on Real-world Data , 2022 web , thesis",
+      "school": "SUTD"
+     }
+    },
+    {
+     "name": "Yi ZHOU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "47. Yi ZHOU (NUS), Cross-Lingual Voice Conversion, 2021 (Tomato.ai, US) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Grandee LEE",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "48. Grandee LEE (NUS), Cross-Lingual Language Modeling, Methods and Applications, 2021 (Singapore University of Social Sciences, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Zihan PAN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "49. Zihan PAN (NUS), Neural Encoding of Auditory Signals in Spiking Neural Networks, 2020 (A*STAR, Singapore) web",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Jibin WU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "50. Jibin WU (NUS) , Auditory information processing using spiking neural networks, 2020 (The Hong Kong Polytechnic University, Hong Kong SAR) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Chenglin XU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "51. Chenglin XU (NTU), Single channel multi-talker speech separation with deep learning, 2020 (Kuaishou, China) web, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Paul Yaozhu CHAN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "52. Paul Yaozhu CHAN (NUS), The psychoacoustics and synthesis of singing harmony, 2020 (A*STAR, Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Berrak SISMAN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2020
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "53. Berrak SISMAN (NUS), Machine learning for limited data voice conversion, 2020 (University of Texas at Dallas, US) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Malu Zhang",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "54. Malu Zhang (UESTC), On the study of spiking machine learning algorithms , 2019 (University of Electronics Science and Technology of China, China)",
+      "school": "UESTC"
+     }
+    },
+    {
+     "name": "Chitralekha GUPTA",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "55. Chitralekha GUPTA (NUS), Comprehensive evaluation of singing quality, 2019 (NUS Singapore) web , thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Nicole MIRNIG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "56. Nicole MIRNIG (Salzburg), Essential of robot feedback: On developing a taxonomy for human-robot interaction, 2019 (University of Salzburg, Austria), thesis",
+      "school": "Salzburg"
+     }
+    },
+    {
+     "name": "Wenda CHEN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "57. Wenda CHEN (UIUC), Modeling phones, keywords, topics and intents in spoken languages, 2019 (A*STAR, Singapore) web",
+      "school": "UIUC"
+     }
+    },
+    {
+     "name": "Van Tung PHAM",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "58. Van Tung PHAM (NTU), Robust spoken term detection using partial search and re-scoring hypothesized detections techniques, 2018, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Tze Yuang CHONG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "59. Tze Yuang CHONG (NTU), Exploiting long context using joint distance and occurrence information for language modeling, 2018, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Duc Hoang Ha NGUYEN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "60. Duc Hoang Ha NGUYEN (NTU), Feature-based robust techniques for speech recognition, 2017, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Chong ZHANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "61. Chong ZHANG (NUS), Computational intelligence in diagnostic and prognostic applications, 2017, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Van Hai DO",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "62. Van Hai DO (NTU), Acoustic modeling for speech recognition under limited training data conditions, 2015 (Thuyloi University, Vietnam), thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Zhizheng WU",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "63. Zhizheng WU (NTU), Spectral mapping for voice conversion, 2015 (The Chinese University of Hong Kong, Shenzhen), thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Trung Hieu NGUYEN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "64. Trung Hieu NGUYEN (NTU), Speaker diarization in meetings domain, 2014, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Lei WANG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "65. Lei WANG (NTU), Audio pattern discovery and retrieval, 2012, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Rong TONG",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "66. Rong TONG (NTU), Towards a high performance phonotactic features for spoken language recognition, 2012 (Singapore Institute of Technology, Singapore), thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Omid DEHZANGHI",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "67. Omid DEHZANGHI (NTU), Discriminative feature extraction for speech recognition using continuous output codes, 2012, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Xiong XIAO",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "68. Xiong XIAO (NTU), Robust speech features and acoustic models for speech recognition, 2009, thesis",
+      "school": "NTU"
+     }
+    },
+    {
+     "name": "Tee Kiah CHIA",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "69. Tee Kiah CHIA (NUS), Lattice-based statistical spoken document retrieval, 2009, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Hendra SETIAWAN",
+     "role": "PhD",
+     "section": "alumni",
+     "years": [
+      2008
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://www.colips.org/~eleliha/",
+      "sha256": "fe25155ae0d76f25818a6bde10e7799bcfbccea6b3aa19835fe4a24ac64bb520",
+      "quote": "70. Hendra SETIAWAN (NUS), Reordering in statistical machine translation: a function word, syntax-based approach, 2008, thesis",
+      "school": "NUS"
+     }
+    },
+    {
+     "name": "Yuhan JIA",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Tairen ZHANG",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Xilei SU",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Zekai WANG",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Zimu JIA",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Wenting HUANG",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Boxuan Wen",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Ruicen ZHUANG",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Shjie Ye",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Tian JIN",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "name": "Wen Qiu",
+     "role": "MPhil",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Yihang LIN",
+     "role": "MPhil",
+     "section": "alumni",
+     "years": [
+      2024,
+      2026
+     ]
+    }
+   ],
+   "notes": "Own homepage student lists, newest copy; older copies used only for same-line proof. NUS/NTU/CUHK etc. students excluded. Reviewer r6: all 51 outside_school proofs reread on the stored page; 13 quotes widened from a source-code line fragment to the whole list entry. Wenxuan WU (CUHK) checked against his thesis linked there (capture of https://www.colips.org/~eleliha/WenxuanWU_thesis.pdf, sha256 e04b75738b94e95a03fe9ba6ef0790ba7b11536a99331030fc23db56a51882dc): PhD of The Chinese University of Hong Kong (SEEM), supervisor Helen Meng, so not CUHK-Shenzhen."
+  },
+  {
+   "pi": "Hsien-Da Huang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20230203192856id_/https://warshel.cuhk.edu.cn/~hdhuang/members.php?lang=en",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0003-2857-7023/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20230203192856id_/https://warshel.cuhk.edu.cn/~hdhuang/members.php?lang=en",
+    "sha256": "aa4925be6116ad652fb5e889c4b9e9ad1cc6e84c3391af88e31fa72312121271",
+    "quote": "Ph.D. Students »",
+    "fetched_at": "2026-12-29T20:34:38"
+   },
+   "listed": [
+    {
+     "name": "Hsien-Da Huang",
+     "role": "Director",
+     "section": "current",
+     "years": [],
+     "exclude": "is_the_pi"
+    },
+    {
+     "name": "Hsi-Yuan Huang",
+     "role": "Research Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yang-Chi-Dung, Lin",
+     "role": "Research Fellow",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jia Wen",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hsiao-Chin Hong",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Chih-Min Chiu",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yi Wang",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Si-yao Hu",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Tao-sheng Xu",
+     "role": "Postdoctoral Researcher",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Si-zheng Fan",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Jing Li",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Yun Tang",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Fei Wang",
+     "role": "Research Assistants",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yi-xian Huang",
+     "role": "Research Assistants",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Xin Li",
+     "role": "Research Assistants",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "ISB Lab members page, only stored copy 2023. Alumni page answers 302 and was not followed. Reviewer: alumni page not read: past_members.php?lang=eg answers with a Wayback redirect that was not followed; lang=en is not archived. Reviewer r6: the three Research Assistants profile pages (member_info.php ids 001526, 819001288, 819001566) answer 404 on Wayback, so the role stays as the section heading prints it."
+  },
+  {
+   "pi": "Jianwei Huang",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://jianwei.cuhk.edu.cn/",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://web.archive.org/web/20250810045438id_/https://jianwei.cuhk.edu.cn/",
+     "source": "audit students.pages"
+    },
+    {
+     "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0001-6631-1096/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+    "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d",
+    "quote": "• Current PhD Students",
+    "fetched_at": "2026-12-29T20:46:30"
+   },
+   "listed": [
+    {
+     "name": "Liqun Fu",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2010
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "1. Liqun Fu (CUHK): thesis title “Scheduling in Wireless Networks with Physical Interference",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Lingjie Duan",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "2. Lingjie Duan (CUHK): thesis title “Some Economics of Cellular and Cognitive Radio Networks,” Ph.D.",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Xu Chen",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "3. Xu Chen (CUHK): thesis title “Distributed Spectrum Sharing: A Social and Game Theoretical",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Shuqing Li",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "4. Shuqing Li (CUHK): thesis title “Revenue Maximization for Communication Networks”",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Lok Man Law",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "5. Lok Man Law (CUHK): thesis title “Game Theoretical Analysis of Congested Wireless Networks”",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Yuan Luo",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "6. Yuan Luo (CUHK): thesis title “Economics of White Space Network,” PhD defense at CUHK 08/2015,",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Hao Wang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "7. Hao Wang (CUHK): thesis title “Economic Mechanisms for Integrating Smart Grid Technologies into",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Haoran Yu",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "8. Haoran Yu (CUHK): thesis title “Optimization and Economic Analysis of Wi-Fi Networks,” PhD",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Qian Ma",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "9. Qian Ma (CUHK): thesis title “Incentive Mechanism Design for Networked Markets,” PhD defense at",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Changkun Jiang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "10. Changkun Jiang (CUHK): thesis title “Crowdsourced Network Resource Sharing: Optimization and",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Junlin Yu",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "11. Junlin Yu (CUHK): thesis title “Behavior Economic Analysis in Wireless Networks,” Ph.D. defense at",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Ming Tang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2018
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "12. Ming Tang (CUHK): thesis title “Optimizations and Economics of Multimedia Services,” Hong Kong",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Zhiyuan Wang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "13. Zhiyuan Wang (CUHK): thesis topic “Economics of Mobile Data Pricing,” Hong Kong PhD Fellow,",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Meng Zhang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2019
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "14. Meng Zhang (CUHK): thesis title “Network Sharing Economy: Pricing and Mechanism Design,” Ph.D.",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Dongwei Zhao",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "15. Dongwei Zhao (CUHK): thesis title “Economic Mechanism Design for Smart Grid Storage Systems,”",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Guocheng Liao",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "16. Guocheng Liao (CUHK): thesis title “Optimization and Economics of Privacy-Preserving Mechanisms",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Chao Huang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "17. Chao Huang (CUHK): thesis title “Incentive Mechanism Design for Crowdsourcing Systems Without",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Ningning Ding",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "18. Ningning Ding (CUHK): thesis title “Economics of Network Resource Sharing,” PhD defense at CUHK",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Qi Shao",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2022
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "19. Qi Shao (CUHK): thesis topic “Optimizations and Economics in Crowd Systems,” Hong Kong PhD",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Yunshu Liu",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "20. Yunshu Liu (CUHK): thesis title “Incentive Mechanisms Design for Blockchain Systems,” Ph.D. defense",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Xiaomin Ouyang",
+     "role": "Graduated PhD students",
+     "section": "alumni",
+     "years": [
+      2023
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "21. Xiaomin Ouyang (CUHK): thesis title “Design and Deployment of Multi-Modal Federated Learning",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Guoseng Feng",
+     "role": "Graduated MPhil students",
+     "section": "alumni",
+     "years": [
+      2010
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Kwan Fong Leung",
+     "role": "Graduated MPhil students",
+     "section": "alumni",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Leung Kam Wong",
+     "role": "Graduated MPhil students",
+     "section": "alumni",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Qinqi Lin",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Xiang Li",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Yifan Luo",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Junyi He",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Wentao Ye",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Kexin Chen",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Jin Cheng",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Ruichen Xu",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2021
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "7. Ruichen Xu (CUHK): thesis topic “Privacy Aware Federated Learning”, starting 08/2021",
+      "school": "CUHK",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Yilin Xiao",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Pengchao Han",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Peng Sun",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Jin Xu",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Qisheng Huang",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junling Li",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lihua Ruan",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Bing Luo",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yunpeng Li",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zhixuan Fang",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yanru Zhang",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Man Hon Cheung",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Lin Gao",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Richard Southwell",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Quansheng Guan",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Fen Hou",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Junhua Zhu",
+     "role": "Post-doctoral Researchers",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Yang Jiao",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Yunzhi Zhao",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2023
+     ]
+    },
+    {
+     "name": "Qinghua Ding",
+     "role": "Undergraduate student",
+     "section": "other",
+     "years": [
+      2017
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "3. Qinghua Ding, Undergraduate student, Tsinghua University, 01/2017 – 05/2017",
+      "school": "Tsinghua University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Haitian Pang",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "4. Haitian Pang, PhD student, Tsinghua University, 07/2016",
+      "school": "Tsinghua University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Shahab Bahrami",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2016
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "5. Shahab Bahrami, PhD student, University of British Columbia, 06/2016",
+      "school": "University of British Columbia",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Zhiwen Hu",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2015
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "6. Zhiwen Hu, PhD student, Peking University, 07/2015 – 08/2015",
+      "school": "Peking University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Mohammad Mahdi Khalili",
+     "role": "Master student",
+     "section": "other",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "7. Mohammad Mahdi Khalili, Master student, Sharif University of Technology, 07/2014 – 10/2014",
+      "school": "Sharif University of Technology",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Zijie Zheng",
+     "role": "Undergraduate student",
+     "section": "other",
+     "years": [
+      2014
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "8. Zijie Zheng, Undergraduate student, Peking University, 07/2014 – 08/2014",
+      "school": "Peking University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Xinzheng Zhu",
+     "role": "Master student",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "9. Xinzheng Zhu, Master student, Shanghai Jiaotong University, 07/2013 – 08/2013",
+      "school": "Shanghai Jiaotong University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Fariborz Salehi",
+     "role": "Undergraduate student",
+     "section": "other",
+     "years": [
+      2013
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "10. Fariborz Salehi, Undergraduate student, Sharif University of Technology, 07/2013 – 09/2013",
+      "school": "Sharif University of Technology",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Sarah Shahi",
+     "role": "Undergraduate student",
+     "section": "other",
+     "years": [
+      2012
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "11. Sarah Shahi, Undergraduate student, Amirkabir University of Technology, 07/2012 – 09/2012",
+      "school": "Amirkabir University of Technology",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "George Iosifidis",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "12. George Iosifidis, PhD student, University of Thessaly, 10/2011 – 12/2011",
+      "school": "University of Thessaly",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Chenye Wu",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2011
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "13. Chenye Wu, PhD student, Tsinghua University, visited during 10/2011, 07/2010 – 08/2010",
+      "school": "Tsinghua University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Man Hong Cheung",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "14. Man Hong Cheung, PhD student, University of British Columbia, 08/2009 – 09/2009",
+      "school": "University of British Columbia",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Feng Wang",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "15. Feng Wang, PhD student, Peking University, 07/2009 - 12/2009",
+      "school": "Peking University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Soham Mehta",
+     "role": "Undergraduate Student",
+     "section": "other",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "16. Soham Mehta, Undergraduate Student, IIT, Bombay, 05/2009 - 07/2009",
+      "school": "IIT, Bombay",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Vojislav Gajic",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2009
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "17. Vojislav Gajic, PhD student, Ecole Polytechnique Federale de Lausanne, 06/2008 – 09/2008, 09/2009 –",
+      "school": "Ecole Polytechnique Federale de Lausanne",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Peng Wang",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2008
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "18. Peng Wang, PhD student, Tsinghua University, 06/2008 - 08/2008",
+      "school": "Tsinghua University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Xiaoxin Zhang",
+     "role": "PhD student",
+     "section": "other",
+     "years": [
+      2008
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "19. Xiaoxin Zhang, PhD student, Peking University, 06/2008 - 08/2008",
+      "school": "Peking University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    },
+    {
+     "name": "Pengliang Cheng",
+     "role": "Master student",
+     "section": "other",
+     "years": [
+      2008
+     ],
+     "exclude": "outside_school",
+     "outside_school_evidence": {
+      "url": "https://web.archive.org/web/20260824140611id_/https://jianwei.cuhk.edu.cn/Files/CV.pdf",
+      "quote": "20. Pengliang Cheng, Master student, Shanghai Jiaotong University, 06/2008 - 08/2008",
+      "school": "Shanghai Jiaotong University",
+      "sha256": "87a4c0578268ae92146782efcf67cbb9c7b39343acca17c5fce2b846d47b257d"
+     }
+    }
+   ],
+   "notes": "CV supervision list (2026 capture). CUHK (Hong Kong) graduates and pre-2019 visitors excluded; 2023 visitors kept. CUHK-SZ since 2019 (homepage).",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20250810045438id_/https://jianwei.cuhk.edu.cn/",
+     "sha256": "0646fe6aa80b4c34c13553f08a7dd8818d566cd5b8a1a819f1129a47a4894489"
+    }
+   ]
+  },
+  {
+   "pi": "Jie Xu",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://myweb.cuhk.edu.cn/xujie",
+     "source": "audit lab_page.lab_site"
+    },
+    {
+     "url": "https://myweb.cuhk.edu.cn/xujie/Home/AcademicPublications",
+     "source": "audit lab_page.pubs_page"
+    },
+    {
+     "url": "https://web.archive.org/web/20230928044214id_/https://myweb.cuhk.edu.cn/xujie/Home/MediaReport",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sites.google.com/site/jiexunus/",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20230928044214id_/https://myweb.cuhk.edu.cn/xujie/Home/MediaReport",
+    "sha256": "5adb24ec5a52e9e0b97b103351aae1b86528217ceb2ae8b34c3e177c5dcfb8d6",
+    "quote": "Group Members:",
+    "fetched_at": "2026-12-29T23:41:03"
+   },
+   "listed": [
+    {
+     "name": "Yu Fang",
+     "role": "Postdoc",
+     "section": "current",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Xianxin Song",
+     "role": "PhD student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Haocheng Hua",
+     "role": "PhD Student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Gaoyuan Cheng",
+     "role": "PhD student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Zhonghao Lyu",
+     "role": "PhD student",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Haoyun Li",
+     "role": "MPhil Student",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Xiaowen Cao",
+     "role": "visiting PhD student",
+     "section": "current",
+     "years": []
+    },
+    {
+     "name": "Zixiang Ren",
+     "role": "visiting M.S. student",
+     "section": "current",
+     "years": []
+    }
+   ],
+   "notes": "myweb Labs page, capture 2023-09. Reviewer: a newer Wayback copy of the Labs page (20250210065634) prints the same member list."
+  },
+  {
+   "pi": "Pin Gao",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://sites.google.com/view/pin-gao/students/current-students",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251118044127id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=128",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119230010id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=117",
+     "source": "student row source"
+    },
+    {
+     "url": "https://sites.google.com/view/pin-gao/students/graduated-students",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0001-7434-7902/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://sites.google.com/view/pin-gao/students/current-students",
+    "sha256": "28b76237d6757fe1d9ec20f4490ff08827f312fdc6d0dc5d95c5132fde1b428c",
+    "quote": "Graduate students, listed by year of entry.",
+    "fetched_at": "2026-12-29T20:17:05"
+   },
+   "listed": [
+    {
+     "name": "Zongsen Yang",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2022,
+      2027
+     ]
+    },
+    {
+     "name": "Surui Wang",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2024,
+      2029
+     ]
+    },
+    {
+     "name": "Man Luo",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2024,
+      2029
+     ]
+    },
+    {
+     "name": "Yuqi Fei",
+     "role": "MPhil student",
+     "section": "current",
+     "years": [
+      2025,
+      2027
+     ]
+    },
+    {
+     "name": "Yuxuan Ma",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2025,
+      2030
+     ]
+    },
+    {
+     "name": "Zhiyu Xie",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2025,
+      2030
+     ]
+    },
+    {
+     "name": "Yefan Gao",
+     "role": "Graduate students (PhD)",
+     "section": "current",
+     "years": [
+      2026,
+      2031
+     ]
+    },
+    {
+     "name": "Xingyu Fu",
+     "role": "Doctoral alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2024
+     ],
+     "exclude": "outside_school"
+    },
+    {
+     "name": "Yicheng Liu",
+     "role": "Doctoral alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ]
+    },
+    {
+     "name": "Guokai Li",
+     "role": "Doctoral alumni",
+     "section": "alumni",
+     "years": [
+      2020,
+      2025
+     ]
+    },
+    {
+     "name": "Shaoyu Wang",
+     "role": "Doctoral alumni",
+     "section": "alumni",
+     "years": [
+      2021,
+      2026
+     ]
+    },
+    {
+     "name": "Chenhao Wang",
+     "role": "Doctoral alumni",
+     "section": "alumni",
+     "years": [
+      2022,
+      2025
+     ]
+    },
+    {
+     "name": "Zhoutian Shi",
+     "role": "master's student, CUHK-Shenzhen; research collaborator or former student coauthor",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Zihao Chen",
+     "role": "Assistant Professor",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Hao Qiu",
+     "role": "Ph.D., Shanghai University of Finance and Economics; research collaborator or former student coauthor",
+     "section": "other",
+     "years": []
+    },
+    {
+     "name": "Shujie Luan",
+     "role": "Lecturer",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    },
+    {
+     "name": "Zhen Wang",
+     "role": "Assistant Professor",
+     "section": "other",
+     "years": [],
+     "exclude": "not_a_student"
+    }
+   ],
+   "notes": "Own site: current, graduated and collaborator pages. Reviewer: Xingyu Fu excluded outside_school: his entry on the graduated-students page prints 'Ph.D. in Operations Management, HKUST' for the 2020-2024 doctorate. Name and HKUST are on different lines and no one-line proof was found (awards page checked), so he counts toward X.",
+   "extra_pages": [
+    {
+     "url": "https://sites.google.com/view/pin-gao/students/graduated-students",
+     "sha256": "f6f390c2861dfaaabd583eec1f52feba64b5c04e74fe5ed77f1af06539bfa35a"
+    },
+    {
+     "url": "https://sites.google.com/view/pin-gao/students/other-student-collaborators",
+     "sha256": "6b8a367859a7ba01f9056cf2014a054a53288473af00cc24a1d2c5ef96935a23"
+    }
+   ]
+  },
+  {
+   "pi": "Rui Chen",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://rchen234.github.io/",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251212192430id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=109",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-8848-6118/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://rchen234.github.io/",
+    "sha256": "9a9b9e5f5b3b9ad5a562bd0a459a96b3060bccc62607189a351c15189be43a85",
+    "quote": "Current PhD Students",
+    "fetched_at": "2026-12-14T23:37:47"
+   },
+   "listed": [
+    {
+     "name": "Qingwei Zhang",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2025
+     ]
+    },
+    {
+     "name": "Guxin Du",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "name": "Yiran Yang",
+     "role": "Current PhD Students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "notes": "Own homepage Research Group section."
+  },
+  {
+   "pi": "Tianwei Yu",
+   "stratum": "3+",
+   "candidate_urls": [
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119231132id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=125",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20251212192430id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=109",
+     "source": "student row source"
+    },
+    {
+     "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=5",
+     "source": "student row source"
+    },
+    {
+     "url": "https://orcid.org/0000-0003-2502-1628/affiliationGroups.json",
+     "source": "pis.json lab.url"
+    }
+   ],
+   "verdict": "readable",
+   "unverifiable_reason": null,
+   "page": {
+    "url": "https://web.archive.org/web/20250529043630id_/https://sds.cuhk.edu.cn/en/student-search?page=5",
+    "sha256": "d63f00b53405d662c90665a96400bc9f3eff1f9ff764f0284685898d2e40cbf0",
+    "quote": "Supervisor：Tianwei YU",
+    "fetched_at": "2026-12-29T18:28:58"
+   },
+   "listed": [
+    {
+     "name": "Shengjie LIU",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2021
+     ]
+    },
+    {
+     "name": "Leqi TIAN",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2020
+     ]
+    },
+    {
+     "name": "Tao DENG",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "name": "Xinyi YU",
+     "role": "Ph.D. Students",
+     "section": "current",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "notes": "Shared SDS Ph.D. student directory prints the supervisor per person; only entries naming this PI are listed. Wayback captures. Own myweb Labs/Projects pages (2021) print headings only, no names.",
+   "extra_pages": [
+    {
+     "url": "https://web.archive.org/web/20260119231132id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=125",
+     "sha256": "f9810896a98056ea52a7f848635bf82fce6bd887420cfea78f503dc00555a950"
+    },
+    {
+     "url": "https://web.archive.org/web/20251212192430id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=109",
+     "sha256": "0f84c101895a24726b413df265fee705fb26a43488f3cdfef98e1a362ffa8297"
+    },
+    {
+     "url": "https://web.archive.org/web/20260119192739id_/https://sds.cuhk.edu.cn/en/student-search?alphabet=130",
+     "sha256": "9daceb0ffb95f9c00a5eaf883a3d35ec4b3ae72333c016abff5fb731bb2e6fef"
+    }
+   ]
+  }
+ ],
+ "filled_by": "claude-s06-1228-filler-cuhksz-r5 (2026-12-29)",
+ "signoff": {
+  "reviewer": "claude-s06-1228-reviewer-cuhksz-r6",
+  "date": "2026-12-31",
+  "note": "Reread on stored captures: all 51 outside_school proofs of Haizhou Li (incl. the 37 new ones; all belong to the named person and print another university; 13 quotes widened to the whole list entry; Wenxuan WU confirmed as a CUHK Hong Kong PhD from his thesis), and the other entries of the 30. No verdict, role, section, exclusion or unverifiable reason changed. Notes added: Haizhou Li, Hsien-Da Huang."
+ }
+}
