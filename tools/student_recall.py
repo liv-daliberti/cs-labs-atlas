@@ -887,7 +887,7 @@ def stored_page(conn, url):
 
 
 # ---- (B) the check: recall from the entries ---------------------------------------------------------------------------------------------------
-def source_scope_current_phd(e):
+def source_scope_current_phd(e, conn=None):
     """Conservative current-PhD potential from a held entry's captured role context, not its editable role label.
 
     A generic current student/member remains possible. Only a named, positively
@@ -902,7 +902,8 @@ def source_scope_current_phd(e):
     year = time_proof.get('year') if isinstance(time_proof, dict) else None
     # Invalid temporal assertions must never remove a person's potential from
     # the estimate, even before the full capture validator reports them.
-    temporal_ok = not scope_episode_time_findings(e, time_proof)
+    source_lines, observed = _captured_scope_time_context(time_proof, conn)
+    temporal_ok = not scope_episode_time_findings(e, time_proof, source_lines, observed)
     current = (not temporal_ok or kind == 'capture_observation'
                or (kind != 'historical_episode' and (not isinstance(year, int) or year >= CURRENT_FROM_YEAR)))
     if not current:
@@ -933,7 +934,73 @@ def source_scope_current_phd(e):
     return not (local or heading or professional_doctoral)
 
 
-def scope_episode_time_findings(e, proof):
+def _captured_scope_time_context(proof, conn):
+    """Return actual original lines and observation year; never trust record metadata."""
+    if conn is None or not isinstance(proof, dict):
+        return None, None
+    url = proof.get('url') or ''
+    if not isinstance(url, str):
+        return None, None
+    try:
+        stored = stored_page(conn, url)
+        if (not stored or stored.get('status') != 200
+                or stored['sha256'] != proof.get('sha256')):
+            return None, None
+        parsed = urlsplit(url)
+        stamp = re.search(r'/web/(\d{4})\d{4,10}', url) if parsed.hostname == 'web.archive.org' else None
+        if stamp:
+            observed = int(stamp.group(1))
+        else:
+            row = conn.execute('select fetched_at from live where url=?', (url,)).fetchone()
+            observed = datetime.datetime.fromisoformat(str(row[0]).replace('Z', '+00:00')).year if row else None
+        return page_text_lines(stored['raw']).splitlines(), observed
+    except (sqlite3.OperationalError, ValueError, TypeError, OverflowError):
+        return None, None
+
+
+def _graduated_cv_episode(e, proof, year, source_lines=None, observed_year=None):
+    """Read only source-validated, closed PhD rows beneath a real Graduated heading.
+
+    Require the complete literal heading-to-target block. Every intervening
+    line is a complete degree row; the target is final and unique. Raw source
+    lines, not editable quote line breaks, establish the heading boundary.
+    """
+    quote = proof.get('quote')
+    if (not isinstance(quote, str) or not source_lines
+            or type(observed_year) is not int):
+        return False
+    lines = [norm_text(line) for line in quote.splitlines() if line.strip()]
+    actual = [norm_text(line) for line in source_lines if line.strip()]
+    if len(lines) < 2 or lines[0] != 'graduated':
+        return False
+    if not any(actual[i:i + len(lines)] == lines
+               for i, line in enumerate(actual) if line == 'graduated'):
+        return False
+    token = r"[^\W\d_]+(?:[-'’][^\W\d_]+)*\.?"
+    person = token + r'(?:\s+' + token + r'){1,5}'
+    row = re.compile(
+        r'(?P<name>' + person + r')\s*\(\s*ph\.?\s*d\.?\s*,?\s*'
+        r'(?P<year>\d{4})\s*\)\s*'
+        r'(?:\(\s*first\s+job\s*:[^()\n]+\))?\s*'
+    )
+    reserved = {'current', 'students', 'expected', 'graduation', 'new', 'section',
+                'not', 'graduated', 'future', 'prospective', 'incoming', 'start',
+                'starting', 'candidate', 'present', 'faculty', 'postdoc', 'alumni'}
+    target = norm_text(e.get('name') or '')
+    matches = []
+    for index, line in enumerate(lines[1:]):
+        match = row.fullmatch(line)
+        if not match or set(re.findall(r'[^\W\d_]+', match['name'])) & reserved:
+            return False
+        end = int(match['year'])
+        if not 1900 <= end <= min(observed_year, WINDOW[1]):
+            return False
+        if norm_text(match['name']) == target:
+            matches.append((index, end))
+    return matches == [(len(lines) - 2, year)]
+
+
+def scope_episode_time_findings(e, proof, source_lines=None, observed_year=None):
     """Require the asserted date to describe this person's actual role episode."""
     if not isinstance(proof, dict):
         return ['scope_hold.time_source needs a closed kind and source year']
@@ -956,6 +1023,8 @@ def scope_episode_time_findings(e, proof):
         # member's graduation elsewhere on the same retained page.
         if not name or name not in quote or quote != norm_text(role.get('quote') or ''):
             return ['scope_hold historical date needs this named person in the same role/episode quote']
+        if _graduated_cv_episode(e, proof, year, source_lines, observed_year):
+            return []
         before, after = quote.split(name, 1)
         role_words = r'(?:ph\.?\s*d\.?|doctoral|graduate|masters?|undergraduate)?\s*(?:students?|candidates?|members?)?'
         past_heading = re.fullmatch(r'(?:former|alumni)\s*' + role_words + r'\s*[:,-]?\s*', before)
@@ -976,7 +1045,8 @@ def scope_episode_time_findings(e, proof):
 
 def scope_time_findings(e, proof, conn):
     """Check a held entry's explicit source-time basis against bytes and capture metadata."""
-    bad = scope_episode_time_findings(e, proof)
+    source_lines, observed = _captured_scope_time_context(proof, conn)
+    bad = scope_episode_time_findings(e, proof, source_lines, observed)
     if bad:
         return bad
     kind, year = proof['kind'], proof['year']
@@ -1326,13 +1396,14 @@ def page_supported_exclusion(e, pi):
     return False
 
 
-def entry_counts(rec_entry, rows):
+def entry_counts(rec_entry, rows, conn=None):
     """Per sampled PI: L eligible names, K of them recorded; Lc/Kc the current-PhD part; and the exclusions."""
     c = collections.Counter()
     for e in rec_entry.get('listed') or []:
         kind, curphd = classify_entry(e)
         c['listed'] += 1
         if kind == 'scope_unproven':
+            curphd = source_scope_current_phd(e, conn=conn)
             c['scope_unproven'] += 1
             c['excluded'] += 1   # no outside-school exemption: the existing X cap still applies
             c['Lc_unproven'] += curphd or classify_entry({k: v for k, v in e.items() if k != 'scope_hold'})[1]
@@ -1517,7 +1588,7 @@ def evaluate_record(key, rec, st=None, binds_now=None, conn=None, pis=None):
                     fnd.append(f'{r["pi"]}: {e.get("name")!r}: outside-school proof needs a captured, hash-matched line naming both the student and the other institution')
                 else:
                     proven_external += 1
-        c = entry_counts(r, st.get(r['pi'], []))
+        c = entry_counts(r, st.get(r['pi'], []), conn=conn)
         per_pi[r['pi']] = c
         if c['scope_unproven'] and not c['L']:
             measured.update(verdict='unverifiable', unverifiable_reason='source_scope_unverifiable')
