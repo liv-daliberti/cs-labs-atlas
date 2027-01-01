@@ -1,0 +1,315 @@
+{
+ "school": "osu",
+ "generated_at": "2027-01-01T00:54:47+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [],
+ "papers": [],
+ "hand_review_20261231": [
+  {
+   "pi": "Andrea Sims",
+   "name": "Katya Rouzina",
+   "decision": "rejected",
+   "reason": "Named as a co-organizer of a symposium; no advising by this PI stated.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/morphology/tag/alumni/",
+    "sha256": "c1c9a7107408badb3534540ba9559a10d29e205619640492a18caacba48e90f6"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Yogita Karale",
+   "decision": "rejected",
+   "reason": "Printed as \"Dr.\", with a discipline and no role: no student level stated.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Philip Oteng",
+   "decision": "rejected",
+   "reason": "The page gives a discipline only: no student level and no date, on a page whose newest dated entry is from 2021.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Ramy El-Assal",
+   "decision": "rejected",
+   "reason": "The page gives a discipline only: no student level and no date, on a page whose newest dated entry is from 2021.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Ahmad Tokey",
+   "decision": "rejected",
+   "reason": "The page gives a discipline only: no student level and no date, on a page whose newest dated entry is from 2021.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Abigail Underwood",
+   "decision": "rejected",
+   "reason": "The page gives a discipline only: no student level and no date, on a page whose newest dated entry is from 2021.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Ayaz Hyder",
+   "name": "Claire Forrestal",
+   "decision": "rejected",
+   "reason": "The page gives a discipline only: no student level and no date, on a page whose newest dated entry is from 2021.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hyder.22/students/",
+    "sha256": "019b693e130f51ed76dcb8d94fb0687aa15596628b4f7ba815bb812ee5c35d6c"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Shiyang Leng",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Abdelrahman Ibrahim",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Mohamed Nafea",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Burak Varan",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Basak Guler",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Aylin Yener",
+   "name": "Malak Shah",
+   "decision": "rejected",
+   "reason": "Student at Penn State, the PI's previous school; the PI came to Ohio State in January 2020.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://aylinyener.github.io/former-students.html",
+    "sha256": "0a8779feaa86705d1aaf2e9e5892bcfe222733a5cdf641003f99354b8ffa6751"
+   }
+  },
+  {
+   "pi": "Dongjun Chung",
+   "name": "Kairavee Thakkar",
+   "decision": "rejected",
+   "reason": "Bioinformatics analyst: staff.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://sites.google.com/site/statdchung/group-members",
+    "sha256": "05e86bc704e32aa8f96bcfe9a929f5f7b149859fd6bc2345d513a4e6e6499e92"
+   }
+  },
+  {
+   "pi": "Dongjun Chung",
+   "name": "Zequn Sun",
+   "decision": "rejected",
+   "reason": "Began the doctorate at the Medical University of South Carolina, the PI's previous school until 2019; the page names no school for the entry.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://sites.google.com/site/statdchung/group-members",
+    "sha256": "05e86bc704e32aa8f96bcfe9a929f5f7b149859fd6bc2345d513a4e6e6499e92"
+   }
+  },
+  {
+   "pi": "Dongjun Chung",
+   "name": "Aastha Khatiwada",
+   "decision": "rejected",
+   "reason": "Began the doctorate at the Medical University of South Carolina, the PI's previous school until 2019; the page names no school for the entry.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://sites.google.com/site/statdchung/group-members",
+    "sha256": "05e86bc704e32aa8f96bcfe9a929f5f7b149859fd6bc2345d513a4e6e6499e92"
+   }
+  },
+  {
+   "pi": "Sami Khanal",
+   "name": "Roberta Franks",
+   "decision": "rejected",
+   "reason": "Program assistant: staff; the automatic role is wrong.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://agsensing.osu.edu/people#main-content",
+    "sha256": "fa814ff9d524f587bea9186b4d8270ede18e9c31a2b752fca6a1a06d0933ba39"
+   }
+  },
+  {
+   "pi": "Sami Khanal",
+   "name": "Dewi Kharismawati",
+   "decision": "rejected",
+   "reason": "Postdoctoral researcher; the automatic role belongs to the neighbouring entry.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://agsensing.osu.edu/people#main-content",
+    "sha256": "fa814ff9d524f587bea9186b4d8270ede18e9c31a2b752fca6a1a06d0933ba39"
+   }
+  },
+  {
+   "pi": "Sami Khanal",
+   "name": "Jongmin Park",
+   "decision": "rejected",
+   "reason": "Postdoctoral scholar; the automatic role belongs to the neighbouring entry.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://agsensing.osu.edu/people/category/alumni",
+    "sha256": "f4fb4cdba11f94b40a1aa639777a07e3f5934bbe1832a07a614122edcc47e3eb"
+   }
+  },
+  {
+   "pi": "Sean Downey",
+   "name": "Xinyi Wu",
+   "decision": "rejected",
+   "reason": "Recorded by hand with the printed role and years (PhD student, 2023-2025); the automatic row lost the role.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hclab/people/",
+    "sha256": "c69859c7571a1ba9094f51778dc6682a770e536b66bd72ab98a8a11c0f135651"
+   }
+  },
+  {
+   "pi": "Sean Downey",
+   "name": "Kendra Pryor",
+   "decision": "rejected",
+   "reason": "Undergraduate 2016-2017; the PI was at the University of Maryland until 2017 and the entry names no school.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hclab/people/",
+    "sha256": "c69859c7571a1ba9094f51778dc6682a770e536b66bd72ab98a8a11c0f135651"
+   }
+  },
+  {
+   "pi": "Sean Downey",
+   "name": "Aniqa Elahi",
+   "decision": "rejected",
+   "reason": "Undergraduate 2016-2017; the PI was at the University of Maryland until 2017 and the entry names no school.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/hclab/people/",
+    "sha256": "c69859c7571a1ba9094f51778dc6682a770e536b66bd72ab98a8a11c0f135651"
+   }
+  },
+  {
+   "pi": "Xiaolin Cheng",
+   "name": "Alessio Macorano",
+   "decision": "rejected",
+   "reason": "The entry gives years only, no student role.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/chenglab/people/",
+    "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9"
+   }
+  },
+  {
+   "pi": "Xiaolin Cheng",
+   "name": "Zhenyu Wang",
+   "decision": "rejected",
+   "reason": "Visitor from Fudan University; no student role stated.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/chenglab/people/",
+    "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9"
+   }
+  },
+  {
+   "pi": "Xiaolin Cheng",
+   "name": "Sijin Wu",
+   "decision": "rejected",
+   "reason": "Printed as \"Dr.\", visitor from the Dalian Institute of Chemical Physics: not a student.",
+   "reviewer": "claude-s06-1228",
+   "date": "2026-12-31",
+   "source": {
+    "url": "https://u.osu.edu/chenglab/people/",
+    "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9"
+   }
+  }
+ ]
+}
