@@ -133,7 +133,7 @@ def main():
                 expected = observation['results'][school]['guarded_inputs'][str(source)]['sha256']
                 capture(source, destination, expected)
             else:
-                retained(f'hierarchy/{school}/{name}', destination)
+                retained(f'hierarchy/{school}/{name}', destination)  # route-ok: frozen publisher manifest key, not a live research path
         if school in targets:
             home_path = P.data('home-departments-school.json', school)
             homes = merge_rows(shared_homes, read_guarded(home_path), school)
@@ -158,7 +158,7 @@ def main():
                 key = ('copies/' if name == 'copies.json' else 'paper-code/') + school + '.json'
                 if key in old['files']:
                     retained(key, destination)
-        website_key = f'hierarchy/{school}/lab-websites.json'
+        website_key = f'hierarchy/{school}/lab-websites.json'  # route-ok: frozen publisher manifest key, not a live research path
         if school in targets:
             website = P.data('lab-websites.json', school)
             if website.is_file():
@@ -166,7 +166,7 @@ def main():
         elif website_key in old['files']:
             retained(website_key, output / 'lab-websites.json')
         for name in ('gap-evidence.json', 'gate-exceptions.json', 'publication-holds.json'):
-            key = f'hierarchy/{school}/{name}'
+            key = f'hierarchy/{school}/{name}'  # route-ok: frozen publisher manifest key, not a live research path
             destination = output / 'reviewed' / name
             if school in targets:
                 source = P.school_part(school, 'reviewed') / name
@@ -178,7 +178,7 @@ def main():
             for report in sorted(P.school_part(school, 'reports').glob('STAGE-*.md')):
                 capture(report, output / 'reports' / report.name)
         else:
-            prefix = f'hierarchy/{school}/reports/STAGE-'
+            prefix = f'hierarchy/{school}/reports/STAGE-'  # route-ok: frozen publisher manifest key, not a live research path
             for key in old['files']:
                 if key.startswith(prefix) and key.endswith('.md'):
                     retained(key, output / 'reports' / Path(key).name)
