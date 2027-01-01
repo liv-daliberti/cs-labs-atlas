@@ -6666,6 +6666,56 @@ def hold_student_proposals(school, rows, closed):
     json.dump(doc, open(P.data_w('labpage-student-proposals-held.json', school), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
 
+PREPRINT_DOI = ('10.48550/', '10.1101/', '10.2139/ssrn', '10.21203/rs.', '10.20944/preprints')
+PREPRINT_VENUE = re.compile(r'arxiv|medrxiv|biorxiv|ssrn|research square|preprints\.org', re.I)
+# A listing that itself presents the work as unpublished: review/submission wording, or a preprint server as the venue.
+# Bracketed link labels ('[ Preprint ]', '[arXiv]', '[ PDF ]') are not the venue and are removed first.
+LISTED_UNPUBLISHED = re.compile(r'\b(?:in review|under review|under submission|in submission|submitted|manuscript|working paper|arxiv|preprint|corr|medrxiv|biorxiv|ssrn)\b', re.I)
+
+
+def date_by_listed_venue(adds, today=None):
+    """R-PAP-26 for lab-page additions (2026-12-31): a preprint row (a preprint-server DOI, or a preprint server as the venue)
+    whose PI's own publications page lists it at a venue in another year within two years is dated by that listed venue
+    year, as R-PAP-26 dates a deposit by the PI's DBLP venue record. The page is the PI's own record of the venue version;
+    the build then checks the appointment and the window at that year (recovered_dates: date = year). Not when the listing
+    itself presents the work as unpublished (in review, submitted, a preprint server as venue), when the listing's own text
+    does not carry the year ('2024' or "NeurIPS'24"; a section heading is not the venue), when the listed year is after the
+    current year (forthcoming), or when a reviewed Crossref publication date is recorded. Cornell and Utah
+    papers rounds (2026-12-31): CVPR 2024 listed, arXiv 2023 row; RLC 2024 listed, arXiv 2023 row; JAMA Netw Open 2026
+    listed, medRxiv 2025 row. The preprint year stays in `dated_by`."""
+    this_year = int((today or datetime.date.today().isoformat())[:4])
+    n = 0
+    for a in adds:
+        ev = a.get('evidence') or {}
+        lp = ev.get('labpage') or {}
+        if ev.get('publication_date_source') or a.get('dated_by'):
+            continue
+        doi = str(a.get('doi') or '').lower()
+        if not (doi.startswith(PREPRINT_DOI) or PREPRINT_VENUE.search(str(a.get('venue') or ''))):
+            continue
+        try:
+            y, ly = int(a.get('year')), int(lp.get('listed_year'))
+        except (TypeError, ValueError):
+            continue
+        if ly == y or abs(ly - y) > 2 or ly > this_year:
+            continue
+        quote = re.sub(r'\[[^\]]{0,40}\]', ' ', str(lp.get('quote') or ''))
+        for t in (lp.get('listed_title'), a.get('title')):
+            if t:
+                quote = quote.replace(str(t), ' ')
+        if not quote.strip() or LISTED_UNPUBLISHED.search(quote):
+            continue
+        if not re.search(rf"(?<!\d){ly}(?!\d)|['\u2019]{ly % 100:02d}(?!\d)", quote):
+            continue   # the year must be the listing's own ('2024', "NeurIPS'24"), not a section heading the extractor carried
+        if re.search(rf"(?<!\d){y}(?!\d)|['\u2019]{y % 100:02d}(?!\d)", quote):
+            continue   # the listing also carries the row's own year ("DCC '23, March 2023" with a cited 2022 work): no single venue year
+        a['dated_by'] = dict(rule='R-PAP-26', source='labpage_listing', preprint_year=y, venue_year=ly,
+                             url=lp.get('url'), sha256=lp.get('sha256'))
+        a['year'] = ly
+        n += 1
+    return n
+
+
 def write_audit(school, recs, stu_adds, pap_adds):
     prev_f = P.data('labpage-additions.json', school)
     prev_raw = prev_f.read_bytes() if prev_f.exists() else None
@@ -6674,6 +6724,7 @@ def write_audit(school, recs, stu_adds, pap_adds):
     pages = cached_title_pages(pap_adds, school)
     fix_titles_from_arxiv(pap_adds, school=school, pages=pages)
     apply_paper_metadata_reviews(pap_adds, prev.get('hand_review_paper_metadata') or [], pages)
+    date_by_listed_venue(pap_adds)   # R-PAP-26: a preprint row the PI's page lists at a venue is dated by that venue year
     out = P.data('labpage-audit.jsonl.gz', school)
     with gzip.open(str(out) + '.tmp', 'wt', encoding='utf-8') as f:
         for r in recs:

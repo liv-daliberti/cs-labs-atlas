@@ -247,6 +247,13 @@ earliest if several, for the appointment check and the row's year (`dated_by`: t
 Engelhardt's ML4H 2023 paper had only its October 2021 arXiv record; Sandholm's IJCAI 2009 paper was a 2018 KiltHub
 deposit. A venue version from before the atlas window (2016) takes the row out (`dated_before_window`): a later deposit
 or preprint of an older paper is not a lab paper of 2016-2026. `venue_version_date`.
+Lab-page additions (2026-12-31, owner: best judgement): the PI's own publications page is a second venue-version record. A
+preprint addition (a preprint-server DOI such as 10.48550/arXiv or 10.1101/medRxiv, or a preprint server as venue) whose listing
+names it at a venue in another year within two years, with that year in the listing's own text and not the row's year, is dated
+by the listed year (`dated_by`: rule, source labpage_listing, preprint_year, venue_year, page url and sha256); not when the listing
+calls it in review, submitted or a preprint, when the year is after the current year, or when a reviewed Crossref date is
+recorded. The Cornell and Utah papers rounds found these as the only doubtful rows (CVPR 2024 listed, arXiv 2023 row).
+`labpage_audit.date_by_listed_venue`.
 
 ### R-PAP-27 (2026-11-02, owner: accuracy pass) — commentaries, columns and short invited abstracts
 The Michigan stage-9 sample found a CACM 'Technical perspective' (one page), a CACM Viewpoint (3 pages) and a two-page SIGCSE

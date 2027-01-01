@@ -189,6 +189,7 @@ list), `no_lab_page`, `page_not_captured`, `page_unparseable`.
   byline, falls in the appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the
   PI) is a lab paper with identity `labpage_listing` (R-PAP-04). Each row has the `labpage-recovered.jsonl.gz` row shape
   (`pi, key, title, year, doi, venue, byline, arxiv, evidence`).
+  A preprint row the page lists at a venue in another year is dated by that listed venue year (R-PAP-26, `dated_by`).
 
 **Integration (to apply in the next full rebuild, not by the audit):**
 
