@@ -4,31 +4,50 @@
  "rounds": [
   {
    "round": 1,
-   "date": "2026-12-28",
-   "label": "first lab-page additions round after a full hand review: fresh random sample of 12 proposed students (seed 134895263), independent reviewer claude-s3-all-1219-reviewer-rice",
-   "additions_generated_at": "2026-12-28T23:37:12+00:00",
-   "students": {
-    "sampled": 12,
-    "seed": 134895263,
-    "membership_errors": 0.0,
-    "doubtful_count": 0,
-    "role_or_year_errors": 0
-   },
+   "date": "2026-12-31",
+   "label": "papers round after the 12-31 recover with the metadata cleaner (18 proposed): all 18 sampled (seed 2014198592), independent reviewer claude-s3-all-1219-lppapers-rice-r1; drawer claude-s3-all-1219",
+   "additions_generated_at": "2027-01-01T00:29:09+00:00",
+   "students": null,
    "papers": {
-    "sampled": 0,
-    "seed": null,
-    "errors": 0,
-    "note": "no lab-page paper additions (0 proposed): nothing is wired, nothing to sample"
+    "sampled": 18,
+    "seed": 2014198592,
+    "errors": 2,
+    "doubtful_count": 0
    },
    "items": {
-    "membership": [],
-    "doubtful": [],
-    "role_or_year": []
+    "papers": [
+     "[9] Anastasios Kyrillidis, Strong Lottery Ticket Hypothesis with perturbation (2023, no DOI): title drops the Greek letter (published 'with ε–perturbation', PMLR page 1 and the lab page's own BibTeX); venue empty",
+     "[13] Todd Treangen, Resistome patterns ... Clostridioides difficile isolates (10.1093/ofid/ofad500.1787): not a paper, an IDWeek poster abstract in an OFID supplement (OpenAlex type conference-abstract)"
+    ],
+    "papers_doubtful": []
    },
-   "membership_score": 0.0,
-   "role_year_errors": 0,
+   "membership_score": null,
+   "role_year_errors": null,
+   "paper_score": 2.0,
+   "result": "fail",
+   "note": "Fail: one listing-line title fault and one conference abstract accepted as a paper. Not scored: [2] trailing period in the title, [16] byline splits one coauthor's name. Rule fix (conference abstracts are not papers; listed titles must not lose symbols), re-run and a NEW seed follow. Verdicts: scratch/s3-all-1219/s6/rice/lppapers-r1/verdicts-papers.json"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-31",
+   "label": "papers round after round 1 failed: meeting-abstract rule for OFID supplements, one reviewed title correction against the stored PMLR page 1; all 17 proposed sampled (seed 1643282621), independent reviewer claude-s3-all-1219-lppapers-rice-r2; drawer claude-s3-all-1219",
+   "additions_generated_at": "2027-01-01T00:35:41+00:00",
+   "students": null,
+   "papers": {
+    "sampled": 17,
+    "seed": 1643282621,
+    "errors": 0,
+    "doubtful_count": 0
+   },
+   "items": {
+    "papers": [],
+    "papers_doubtful": []
+   },
+   "membership_score": null,
+   "role_year_errors": null,
    "paper_score": 0.0,
-   "result": "pass"
+   "result": "pass",
+   "note": "Reviewer notes (not scored): #9 byline splits one coauthor's name into two; #11 venue empty (PMLR v206 = AISTATS 2023); #7 #10 #17 carry the arXiv preprint's venue/DOI while the page lists the published venue; #12 page title adds a word the arXiv title lacks (row matches arXiv). Verdicts: scratch/s3-all-1219/s6/rice/lppapers-r2/verdicts-papers.json"
   }
  ]
 }
