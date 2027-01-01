@@ -598,5 +598,314 @@
    "reason": "Reviewed 2020–2021 Toronto appointment: the accepted DBLP person cache has 302 records, but the Toronto OpenAlex school sweep and PI publication list yield no work with verified Toronto PI authorship during that appointment; Oxford records his move in fall 2021. This is an attribution hold, not a claim of no publications.",
    "evidence": "hierarchy/toronto/reviewed/census-overrides-school.json, Jakob Foerster.paper_yield_review (Toronto faculty listing capture SHA 6a23ac96544c750ca365bcd113cf4d6952120b7496aafa6862b513dac7e6d4fc; Oxford appointment source; DBLP pid/176/5095; package report SHA 9215945b90dd6a6e8db174d7118eaf170a0c1b72f3f0e9ddba9bc2b44b47db4c)"
   }
+ },
+ "ntu": {
+  "Bo PENG": {
+   "verdict": "zero_is_right",
+   "reason": "NTU EEE Nanyang Assistant Professor seen only on the 2026 listing; a condensed-matter theorist who was at Cambridge (TCM, bp432@cam.ac.uk; OpenAlex A5036958520), whose 2016-2026 works name Cambridge, Fudan or other employers. His 2025-2026 works found name Cambridge, not NTU. The NTU-affiliated 'Bo Peng' works are namesakes (environmental chemistry; an NTU physics co-author of Bo Yang). Revisit when NTU-bylined papers of his group appear.",
+   "evidence": [
+    {
+     "url": "https://sites.google.com/view/peng-lab-tcm",
+     "quote": "Peng Lab: 'Our group designs quantum materials using theory and modelling'; S1-B1b-38 50 Nanyang Avenue; b.peng@ntu.edu.sg; bp432@cam.ac.uk"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1021/acs.nanolett.5c06318",
+     "quote": "2026-05-01, Bo Peng: 'Theory of Condensed Matter Group, Cavendish Laboratory, Cambridge, United Kingdom'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Ying Shirley Meng": {
+   "verdict": "zero_is_right",
+   "reason": "NTU appointment observed only on the 2026 MSE faculty page. Her 2016-2025 works name UC San Diego or University of Chicago. The only work found with her own NTU affiliation is a 2026-10-30 editorial ('How can science create real-world impact?'), not a research paper. Revisit when NTU research papers appear.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works/doi:10.1007/s44503-026-00021-1",
+     "quote": "2026-10-30 editorial, Ying Shirley Meng: Nanyang Technological University; University of Chicago"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1002/aenm.202402986",
+     "quote": "2024, Ying Shirley Meng: 'Pritzker School of Molecular Engineering, University of Chicago'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "CHAN Chee Keong": {
+   "verdict": "fix",
+   "reason": "Two works name NTU EEE inside the window (10.4236/jcc.2018.61001, 2017-12; 10.4236/jcc.2018.612009, 2018) but the only dated listing is 2019 and there is no identity anchor. Also the NTU research profile (captures 2017, 2018, 2020) gives his title as Senior Lecturer (the biography also mentions an Associate Professor promotion). Fix: review the rank first; if teaching-track, exclude as PI (D-0209). If he stays a PI, add a reviewed period from these profiles (2017-2020) and reviewedOpenAlex A5110263946.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20170720045710id_/http://research.ntu.edu.sg:80/expertise/academicprofile/pages/StaffProfile.aspx?ST_EMAILID=ECKCHAN",
+     "quote": "Dr Chan Chee Keong Senior Lecturer School of Electrical & Electronic Engineering",
+     "sha256": "7490eb7be9bf59afb206292d19a476813369a5a461854ea2961b09794d7b3837"
+    },
+    {
+     "url": "https://web.archive.org/web/20180708213229id_/http://research.ntu.edu.sg:80/expertise/academicprofile/pages/StaffProfile.aspx?ST_EMAILID=ECKCHAN",
+     "quote": "He then joined NTU as a lecturer, was promoted to Senior Lecturer and then to Associate Professor.",
+     "sha256": "96e8bad3f1eb3bf96a6ef2a75a9283c9cd90568fd62c8e54ceac7c168b2da575"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5110263946,publication_year:2016-2026",
+     "quote": "Chee Keong Chan, 'School of Electrical and Electronic Engineering, Nanyang Technological University': 10.4236/jcc.2018.61001 and 10.4236/jcc.2018.612009"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  }
+ },
+ "purdue": {
+  "Buster Dunsmore": {
+   "verdict": "zero_is_right",
+   "reason": "Listed Associate Professor 2016-2026, but no 2016-2026 work: DBLP Hubert E. Dunsmore has none, OpenAlex A5109372697 has none (Purdue works end 1999), and no Purdue-affiliated 'Dunsmore' work exists in the window.",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/d/HubertEDunsmore",
+     "quote": "local DBLP dump dblp-2026-09-01 (hierarchy/purdue/dblp-dump-persons-school.json.gz): 0 publications dated 2016-2026"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5109372697,publication_year:2016-2026",
+     "quote": "count 0"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=raw_author_name.search:Dunsmore,institutions.id:I219193219,publication_year:2016-2026",
+     "quote": "count 0"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Ahmed K. Elmagarmid": {
+   "verdict": "zero_is_right",
+   "reason": "Purdue Professor Emeritus on the listings; executive director of QCRI in the window, and his research papers name QCRI/HBKU (the two 2017 arXiv papers with Purdue co-authors mark him as QCRI on page 1). The only works crediting him to Purdue are 2017-2018 Encyclopedia of Database Systems reference entries (type reference-entry, not papers; first published in the 2009 edition).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/1712.09437",
+     "quote": "El Kindi Rezig* Mourad Ouzzani<> Walid G. Aref* Ahmed K. Elmagarmid<> ... *Purdue University <>Qatar Computing Research Institute; aelmagarmid@hbku.edu.qa",
+     "sha256": "f3adcefd7e0deb2d2db4fba4e4b8b537a14e6a3ff17e7ce570b79892854f631e"
+    },
+    {
+     "url": "https://arxiv.org/pdf/1712.08971",
+     "quote": "Purdue University; Qatar Computing Research Institute; aelmagarmid@hbku.edu.qa",
+     "sha256": "1bddc564512ac24ebf443596306858ad06278b5a8d2c11742522ee6b08cf0316"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1007/978-0-387-39940-9_736",
+     "quote": "2009 'Generalization of ACID Properties', Medjahed, Ouzzani, Elmagarmid (first edition of the 2018 reference entry)"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Kihong Park": {
+   "verdict": "zero_is_right",
+   "reason": "Listed Associate Professor 2016-2026 (networking/security) with no 2016-2026 paper: OpenAlex A5047146370 has none, no work names 'Kihong Park' at Purdue, and his lab's publication page stops at 2009. The DBLP page p/KihongPark mixes in 2016-2025 namesakes (computer vision, atmosphere); the Purdue 'K. Park' hits are pharmaceutics (Kinam Park) and others.",
+   "evidence": [
+    {
+     "url": "https://www.cs.purdue.edu/nsl/recent-pubs.html",
+     "quote": "Kihong Park, Recent Publications: entries dated 1998-2009 only",
+     "sha256": "cb06b21f107c968c39f556fad89459f246757cdf4e9c851ee9b48c54b5ac1260"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5047146370,publication_year:2016-2026",
+     "quote": "count 0"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=raw_author_name.search:%22Kihong Park%22,institutions.id:I219193219,publication_year:2016-2026",
+     "quote": "count 0"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Hatef Monajemi": {
+   "verdict": "zero_is_right",
+   "reason": "Listed Assistant Professor only in 2020 and 2021. DBLP has 2016-2019 works only, and OpenAlex 2016-2020 works name Stanford or no institution; no work in any year names Purdue.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5017796429,publication_year:2016-2026",
+     "quote": "9 works 2016-2020, affiliations Stanford University or none; 2020-09 JASA: 'Department of Statistics, Stanford University'"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=raw_author_name.search:Monajemi,institutions.id:I219193219,publication_year:2016-2026",
+     "quote": "count 0"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  }
+ },
+ "gatech": {
+  "Chris Peikert": {
+   "verdict": "zero_is_right",
+   "reason": "Left Georgia Tech for Michigan effective 2015-09-01, before the window (the 2016 Georgia Tech page was stale; he is on the reviewed period 2009 to 2015-09-01). No 2016-2018 work names Georgia Tech for him; his works name Michigan.",
+   "evidence": [
+    {
+     "url": "https://regents.umich.edu/files/meetings/07-15/2015-07-IV-1-8.pdf",
+     "quote": "Peikert, Christopher J., associate professor of electrical engineering and computer science, with tenure, College of Engineering, effective September 1, 2015.",
+     "sha256": "c86a9c4a09c06b37c1c793a68a27a757c2d68ece2a75027b8595b1bcf0051731"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=raw_author_name.search:%22Chris Peikert%22,institutions.id:I130701444,publication_year:2016-2018",
+     "quote": "1 work (ALCHEMY, CCS 2018); Peikert's own affiliation is University of Michigan"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "H. Venkateswaran": {
+   "verdict": "zero_is_right",
+   "reason": "Listed 2016-2018 (Associate Chair for Academic Programs) with no publication in the window: DBLP has none, OpenAlex A5041914861 has none, and the Georgia Tech 2016-2018 'Venkateswaran' works are other people.",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/52/5407",
+     "quote": "local DBLP dump dblp-2026-09-01 (hierarchy/gatech/dblp-dump-persons-school.json.gz): 0 publications dated 2016-2026"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5041914861,publication_year:2016-2026",
+     "quote": "count 0"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Jack Poulson": {
+   "verdict": "zero_is_right",
+   "reason": "Listed only in 2016 (page captured September 2016). His two 2016 works name Stanford, not Georgia Tech: the SISC 38(6) paper's first page (submitted 2014, published 2016-12) and arXiv 1607.01477. Later works (2019-2020) are outside the listing.",
+   "evidence": [
+    {
+     "url": "https://www.cs.utexas.edu/~flame/pubs/2D3DFinal.pdf",
+     "quote": "Institute for Computational and Mathematical Engineering, Stanford University, Stanford, CA 94305 (poulson@stanford.edu).",
+     "sha256": "aebeb980dbbbcb60d0b300cb72d20acfe58401d003738205274e2e712edd2c82"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5030891646,publication_year:2016-2017",
+     "quote": "1607.01477: Jack Poulson, 'Department of Mathematics, Stanford University'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Alex Ozdemir": {
+   "verdict": "fix",
+   "reason": "Starts at Georgia Tech in 2026 (listing 2026 'Starting Fall'26', period from 2026-08-19). Two 2026-08-12 USENIX Security papers name Georgia Tech for him ('FLOSS: Fast Linear Online Secret-Shared Shuffling', 'Orbit: Optimizing Rescale and Bootstrap Placement...'); the Georgia Tech sweep has no hit for his name, so they were never considered. Fix: refresh the Georgia Tech 2026 sweep (or pull pi-works), add reviewedOpenAlex A5062208593, rebuild; same-year listing 2026 covers them.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works?filter=raw_author_name.search:%22Alex Ozdemir%22,institutions.id:I130701444,publication_year:2026",
+     "quote": "FLOSS and Orbit: 'Max Planck Institute for Security and Privacy and Georgia Institute of Technology'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Abhishek Shetty": {
+   "verdict": "fix",
+   "reason": "Listed as Georgia Tech assistant professor in 2026. Three October 2026 arXiv papers name Georgia Tech on page 1 (2610.10499, 2610.27402, 2610.29172); they are in the school data as affiliated hits but no identity anchor ties them (no reviewed OpenAlex id; newer than the DBLP dump). Fix: add reviewedOpenAlex A5091617821 and rebuild.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2610.10499",
+     "quote": "Abhishek Shetty, Georgia Tech",
+     "sha256": "87bb914d99a7318fd766c8f624be99cf0e11d23545c6663acc68ce2cafd9579e"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2610.27402",
+     "quote": "Abhishek Shetty, Georgia Institute of Technology",
+     "sha256": "05e55efce30950e5736ea0537bc4cc0e4ca106027d55576ab4aa50cfb81f8515"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2610.29172",
+     "quote": "Abhishek Shetty, 2 Georgia Institute of Technology",
+     "sha256": "10290264e4c2813e4a19b934240f6670d1934917789ce7229cbd184f51a01856"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  }
+ },
+ "tsinghua": {
+  "何卓论": {
+   "verdict": "fix",
+   "reason": "Tsinghua CS assistant professor from 2026. arXiv 2611.26912 (2026-11-19) names Tsinghua for Zhuolun He (corresponding author); his earlier 2026 works name CUHK. Fix: get this paper into the Tsinghua 2026 data and tie identity by DBLP PID 194/3907 (next dump) or a reviewed paper entry. Do not bind OpenAlex A5039671544: it mixes a Sichuan Agricultural University namesake.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2611.26912",
+     "quote": "Zhuolun He 2,dagger ... 2 Tsinghua University",
+     "sha256": "e6cdf298b41a60ba617dd90bec983467ac5b92e8da751660e7043f8f12005619"
+    },
+    {
+     "url": "https://www.cs.tsinghua.edu.cn/info/1113/7367.htm",
+     "quote": "2026年至今，清华大学，计算机科学与技术系，助理教授",
+     "sha256": "ba841d853106976ed806036a0027a7922e63d0af84caae7229c0b1facbdecf1a"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Frances Foong Yao": {
+   "verdict": "fix",
+   "reason": "A 2017 paper names IIIS, Tsinghua for her ('An O(n^2) Algorithm for Computing Optimal Continuous Voltage Schedules', identified, dropped as outside appointment), but the only dated listing is the 2026 IIIS page. Fix: review her IIIS appointment period (archived IIIS people pages around 2012-2017; OpenAlex shows Tsinghua 2012-2017) so the 2017 paper is admitted.",
+   "evidence": [
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5102463516,publication_year:2017",
+     "quote": "Frances F. Yao: 'Institute for Interdisciplinary Information Sciences, Tsinghua University, Beijing, China'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "郁昱": {
+   "verdict": "fix",
+   "reason": "Mis-listed as a ladder PI: the IIIS profile titles him 访问教授 (visiting professor), and he is a Shanghai Jiao Tong professor; the 2026 works checked name SJTU, Shanghai Qi Zhi or ECNU, not Tsinghua. The one identified 2025 hit (GPV preimage sampling) credits him to SJTU and Qi Zhi in current OpenAlex. Fix: exclude as Tsinghua PI (visiting appointment) via the reviewed overrides; zero lab papers is otherwise what the evidence gives.",
+   "evidence": [
+    {
+     "url": "https://iiis.tsinghua.edu.cn/rydw/jzjs/yuyu.htm",
+     "quote": "郁昱 访问教授",
+     "sha256": "77e768486d06186d0ed7ce561570615fa5cd491ac6848d9c789a5f104f65fb68"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1007/978-981-95-5099-9_8",
+     "quote": "Yu Yu: 'Shanghai Jiao Tong University', 'Shanghai Qi Zhi Institute'"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  },
+  "Xueyan Zou": {
+   "verdict": "fix",
+   "reason": "Tsinghua College of AI assistant professor from 2026-01 (IEI Lab). 2026 arXiv papers name Tsinghua for Zou (2605.15185, 2605.18743, 2611.20557, 2611.29610, 2612.28265, 2612.30834). Fix: add reviewedOpenAlex A5112985166 (or DBLP identity), refresh the Tsinghua 2026 data and rebuild.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2605.18743",
+     "quote": "Xueyan Zou 1,* ... 1 Tsinghua University",
+     "sha256": "9378f231950342fd763a8ec360093263a2c5580d18ece5b9f83058409e00e54d"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2611.20557",
+     "quote": "Xueyan Zou 2 ... 2 Tsinghua University",
+     "sha256": "39faff882d72ae43ea5ac0ccedbf4b88e99b7b7da79af25de0588a9b449d3538"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  }
+ },
+ "utaustin": {
+  "Gordon Novak": {
+   "verdict": "zero_is_right",
+   "reason": "Listed Professor 2016-2026 with no 2016-2026 work: DBLP Gordon S. Novak Jr. has none, OpenAlex A5040876727/A5007620813 have none (UT works end 2011), and no UT Austin work carries 'Gordon Novak' in the window (the atmospheric chemist Gordon A. Novak is a namesake).",
+   "evidence": [
+    {
+     "url": "https://dblp.org/pid/n/GordonSNovak",
+     "quote": "local DBLP dump dblp-2026-09-01 (hierarchy/utaustin/dblp-dump-persons-school.json.gz): 0 publications dated 2016-2026"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=author.id:A5040876727|A5007620813,publication_year:2016-2026",
+     "quote": "count 0"
+    }
+   ],
+   "reviewed_by": "claude-table-1222-zero-reviewer",
+   "reviewed_at": "2026-12-31"
+  }
  }
 }
