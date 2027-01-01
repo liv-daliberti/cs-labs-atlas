@@ -1183,6 +1183,24 @@ def _faculty_section_quote_names(name, quote, raw):
                 continue
             if visible(node) and norm_text(visible_text(node)) == norm_text(name):
                 return True
+    # Card-grid rosters (Bulma/Jekyll team pages, e.g. less-lab-uva.github.io/team; coordinator 2027-01-01): a visible
+    # non-heading element with a `title` class whose whole text is the section label, then name-only `title` cards,
+    # until the next element with the same tag and classes (the next section label) or a real heading.
+    labels = ('faculty', 'faculty members', 'professors')
+    for heading in soup.find_all(['p', 'div']):
+        classes = heading.get('class') or []
+        if 'title' not in classes or norm_text(visible_text(heading)) not in labels or not visible(heading):
+            continue
+        inside = set(id(d) for d in heading.descendants)
+        for node in heading.next_elements:
+            if id(node) in inside or not getattr(node, 'name', None):
+                continue
+            node_classes = node.get('class') or []
+            if node.name in headings or (node.name == heading.name and node_classes == classes):
+                break
+            if ('title' in node_classes and visible(node)
+                    and norm_text(visible_text(node)) == norm_text(name)):
+                return True
     return False
 
 

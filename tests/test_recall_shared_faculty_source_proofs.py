@@ -138,3 +138,33 @@ def test_local_member_of_faculty_title_never_borrows_neighbor_or_credential(quot
 def test_non_html_cannot_supply_structural_faculty_role():
     for raw in (b'%PDF- Faculty Ada Other', b'Faculty Ada Other'):
         assert not R._faculty_quote_names('Ada Other', 'Ada Other', raw)
+
+
+def _card_grid(label, names, students_label='Graduate Students', student=None):
+    card = '<div class="column"><div class="box"><p class="title is-5">{}</p><p class="subtitle is-6">Personal Website</p></div></div>'
+    section = '<div class="column is-12"><p class="title is-3 has-text-centered"><span>{}</span></p><div class="columns">{}</div></div>'
+    body = section.format(label, ''.join(card.format(n) for n in names))
+    if student:
+        body += section.format(students_label, card.format(student))
+    return '<html><body><h1 class="title is-3">Team</h1><div class="columns">' + body + '</div></body></html>'
+
+
+@pytest.mark.parametrize(('label', 'name', 'want'), [
+    ('Professors', 'Ada Other', True),
+    ('Faculty', 'Ada Other', True),
+    ('Collaborators', 'Ada Other', False),
+    ('Professors', 'Bo Student', False),     # a card in the next (students) section
+    ('Professors', 'Ada', False),            # partial names never match
+])
+def test_card_grid_professors_section_supplies_structural_faculty_role(label, name, want):
+    raw = _card_grid(label, ['PI Someone', 'Ada Other'], student='Bo Student').encode()
+    assert R._faculty_quote_names(name, name, raw) is want
+
+
+def test_card_grid_needs_a_title_class_label_and_title_cards():
+    raw = _card_grid('Professors', ['Ada Other']).replace('class="title is-3 has-text-centered"', 'class="lead"').encode()
+    assert not R._faculty_quote_names('Ada Other', 'Ada Other', raw)
+    raw = _card_grid('Professors', ['Ada Other']).replace('class="title is-5"', 'class="name"').encode()
+    assert not R._faculty_quote_names('Ada Other', 'Ada Other', raw)
+    raw = _card_grid('Professors', ['Ada Other']).replace('<body>', '<body><nav>').replace('</body>', '</nav></body>').encode()
+    assert not R._faculty_quote_names('Ada Other', 'Ada Other', raw)
